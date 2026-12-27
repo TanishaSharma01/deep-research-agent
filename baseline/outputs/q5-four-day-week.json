@@ -1,0 +1,29 @@
+{
+  "query": "Do four-day work weeks actually improve productivity, or do the trials overstate the benefits?",
+  "model": "claude-haiku-5-5",
+  "latency_s": 9.1,
+  "input_tokens": 1206,
+  "output_tokens": 1814,
+  "search_results": [
+    {
+      "url": "https://greyjournal.net/hustle/four-day-work-week-small-business-2026",
+      "title": "Four-day work week pilots fail without 8 weeks of prep"
+    },
+    {
+      "url": "https://proconwiki.com/claims/four-day-work-weeks-increase-productivity",
+      "title": "Four-day work weeks increase productivity \u2014 Leaning no, with caveats \u2014 Pros & Cons | ProConWiki"
+    },
+    {
+      "url": "https://osakawire.com/en/what-four-day-week-trials-actually-found",
+      "title": "Four-Day Week Trials \u2014 What the 92% Success Rate Hides \u2014 OsakaWire"
+    },
+    {
+      "url": "https://substack.com/home/post/p-177961476",
+      "title": "The 4-Day Workweek: Can It Boost Productivity and Career Satisfaction?"
+    },
+    {
+      "url": "https://www.trackdots.net/blog/four-day-workweek-employee-productivity",
+      "title": "Four-Day Workweek and Employee Productivity: What Data Says"
+    }
+  ]
+}

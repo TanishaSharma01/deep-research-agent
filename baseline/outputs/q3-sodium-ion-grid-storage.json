@@ -1,0 +1,29 @@
+{
+  "query": "Are sodium-ion batteries cost-competitive with lithium iron phosphate for grid storage?",
+  "model": "claude-haiku-5-5",
+  "latency_s": 12.6,
+  "input_tokens": 1595,
+  "output_tokens": 2615,
+  "search_results": [
+    {
+      "url": "https://mosfe.com/article/comparing-lifepo4-and-sodium-ion-batteries-for-grid-storage.html",
+      "title": "Comparing LiFePO4 and Sodium-Ion Batteries for Grid Storage \u2014 MOSFE"
+    },
+    {
+      "url": "https://www.canrud.com/knowledge/battery-process/sodium-ion-vs-lfp-for-grid-storage-researcher-view-351",
+      "title": "Sodium-Ion vs LFP for Grid Storage: Researcher View"
+    },
+    {
+      "url": "https://chinadronebattery.com/sodium-ion-vs-lfp-for-grid-storage-duration-and-cost",
+      "title": "Sodium-Ion vs LFP for Grid Storage: Duration and Cost"
+    },
+    {
+      "url": "https://energy.sustainability-directory.com/question/what-is-the-sodium-ion-battery-future",
+      "title": "What Is the Sodium-Ion Battery Future? \u2192 Question"
+    },
+    {
+      "url": "https://fixthenews.com/s/sodium-ion-batteries-approach-cost-parity-with-lithium-iron-f2afd8",
+      "title": "Sodium-ion batteries approach cost parity with lithium iron phosphate, with 70 GWh in supply deals \u2014 Fix The News"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "query": "How are mid-size banks using AI agents in fraud operations?",
+  "model": "claude-haiku-5-5",
+  "latency_s": 11.6,
+  "input_tokens": 1337,
+  "output_tokens": 2239,
+  "search_results": [
+    {
+      "url": "https://www.wininfosoft.com/insights/ai-agents-bfsi-india-2026-analytics-fraud-prevention",
+      "title": "How AI Agents Fight Fraud in Indian BFSI"
+    },
+    {
+      "url": "https://medium.com/azilen-technologies/how-can-banks-deploy-and-maximize-the-roi-from-autonomous-ai-agents-in-fraud-operations-10c47390f727",
+      "title": "Medium"
+    },
+    {
+      "url": "https://www.bankingexchange.com/news-feed/item/10218-generative-ai-agentics-poised-to-help-mid-sized-banks-improve-compliance-and-fraud-detection",
+      "title": "Generative AI \"Agentics\" Poised to Help Mid-Sized Banks Improve Compliance and Fraud Detection - Banking Exchange"
+    },
+    {
+      "url": "https://medium.com/@vaidyasantosh/fraud-detection-and-risk-management-ai-agents-as-vigilant-guardians-7556a9421501",
+      "title": "Medium"
+    },
+    {
+      "url": "https://www.lyzr.ai/blog/ai-agents-in-banking",
+      "title": "How AI Agents in Banking Are Doubling Customer Satisfaction Without"
+    }
+  ]
+}

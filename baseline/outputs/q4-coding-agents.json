@@ -1,0 +1,29 @@
+{
+  "query": "What are the main risks of AI coding agents?",
+  "model": "claude-haiku-5-5",
+  "latency_s": 8.1,
+  "input_tokens": 1171,
+  "output_tokens": 1541,
+  "search_results": [
+    {
+      "url": "https://www.techment.com/blogs/ai-coding-agents-enterprise-software-development",
+      "title": "AI Coding Agents: Enterprise Use Cases, Risks & Best Practices"
+    },
+    {
+      "url": "https://blog.tcom.vn/en/blogs/How-ai-coding-agents-work-and-their-real-limitations",
+      "title": "How AI Coding Agents work and their real limitations"
+    },
+    {
+      "url": "https://aigrants.in/topics/ai-coding-agents",
+      "title": "AI Coding Agents: A Practical Guide for Indian Engineering Teams"
+    },
+    {
+      "url": "https://bridge-terminal.com/atlas/blog/ai-coding-agent-risks-what-can-go-wrong",
+      "title": "AI Coding Agent Risks and How to Reduce Them | Atlas blog"
+    },
+    {
+      "url": "https://nhimg.org/glossary/ai-coding-agent",
+      "title": "What Is AI Coding Agent? Definition & Examples"
+    }
+  ]
+}

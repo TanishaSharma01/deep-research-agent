@@ -1,0 +1,29 @@
+{
+  "query": "How much of the weight lost on GLP-1 drugs is muscle, and what reduces that loss?",
+  "model": "claude-haiku-5-5",
+  "latency_s": 10.9,
+  "input_tokens": 1499,
+  "output_tokens": 2095,
+  "search_results": [
+    {
+      "url": "https://peptideshive.com/blog/how-to-prevent-muscle-loss-on-glp1",
+      "title": "How to Prevent Muscle Loss on GLP-1 Drugs"
+    },
+    {
+      "url": "https://www.gogeviti.com/blog/losing-weight-isnt-the-same-as-losing-fat-the-glp-1-muscle-preservation-protocol",
+      "title": "Losing Weight Isn't the Same as Losing Fat | Geviti"
+    },
+    {
+      "url": "https://theglp1academy.com/blogs/how-much-muscle-do-you-lose-on-glp-1",
+      "title": "How Much Muscle Do You Lose on GLP-1 Drugs? | The GLP-1 Academy"
+    },
+    {
+      "url": "https://www.topglp1.io/glp1-muscle-loss",
+      "title": "GLP-1 & Muscle Loss (2026): How Much You Lose & How to Keep It | Top GLP-1"
+    },
+    {
+      "url": "https://fitscience.co/peptides/glp1-muscle-preservation-guide",
+      "title": "GLP-1 Muscle Preservation: How To Keep Your Gains On Semaglutide Or Tirzepatide - Fit Science"
+    }
+  ]
+}
