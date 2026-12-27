@@ -1,0 +1,31 @@
+"""The data that flows through the research graph."""
+
+import operator
+from typing import Annotated, TypedDict
+
+from pydantic import BaseModel, Field
+
+
+class Finding(BaseModel):
+    """One factual claim, tied to the exact source that supports it."""
+
+    sub_question: str = Field(description="The sub-question this claim helps answer")
+    claim: str = Field(description="One factual statement")
+    url: str = Field(description="The exact URL the claim came from")
+    snippet: str = Field(description="Text from the source that supports the claim")
+
+
+class ResearchState(TypedDict):
+    """Shared by every node. A node returns only the keys it wants to change.
+
+    Plain keys are overwritten. Annotated keys are merged by their reducer, so
+    parallel researchers can all write to them in the same step.
+    """
+
+    question: str
+    sub_questions: list[str]  # Overwritten: each round researches only the new gaps.
+    findings: Annotated[list[Finding], operator.add]  # Appended across branches and rounds.
+    sources: Annotated[dict[str, str], operator.or_]  # url -> title, merged the same way.
+    round: int  # Research rounds completed; the reflection loop stops on this.
+    report: str
+    verdict: str  # The citation verifier's result.
