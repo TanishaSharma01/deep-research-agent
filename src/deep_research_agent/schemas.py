@@ -39,3 +39,23 @@ class Plan(BaseModel):
         max_length=5,
         description="3 to 5 independently searchable questions; the last one looks for counter-evidence",
     )
+
+
+class ResearchTask(TypedDict):
+    """What each parallel researcher receives: its own sub-question, not the whole state."""
+
+    sub_question: str
+
+
+class Claim(BaseModel):
+    """One claim as the model extracts it. Code turns the source number into a URL."""
+
+    source: int = Field(description="The number of the source")
+    claim: str = Field(description="One factual statement")
+    snippet: str = Field(description="Supporting text copied word for word from the source")
+
+
+class Extraction(BaseModel):
+    """The researcher's output."""
+
+    claims: list[Claim] = Field(max_length=4, description="2 to 4 claims, or fewer if the sources lack evidence")
