@@ -29,3 +29,13 @@ class ResearchState(TypedDict):
     round: int  # Research rounds completed; the reflection loop stops on this.
     report: str
     verdict: str  # The citation verifier's result.
+
+
+class Plan(BaseModel):
+    """The planner's output."""
+
+    sub_questions: list[str] = Field(
+        min_length=3,
+        max_length=5,
+        description="3 to 5 independently searchable questions; the last one looks for counter-evidence",
+    )
