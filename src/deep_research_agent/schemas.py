@@ -13,6 +13,7 @@ class Finding(BaseModel):
     claim: str = Field(description="One factual statement")
     url: str = Field(description="The exact URL the claim came from")
     snippet: str = Field(description="Text from the source that supports the claim")
+    context: str = Field(default="", description="The snippet with the source text around it, for the verifier")
 
 
 class ResearchState(TypedDict):
@@ -28,7 +29,10 @@ class ResearchState(TypedDict):
     sources: Annotated[dict[str, str], operator.or_]  # url -> title, merged the same way.
     round: int  # Research rounds completed; the reflection loop stops on this.
     report: str
-    verdict: str  # The citation verifier's result.
+    drafts: int  # Reports written so far; the rewrite loop stops on this.
+    verdict: str  # The citation verifier's result: "pass" or "fail".
+    errors: list[str]  # What the verifier found wrong, for the writer to fix.
+    metrics: dict[str, float]  # citation_coverage and support_rate, logged on every run.
 
 
 class Plan(BaseModel):
@@ -67,3 +71,16 @@ class Reflection(BaseModel):
 
     gaps: list[str] = Field(description="1 to 3 searchable questions, most important first; empty if done")
     done: bool = Field(description="True if the findings are enough to answer the question well")
+
+
+class SupportCheck(BaseModel):
+    """Whether a source backs up one sentence."""
+
+    reason: str = Field(description="One short sentence. If unsupported, say what exactly the quotes do not back up")
+    supported: bool
+
+
+class UncitedCheck(BaseModel):
+    """Which uncited sentences should have had a citation."""
+
+    needs_citation: list[int] = Field(description="Numbers of the sentences that need a citation; empty if none do")

@@ -27,6 +27,12 @@ for update in graph.stream({"question": question}, stream_mode="updates"):
         elif node == "write":
             print(f"\n{changes['report']}")
             REPORT.write_text(changes["report"] + "\n")
+        elif node == "verify":
+            print(f"  {changes['verdict']} {changes['metrics']}")
+            for e in changes["errors"]:
+                print(f"  - {e}")
+            if "report" in changes:  # Problems remain, so the report now carries a warning.
+                REPORT.write_text(changes["report"] + "\n")
         else:
             branches += 1
             findings += len(changes["findings"])

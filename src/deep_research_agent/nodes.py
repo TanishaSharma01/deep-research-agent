@@ -7,7 +7,7 @@ from urllib.parse import urlparse
 from langgraph.types import Send
 
 from deep_research_agent.config import strong_model, structured
-from deep_research_agent.prompts import PLANNER, REFLECTOR, RESEARCHER, WRITER
+from deep_research_agent.prompts import PLANNER, REFLECTOR, RESEARCHER, REWRITE, WRITER
 from deep_research_agent.schemas import (
     Extraction,
     Finding,
@@ -20,6 +20,7 @@ from deep_research_agent.tools import search
 
 MAX_CLAIMS = 4  # Per researcher. Extra claims are trimmed: not worth failing a run over.
 MAX_GAPS = 3
+CONTEXT_CHARS = 600  # Source text kept on each side of a quote.
 MAX_ROUNDS = 2  # The planned round, plus at most one more to fill gaps.
 
 
@@ -28,7 +29,7 @@ def plan(state: ResearchState) -> dict:
     result = structured(Plan).invoke(
         [("system", PLANNER.format(today=date.today())), ("human", state["question"])]
     )
-    return {"sub_questions": result.sub_questions, "round": 0}
+    return {"sub_questions": result.sub_questions, "round": 0, "drafts": 0, "errors": []}
 
 
 def fan_out(state: ResearchState) -> list[Send]:
@@ -63,19 +64,37 @@ def to_findings(question: str, extraction: Extraction, results: list[dict]) -> d
         if not 1 <= c.source <= len(results):
             continue
         source = results[c.source - 1]
-        if not quoted_in(c.snippet, source["text"]):
+        context = find_quote(c.snippet, source["text"])
+        if context is None:
             continue
         findings.append(
-            Finding(sub_question=question, claim=c.claim, url=source["url"], snippet=c.snippet)
+            Finding(
+                sub_question=question,
+                claim=c.claim,
+                url=source["url"],
+                snippet=c.snippet,
+                context=context,
+            )
         )
         sources[source["url"]] = source["title"]
     return {"findings": findings, "sources": sources}
 
 
-def quoted_in(snippet: str, text: str) -> bool:
-    """True if the snippet appears in the text, ignoring case, spacing, punctuation and markdown."""
-    words = lambda s: " ".join(re.findall(r"\w+", s.lower()))  # noqa: E731
-    return bool(words(snippet)) and f" {words(snippet)} " in f" {words(text)} "
+def find_quote(snippet: str, text: str) -> str | None:
+    """Return the snippet with the text around it, or None if it is not in the text.
+
+    Ignores case, spacing, punctuation and markdown.
+    """
+    words = list(re.finditer(r"\w+", text))
+    quote = " ".join(re.findall(r"\w+", snippet.lower()))
+    joined = " " + " ".join(w.group().lower() for w in words) + " "
+    position = joined.find(f" {quote} ")
+    if not quote or position < 0:
+        return None
+    first = joined[:position].count(" ")
+    last = first + quote.count(" ")
+    start = max(0, words[first].start() - CONTEXT_CHARS)
+    return text[start : words[last].end() + CONTEXT_CHARS]
 
 
 def reflect(state: ResearchState) -> dict:
@@ -106,27 +125,31 @@ def after_reflect(state: ResearchState) -> list[Send] | str:
 
 
 def write(state: ResearchState) -> dict:
-    """Write the report. Source numbers and the source list come from code, not the model."""
+    """Write the report, or fix the draft if the verifier found errors. Source numbers and the source list come from code, not the model."""
     if not state["findings"]:
-        return {"report": f"# {state['question']}\n\nNo usable sources were found, so there is no report."}
+        return {"report": f"# {state['question']}\n\nNo usable sources were found, so there is no report.", "drafts": 1}
 
     numbers = number_sources(state["sources"])
     findings = "\n\n".join(
         f'[{numbers[f.url]}] {state["sources"][f.url]}\nClaim: {f.claim}\nQuote: "{f.snippet}"'
         for f in state["findings"]
     )
+    request = f"Findings:\n\n{findings}\n\nQuestion: {state['question']}"
+    if state["errors"]:
+        problems = "\n".join(f"- {e}" for e in state["errors"])
+        request += REWRITE.format(errors=problems, draft=state["report"].split("\n## Sources")[0])
     response = strong_model().invoke(
-        [
-            ("system", WRITER.format(today=date.today())),
-            ("human", f"Findings:\n\n{findings}\n\nQuestion: {state['question']}"),
-        ]
+        [("system", WRITER.format(today=date.today())), ("human", request)]
     )
     stop_reason = response.response_metadata.get("stop_reason")
     if stop_reason != "end_turn":
         raise RuntimeError(f"The writer stopped early: {stop_reason}")
 
     body = response.text.strip()
-    return {"report": f"# {state['question']}\n\n{body}\n\n{source_list(body, state['sources'])}"}
+    return {
+        "report": f"# {state['question']}\n\n{body}\n\n{source_list(body, state['sources'])}",
+        "drafts": state["drafts"] + 1,
+    }
 
 
 def number_sources(sources: dict[str, str]) -> dict[str, int]:

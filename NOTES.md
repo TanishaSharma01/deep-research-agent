@@ -75,7 +75,6 @@ Five questions, one run each, and I haven't fact-checked the reports against the
 - **Decision:** read about 10,000 characters of each page. Tavily's default excerpts were 500–1,500 characters, and reading more took about the same time.
 - **Decision:** the model gives a source number and Python looks up the URL, so it can't invent links.
 - **Decision:** code drops any claim whose quote isn't in the page it names. In a check of 30 claims, none was dropped.
-- **Still open:** a real quote can still be overstated by the claim. Step 8 checks that.
 
 ## Step 6: Reflection loop
 
@@ -101,10 +100,27 @@ Five questions, one run each, and I haven't fact-checked the reports against the
 - **Decision:** if there are no findings, the report says so and the model is never called.
 - **Bug fixed:** one article was found at two addresses and cited as `[1][16]`, which looked like two sources agreeing. Two addresses for the same page now share a number.
 - **Measured (2 broad questions, one run each):** 844 and 892 words, 47 and 52 seconds, $0.07 and $0.09 in Claude tokens, no citation to a source that doesn't exist.
-- **Still open:** nothing checks yet that each sentence matches its source. Some paragraphs have no citation; the ones I read were lead-ins, reasoning or advice.
+
+## Step 8: Citation verifier
+
+**Files:** `verify.py`, `nodes.py` (`find_quote`), `prompts.py`. **Tests:** `uv run pytest`
+
+- **What it does:** checks every citation, and sends the report back to the writer once with a list of problems.
+- **Check 1, code only:** every `[n]` must be in the source list.
+- **Check 2, cheap model:** every cited sentence must be backed up by the source passages it cites.
+- **Check 3, cheap model:** uncited sentences that state a fact are flagged.
+- **If problems remain after the rewrite:** the report gets a "Citation check" section listing them, so the reader is warned.
+- **Logged on every run:** `citation_coverage` and `support_rate`, in the graph's state.
+- **Decision:** check every cited sentence, not the 5 the guide suggests. The cheap model makes this affordable, and a sample would miss errors.
+- **Decision:** a paragraph without a citation is not automatically an error. Many are lead-ins, conclusions or advice, so the model decides.
+- **Problem fixed:** the first version had many false alarms. It judged comments about the evidence as facts, and it saw only a short quote. It now ignores such comments and sees 600 characters on each side of the quote.
+- **Does it catch errors?** I corrupted correct sentences from three reports. It caught 38 of 38 changed numbers and 33 of 36 swapped sources. Some of the 3 misses may be fair, because several sources report the same fact.
+- **Result on 3 broad questions, one run each:** all three first drafts had one problem, and all three passed after the rewrite. $0.15–0.17 and 75–97 seconds per report.
+- **Limit:** "supported" means the source says it, not that it is true.
 
 ## Known issues to handle later
 
+- Reports run slightly over the 1,000-word limit (1,058–1,101 words in the last three).
 - Two different sites repeating the same original source still look like two independent sources.
 - Source quality is mixed: some peer-reviewed papers, but still many blogs.
 - I haven't checked the findings against their original sources.
