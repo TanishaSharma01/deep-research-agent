@@ -36,3 +36,63 @@ The baseline is two steps: one Tavily search, then one model call that writes th
 ### Limits of these notes
 
 Five questions, one run each, and I haven't fact-checked the reports against their sources. The proper comparison is the 15-question evaluation in step 11.
+
+## Step 2: ReAct loop with no framework
+
+**File:** `src/deep_research_agent/react_scratch.py`
+
+- **What it does:** Claude decides whether to search, my code runs the search, and Claude reads the result and decides again. It stops at a final answer or after 6 steps.
+- **Main idea:** the model never runs anything. It asks for a tool, and my code runs it and sends the result back.
+- **Memory:** the API remembers nothing between calls. The `messages` list, sent again each time, is the agent's whole memory.
+- **Errors:** if a tool fails, the error goes back to the model so it can try something else.
+- **Real run (28 Dec 2026):** asked for this week's biggest AI news. It made two searches in step 1 and answered in step 2, with links.
+- **Weakness seen:** several items in the "this week" answer cite a roundup whose URL says 14–20 December, so they are probably from the week before. The sources were mostly roundups and blogs, which the answer admitted. Nothing in this loop checks claims against sources.
+
+## Step 3: Graph state
+
+**File:** `src/deep_research_agent/schemas.py`
+
+- **What it does:** defines the shared fields that every node reads and writes.
+- **Main idea:** reducers. `findings` is appended to and `sources` is merged, so parallel researchers don't overwrite each other. Without them, LangGraph raises `InvalidUpdateError`.
+- **Decision:** `sources` also has a reducer, which the guide leaves out, because every researcher writes page titles to it.
+- **Decision:** `ResearchState` is a plain `TypedDict`. `Finding` is a Pydantic model, so incomplete findings are rejected.
+
+## Step 4: Planner
+
+**Files:** `nodes.py` (`plan`), `prompts.py`, `config.py`. **Check:** `uv run python evals/check_planner.py`
+
+- **What it does:** splits the question into 3–5 sub-questions. The last one looks for counter-evidence.
+- **Main idea:** structured output. Claude must reply in the shape of `Plan`, so there is no text to parse.
+- **Lesson:** a valid plan isn't always a good one. My first prompt passed the check, but the banking plan mixed counter-evidence into a question about results. I changed the prompt after reading the output.
+- **Still imperfect:** sub-questions sometimes overlap.
+
+## Step 5: Parallel researchers
+
+**Files:** `nodes.py` (`fan_out`, `research`, `to_findings`), `tools.py`. **Check:** `uv run python evals/check_research.py "question"`
+
+- **What it does:** starts one researcher per sub-question, all at once. Each searches, reads up to 5 pages and extracts up to 4 claims.
+- **Main idea:** `Send` creates as many branches as the plan needs while the graph is running. Normal edges are fixed in advance.
+- **Decision:** read about 10,000 characters of each page. Tavily's default excerpts were 500–1,500 characters, and reading more took about the same time.
+- **Decision:** the model gives a source number and Python looks up the URL, so it can't invent links.
+- **Decision:** code drops any claim whose quote isn't in the page it names. In a check of 30 claims, none was dropped.
+- **Still open:** a real quote can still be overstated by the claim. Step 8 checks that.
+
+## Step 6: Reflection loop
+
+**Files:** `nodes.py` (`reflect`, `after_reflect`), `graph.py`
+
+- **What it does:** reviews the findings and sends out new researchers for up to 3 gaps.
+- **Hard stop:** 2 rounds in total, so one extra at most. `recursion_limit=15` is a second safety net. Both held in a test with a fake model that always wanted more.
+- **Example:** for the battery question, round 1 found sodium-ion cell prices from $54 to $210 per kWh. Round 2 found BloombergNEF's survey figures: $80 for sodium-ion and $58 for LFP.
+- **Behaviour so far:** all six broad questions I tried used the extra round. Two simple factual ones stopped after the first.
+- **Cost:** about 30 seconds and 7–8 searches for a broad question, compared with about 15 seconds and 4 searches in step 5.
+- **Bug fixed:** the planner crashed on simple questions because it had to return at least 3 sub-questions. It can now return 1 or 2.
+- **Bug fixed:** a researcher returned 5 claims when the limit was 4, and the whole run crashed. Extra claims and gaps are now trimmed.
+- **Lesson:** strict validation can turn a tiny model mistake into a total failure. Decide which limits deserve an error and which can be trimmed.
+
+## Known issues to handle later
+
+- If no researcher finds anything, the writer (step 7) must say so and not write a report from nothing.
+- Researchers sometimes find the same fact, so the writer has to avoid repeating it.
+- Source quality is mixed: some peer-reviewed papers, but still many blogs.
+- I haven't checked the findings against their original sources.

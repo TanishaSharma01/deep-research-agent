@@ -1,6 +1,8 @@
 """Run the planner on 5 questions and print each plan. An invalid plan raises an error."""
 
-from deep_research_agent.graph import graph
+from concurrent.futures import ThreadPoolExecutor
+
+from deep_research_agent.nodes import plan
 from deep_research_agent.schemas import Plan
 
 QUESTIONS = [
@@ -11,10 +13,13 @@ QUESTIONS = [
     "Do four-day work weeks actually improve productivity, or do the trials overstate the benefits?",
 ]
 
-results = graph.batch([{"question": q} for q in QUESTIONS])  # Runs all 5 at once.
+# Calls only the planner, not the whole graph, and runs all 5 at once.
+with ThreadPoolExecutor() as pool:
+    results = list(pool.map(plan, [{"question": q} for q in QUESTIONS]))
 
 for question, state in zip(QUESTIONS, results):
     checked = Plan(sub_questions=state["sub_questions"])
+    assert len(checked.sub_questions) >= 3, f"Too few sub-questions for: {question}"
     print(f"\n{question}")
     for i, sub_question in enumerate(checked.sub_questions, 1):
         print(f"  {i}. {sub_question}")

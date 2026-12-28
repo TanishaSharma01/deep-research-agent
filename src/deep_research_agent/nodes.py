@@ -3,18 +3,29 @@
 import re
 from datetime import date
 
+from langgraph.graph import END
 from langgraph.types import Send
 
-from deep_research_agent.config import fast_model
-from deep_research_agent.prompts import PLANNER, RESEARCHER
-from deep_research_agent.schemas import Extraction, Finding, Plan, ResearchState, ResearchTask
+from deep_research_agent.config import structured
+from deep_research_agent.prompts import PLANNER, REFLECTOR, RESEARCHER
+from deep_research_agent.schemas import (
+    Extraction,
+    Finding,
+    Plan,
+    Reflection,
+    ResearchState,
+    ResearchTask,
+)
 from deep_research_agent.tools import search
+
+MAX_CLAIMS = 4  # Per researcher. Extra claims are trimmed: not worth failing a run over.
+MAX_GAPS = 3
+MAX_ROUNDS = 2  # The planned round, plus at most one more to fill gaps.
 
 
 def plan(state: ResearchState) -> dict:
     """Split the question into sub-questions."""
-    planner = fast_model().with_structured_output(Plan, method="json_schema")
-    result = planner.invoke(
+    result = structured(Plan).invoke(
         [("system", PLANNER.format(today=date.today())), ("human", state["question"])]
     )
     return {"sub_questions": result.sub_questions, "round": 0}
@@ -36,8 +47,7 @@ def research(task: ResearchTask) -> dict:
         f'<source number="{i}" title="{r["title"]}">\n{r["text"]}\n</source>'
         for i, r in enumerate(results, 1)
     )
-    extractor = fast_model().with_structured_output(Extraction, method="json_schema")
-    extraction = extractor.invoke(
+    extraction = structured(Extraction).invoke(
         [
             ("system", RESEARCHER.format(today=date.today())),
             ("human", f"{sources}\n\nSub-question: {question}"),
@@ -49,7 +59,7 @@ def research(task: ResearchTask) -> dict:
 def to_findings(question: str, extraction: Extraction, results: list[dict]) -> dict:
     """Attach real URLs, dropping any claim whose snippet is not in the source it names."""
     findings, sources = [], {}
-    for c in extraction.claims:
+    for c in extraction.claims[:MAX_CLAIMS]:
         if not 1 <= c.source <= len(results):
             continue
         source = results[c.source - 1]
@@ -66,3 +76,30 @@ def quoted_in(snippet: str, text: str) -> bool:
     """True if the snippet appears in the text, ignoring case, spacing, punctuation and markdown."""
     words = lambda s: " ".join(re.findall(r"\w+", s.lower()))  # noqa: E731
     return bool(words(snippet)) and f" {words(snippet)} " in f" {words(text)} "
+
+
+def reflect(state: ResearchState) -> dict:
+    """Look for gaps in the findings. Any gaps become the next round's sub-questions."""
+    completed = state["round"] + 1
+    if completed >= MAX_ROUNDS:  # No rounds left, so there is nothing to decide.
+        return {"round": completed, "sub_questions": []}
+
+    asked = "\n".join(f"- {q}" for q in state["sub_questions"])
+    findings = "\n".join(f"- {f.claim} ({f.url})" for f in state["findings"]) or "None"
+    reflection = structured(Reflection).invoke(
+        [
+            ("system", REFLECTOR.format(today=date.today())),
+            (
+                "human",
+                f"Question: {state['question']}\n\nAlready researched:\n{asked}\n\nFindings:\n{findings}",
+            ),
+        ]
+    )
+    return {"round": completed, "sub_questions": [] if reflection.done else reflection.gaps[:MAX_GAPS]}
+
+
+def after_reflect(state: ResearchState) -> list[Send] | str:
+    """Research the gaps, or finish if there are none or the rounds are used up."""
+    if state["sub_questions"] and state["round"] < MAX_ROUNDS:
+        return fan_out(state)
+    return END  # Step 7 replaces this with the writer.

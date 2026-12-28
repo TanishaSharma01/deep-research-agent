@@ -35,9 +35,10 @@ class Plan(BaseModel):
     """The planner's output."""
 
     sub_questions: list[str] = Field(
-        min_length=3,
+        min_length=1,
         max_length=5,
-        description="3 to 5 independently searchable questions; the last one looks for counter-evidence",
+        description="3 to 5 independently searchable questions, the last looking for counter-evidence; "
+        "1 or 2 for a simple factual question",
     )
 
 
@@ -58,4 +59,11 @@ class Claim(BaseModel):
 class Extraction(BaseModel):
     """The researcher's output."""
 
-    claims: list[Claim] = Field(max_length=4, description="2 to 4 claims, or fewer if the sources lack evidence")
+    claims: list[Claim] = Field(description="2 to 4 claims, best first; fewer if the sources lack evidence")
+
+
+class Reflection(BaseModel):
+    """The reflector's output."""
+
+    gaps: list[str] = Field(description="1 to 3 searchable questions, most important first; empty if done")
+    done: bool = Field(description="True if the findings are enough to answer the question well")

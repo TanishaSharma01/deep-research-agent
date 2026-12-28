@@ -16,6 +16,11 @@ for update in graph.stream({"question": question}, stream_mode="updates"):
         if node == "plan":
             for q in changes["sub_questions"]:
                 print(f"  - {q}")
+        elif node == "reflect":
+            gaps = changes["sub_questions"]
+            print(f"  round {changes['round']} complete, {len(gaps)} gaps to research")
+            for q in gaps:
+                print(f"  - {q}")
         else:
             branches += 1
             findings += len(changes["findings"])
