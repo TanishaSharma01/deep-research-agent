@@ -1,0 +1,6 @@
+[server]
+# Only this computer can open the page. Anyone who can open it can spend your API credit.
+address = "localhost"
+
+[browser]
+gatherUsageStats = false

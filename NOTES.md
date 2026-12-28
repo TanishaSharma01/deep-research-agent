@@ -131,6 +131,19 @@ Five questions, one run each, and I haven't fact-checked the reports against the
 - **Bug fixed:** a run stopped just after its researchers finished was listed as "finished". A run now counts as finished only once its last draft has been checked.
 - **Bug fixed:** listing runs froze, because it read the database while already holding its lock. A test caught it.
 
+## Step 10: Streamlit page
+
+**File:** `ui/app.py`. **Run:** `uv run streamlit run ui/app.py`
+
+- **What it does:** a question box, live progress with the plan, the report with its two scores, the sources with their quotes, a download button and past runs in the sidebar.
+- **Main idea:** the page has no research logic. It uses the same `ResearchAgent` as the command line.
+- **Streamlit reruns the whole script on every click.** So the agent is cached with `st.cache_resource`, and the page remembers only the `thread_id` and loads the report from the database.
+- **Decision:** show the quotes next to each source, so a reader can check a claim without opening the page.
+- **Decision:** the page is only reachable from my computer (`.streamlit/config.toml`). By default, anyone on the same Wi-Fi could open it and spend my API credit.
+- **Problem avoided:** Streamlit reads `$80 ... $58` as a maths formula, so `$` and `~` are escaped.
+- **Bug fixed:** the progress box closed itself and hid the plan. All tests passed; I only saw it in the browser.
+- **Seen in a real run:** the battery report still had 2 citation problems after its rewrite (94% supported), and the page listed them.
+
 ## Known issues to handle later
 
 - Reports run slightly over the 1,000-word limit (1,058–1,101 words in the last three).
