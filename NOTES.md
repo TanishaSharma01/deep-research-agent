@@ -118,6 +118,19 @@ Five questions, one run each, and I haven't fact-checked the reports against the
 - **Result on 3 broad questions, one run each:** all three first drafts had one problem, and all three passed after the rewrite. $0.15–0.17 and 75–97 seconds per report.
 - **Limit:** "supported" means the source says it, not that it is true.
 
+## Step 9: Saved runs and live progress
+
+**Files:** `agent.py`, `cli.py`, `graph.py` (`build_graph`). **Run:** `uv run deep-research-agent "question"`
+
+- **What it does:** saves the state after every step and prints progress as each node finishes. Runs can be listed, reopened and resumed.
+- **Main idea:** a checkpointer saves the state, and the `thread_id` is the key for finding it again.
+- **Streaming:** `stream_mode="updates"` sends out each node's changes as soon as it finishes. `describe` turns them into a line for people.
+- **Decision:** save to a SQLite file (`data/runs.sqlite`), not memory as the guide suggests for development. Memory is lost when the command ends, so there would be nothing to reopen.
+- **Decision:** one new `thread_id` per question. Reusing one would mix two questions' findings, because `findings` is appended to.
+- **Real test:** I stopped a run with Ctrl+C during research and resumed it from a new process. It kept the saved research and finished the report.
+- **Bug fixed:** a run stopped just after its researchers finished was listed as "finished". A run now counts as finished only once its last draft has been checked.
+- **Bug fixed:** listing runs froze, because it read the database while already holding its lock. A test caught it.
+
 ## Known issues to handle later
 
 - Reports run slightly over the 1,000-word limit (1,058–1,101 words in the last three).

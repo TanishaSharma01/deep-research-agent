@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from deep-research-agent!")
+"""A research agent that plans, searches in parallel, fills its own gaps and checks its citations."""

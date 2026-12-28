@@ -149,6 +149,7 @@ def write(state: ResearchState) -> dict:
     return {
         "report": f"# {state['question']}\n\n{body}\n\n{source_list(body, state['sources'])}",
         "drafts": state["drafts"] + 1,
+        "verdict": "",  # This draft has not been checked yet.
     }
 
 

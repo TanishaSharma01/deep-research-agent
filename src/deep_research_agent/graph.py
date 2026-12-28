@@ -1,4 +1,4 @@
-"""The research graph. More nodes are added in the next steps."""
+"""The research graph."""
 
 from langgraph.graph import END, START, StateGraph
 from langgraph.types import RetryPolicy
@@ -20,5 +20,11 @@ builder.add_conditional_edges("reflect", after_reflect, ["research", "write"])
 builder.add_edge("write", "verify")
 builder.add_conditional_edges("verify", after_verify, ["write", END])
 
-# recursion_limit is a second safety net: LangGraph raises an error after this many steps.
-graph = builder.compile().with_config(recursion_limit=15)
+
+def build_graph(checkpointer=None):
+    """Compile the graph. With a checkpointer, the state is saved after every step."""
+    # recursion_limit is a second safety net: LangGraph raises an error after this many steps.
+    return builder.compile(checkpointer=checkpointer).with_config(recursion_limit=15)
+
+
+graph = build_graph()  # Saves nothing. Used by the checks in evals/.
