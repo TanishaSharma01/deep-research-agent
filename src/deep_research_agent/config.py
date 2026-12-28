@@ -14,6 +14,11 @@ def fast_model():
     return init_chat_model(os.environ["FAST_MODEL"], max_tokens=16000)
 
 
+def strong_model():
+    """The best model, for writing the final report."""
+    return init_chat_model(os.environ["LLM_MODEL"], max_tokens=16000)
+
+
 def structured(schema):
     """The cheap model, replying in the shape of schema. Retries if a reply breaks its limits."""
     return (

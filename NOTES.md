@@ -90,9 +90,21 @@ Five questions, one run each, and I haven't fact-checked the reports against the
 - **Bug fixed:** a researcher returned 5 claims when the limit was 4, and the whole run crashed. Extra claims and gaps are now trimmed.
 - **Lesson:** strict validation can turn a tiny model mistake into a total failure. Decide which limits deserve an error and which can be trimmed.
 
+## Step 7: Report writer
+
+**Files:** `nodes.py` (`write`, `number_sources`, `source_list`), `prompts.py`. **Check:** `uv run python evals/check_research.py "question"`
+
+- **What it does:** turns the findings into a brief with `[n]` citations, ending with "What we don't know" and a source list.
+- **Main idea:** Python numbers the sources and writes the source list. The model only chooses which number to put after each sentence.
+- **Decision:** this is the only step that uses the stronger `LLM_MODEL`, because it is the call where quality matters most.
+- **Decision:** the source list shows only sources the report cites, so its numbers can skip.
+- **Decision:** if there are no findings, the report says so and the model is never called.
+- **Bug fixed:** one article was found at two addresses and cited as `[1][16]`, which looked like two sources agreeing. Two addresses for the same page now share a number.
+- **Measured (2 broad questions, one run each):** 844 and 892 words, 47 and 52 seconds, $0.07 and $0.09 in Claude tokens, no citation to a source that doesn't exist.
+- **Still open:** nothing checks yet that each sentence matches its source. Some paragraphs have no citation; the ones I read were lead-ins, reasoning or advice.
+
 ## Known issues to handle later
 
-- If no researcher finds anything, the writer (step 7) must say so and not write a report from nothing.
-- Researchers sometimes find the same fact, so the writer has to avoid repeating it.
+- Two different sites repeating the same original source still look like two independent sources.
 - Source quality is mixed: some peer-reviewed papers, but still many blogs.
 - I haven't checked the findings against their original sources.

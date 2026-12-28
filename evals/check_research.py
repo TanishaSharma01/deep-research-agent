@@ -1,9 +1,12 @@
-"""Run the graph on one question and print each step as it finishes."""
+"""Run the agent on one question, print each step as it finishes and save the report."""
 
 import sys
 import time
+from pathlib import Path
 
 from deep_research_agent.graph import graph
+
+REPORT = Path("evals/results/latest_report.md")
 
 question = " ".join(sys.argv[1:]) or "Do four-day work weeks actually improve productivity, or do the trials overstate the benefits?"
 start = time.perf_counter()
@@ -21,10 +24,13 @@ for update in graph.stream({"question": question}, stream_mode="updates"):
             print(f"  round {changes['round']} complete, {len(gaps)} gaps to research")
             for q in gaps:
                 print(f"  - {q}")
+        elif node == "write":
+            print(f"\n{changes['report']}")
+            REPORT.write_text(changes["report"] + "\n")
         else:
             branches += 1
             findings += len(changes["findings"])
             for f in changes["findings"]:
                 print(f"  - {f.claim}\n      {f.url}\n      \"{f.snippet}\"")
 
-print(f"\n{branches} research branches, {findings} findings")
+print(f"\n{branches} research branches, {findings} findings. Report saved to {REPORT}")

@@ -2,12 +2,12 @@
 
 import re
 from datetime import date
+from urllib.parse import urlparse
 
-from langgraph.graph import END
 from langgraph.types import Send
 
-from deep_research_agent.config import structured
-from deep_research_agent.prompts import PLANNER, REFLECTOR, RESEARCHER
+from deep_research_agent.config import strong_model, structured
+from deep_research_agent.prompts import PLANNER, REFLECTOR, RESEARCHER, WRITER
 from deep_research_agent.schemas import (
     Extraction,
     Finding,
@@ -99,7 +99,62 @@ def reflect(state: ResearchState) -> dict:
 
 
 def after_reflect(state: ResearchState) -> list[Send] | str:
-    """Research the gaps, or finish if there are none or the rounds are used up."""
+    """Research the gaps, or write the report if there are none or the rounds are used up."""
     if state["sub_questions"] and state["round"] < MAX_ROUNDS:
         return fan_out(state)
-    return END  # Step 7 replaces this with the writer.
+    return "write"
+
+
+def write(state: ResearchState) -> dict:
+    """Write the report. Source numbers and the source list come from code, not the model."""
+    if not state["findings"]:
+        return {"report": f"# {state['question']}\n\nNo usable sources were found, so there is no report."}
+
+    numbers = number_sources(state["sources"])
+    findings = "\n\n".join(
+        f'[{numbers[f.url]}] {state["sources"][f.url]}\nClaim: {f.claim}\nQuote: "{f.snippet}"'
+        for f in state["findings"]
+    )
+    response = strong_model().invoke(
+        [
+            ("system", WRITER.format(today=date.today())),
+            ("human", f"Findings:\n\n{findings}\n\nQuestion: {state['question']}"),
+        ]
+    )
+    stop_reason = response.response_metadata.get("stop_reason")
+    if stop_reason != "end_turn":
+        raise RuntimeError(f"The writer stopped early: {stop_reason}")
+
+    body = response.text.strip()
+    return {"report": f"# {state['question']}\n\n{body}\n\n{source_list(body, state['sources'])}"}
+
+
+def number_sources(sources: dict[str, str]) -> dict[str, int]:
+    """Number the sources from 1. Two addresses for the same page share a number."""
+    numbers, seen = {}, {}
+    for url in sources:
+        numbers[url] = seen.setdefault(same_page_key(url), len(seen) + 1)
+    return numbers
+
+
+def same_page_key(url: str) -> str:
+    """The URL without the parts that often differ between copies of one page."""
+    parts = urlparse(url)
+    path = re.sub(r"(/index)?\.html?$", "", parts.path.rstrip("/"))
+    query = f"?{parts.query}" if parts.query else ""
+    return parts.netloc.lower().removeprefix("www.") + path + query
+
+
+def cited_numbers(text: str) -> set[int]:
+    """Every n that appears as [n] in the text."""
+    return {int(n) for n in re.findall(r"\[(\d+)\]", text)}
+
+
+def source_list(body: str, sources: dict[str, str]) -> str:
+    """List the sources the report cites. Numbers skip any source that was read but not used."""
+    first_url = {}
+    for url, n in number_sources(sources).items():
+        first_url.setdefault(n, url)
+    cited = cited_numbers(body)
+    lines = [f"- [{n}] {sources[url]}: <{url}>" for n, url in first_url.items() if n in cited]
+    return "## Sources\n\n" + "\n".join(lines)
