@@ -5,6 +5,7 @@ import sys
 import time
 
 from deep_research_agent.agent import ResearchAgent, is_finished, new_thread_id
+from deep_research_agent.config import missing_settings
 
 
 def main() -> None:
@@ -22,6 +23,8 @@ def main() -> None:
             print(f"{thread_id}  {'finished   ' if finished else 'interrupted'}  {question}")
     elif args.show:
         show(agent, args.show, parser)
+    elif problem := missing_settings():
+        sys.exit(problem)
     else:
         thread_id = args.resume or new_thread_id()
         if args.resume and not agent.get(thread_id):

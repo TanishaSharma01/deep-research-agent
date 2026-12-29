@@ -5,6 +5,7 @@ from types import SimpleNamespace
 import pytest
 
 from deep_research_agent import nodes, verify
+from deep_research_agent.config import REQUIRED
 from deep_research_agent.schemas import Claim, Extraction, Plan, Reflection, SupportCheck, UncitedCheck
 
 ANSWERS = {
@@ -19,6 +20,8 @@ ANSWERS = {
 def searches(monkeypatch):
     """Fake every outside call. Returns the list of searches made."""
     made = []
+    for name in REQUIRED:
+        monkeypatch.setenv(name, "test")
 
     def structured(schema):
         return SimpleNamespace(

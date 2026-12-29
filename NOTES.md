@@ -161,6 +161,14 @@ Five questions, one run each, and I haven't fact-checked the reports against the
 - **My ratings:** the agent averaged 4.5 and the baseline 2.5, and the agent was higher on all 15.
 - **Limit:** the rating is not fully blind. I am the only rater, I built the agent, and only its reports use numbered citations.
 
+## Step 12: README and publishing
+
+- **README:** the problem, a diagram, how to run it, the results, design decisions and limitations.
+- **Demo GIF:** `docs/demo.gif`, made from my screen recording. The waiting is sped up, and the README says so.
+- **Checked:** I followed the README in a fresh copy of the project. The tests passed without any keys, and a real question worked.
+- **Bug fixed:** running without keys gave a long error. Now one line says what is missing from `.env`.
+- **Before publishing:** searched the whole git history for API keys (none found), and removed a stranger's email address that a search result had put in a saved run.
+
 ## Known issues to handle later
 
 - Reports run slightly over the 1,000-word limit (1,058–1,101 words in the last three).

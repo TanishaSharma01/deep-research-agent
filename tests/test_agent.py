@@ -2,7 +2,7 @@
 
 import pytest
 
-from deep_research_agent import nodes
+from deep_research_agent import config, nodes
 from deep_research_agent.agent import ResearchAgent, open_database
 from deep_research_agent.schemas import Finding
 
@@ -62,3 +62,11 @@ def test_a_run_stopped_just_after_research_is_not_finished(searches, tmp_path):
     assert "__metadata__" not in resumed and resumed[-1] == "verify"
     assert agent.runs() == [("run1", "Q?", True)]
     assert len(searches) == 3
+
+
+def test_missing_keys_are_named(monkeypatch):
+    for name in config.REQUIRED:
+        monkeypatch.setenv(name, "test")
+    assert config.missing_settings() == ""
+    monkeypatch.setenv("TAVILY_API_KEY", "")
+    assert "TAVILY_API_KEY" in config.missing_settings()

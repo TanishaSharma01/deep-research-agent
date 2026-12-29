@@ -5,6 +5,7 @@ import re
 import streamlit as st
 
 from deep_research_agent.agent import ResearchAgent, is_finished, new_thread_id
+from deep_research_agent.config import missing_settings
 from deep_research_agent.nodes import cited_numbers, number_sources
 
 
@@ -72,6 +73,9 @@ def show_sources(text: str, state: dict) -> None:
 
 
 st.set_page_config(page_title="Deep Research Agent", page_icon="🔎")
+if problem := missing_settings():
+    st.error(problem)
+    st.stop()
 agent = get_agent()
 
 st.title("Deep Research Agent")

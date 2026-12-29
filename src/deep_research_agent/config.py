@@ -8,6 +8,14 @@ from langchain_core.exceptions import OutputParserException
 
 load_dotenv()
 
+REQUIRED = ("ANTHROPIC_API_KEY", "TAVILY_API_KEY", "LLM_MODEL", "FAST_MODEL")
+
+
+def missing_settings() -> str:
+    """A message naming the settings that are not filled in, or "" if all are."""
+    missing = [name for name in REQUIRED if not os.environ.get(name)]
+    return f"Missing in .env: {', '.join(missing)}. Copy .env.example to .env and fill it in." if missing else ""
+
 
 def fast_model():
     """The cheap model, for planning, extraction and checks."""

@@ -1,7 +1,7 @@
 [project]
 name = "deep-research-agent"
 version = "0.1.0"
-description = "Add your description here"
+description = "A research agent that checks its own citations"
 readme = "README.md"
 authors = [
     { name = "Tanisha Sharma", email = "tanishaofficial30@gmail.com" }
