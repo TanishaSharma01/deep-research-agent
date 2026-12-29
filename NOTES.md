@@ -158,8 +158,8 @@ Five questions, one run each, and I haven't fact-checked the reports against the
 - **The agent's own checker:** 2 of 15 first drafts passed, and 8 passed after the rewrite. The other 7 list their problems.
 - **Bug fixed:** the scorer called a baseline link broken because the report had dropped its tracking code.
 - **Problem hit:** Claude credit ran out halfway. Both scripts skip finished work, so nothing was lost.
-- **Still to do:** my own 1-5 ratings with `evals/rate.py`, then run `evals/score.py` again.
-- **Limit:** the rating is not fully blind, because only one agent uses numbered citations.
+- **My ratings:** the agent averaged 4.5 and the baseline 2.5, and the agent was higher on all 15.
+- **Limit:** the rating is not fully blind. I am the only rater, I built the agent, and only its reports use numbered citations.
 
 ## Known issues to handle later
 

@@ -132,7 +132,7 @@ def table(scores: list[dict]) -> str:
         ("Tokens per report", lambda s: f"{mean(column(s, 'tokens')):,.0f}"),
         ("Claude cost per report", lambda s: f"${mean(column(s, 'cost')):.3f}"),
         ("Searches per report", lambda s: f"{mean(column(s, 'searches')):.1f}"),
-        ("Blind quality rating (1-5)", rating),
+        ("Quality rating (1-5, order shuffled)", rating),
     ]
     lines = ["| | Baseline | This agent |", "|---|---|---|"]
     lines += [f"| {name} | {value('baseline')} | {value('agent')} |" for name, value in rows]
@@ -142,7 +142,7 @@ def table(scores: list[dict]) -> str:
 def rating(system: str) -> str:
     ratings = json.loads(RATINGS.read_text()) if RATINGS.exists() else {}
     values = [r[system] for r in ratings.values()]
-    return f"{mean(values):.1f} (n={len(values)})" if values else "not rated yet"
+    return f"{mean(values):.1f}" if values else "not rated yet"
 
 
 if __name__ == "__main__":
