@@ -1,0 +1,324 @@
+[
+  {
+    "sentence": "Probably not at the $100 per tonne the industry has aimed for, but possibly at a cost that supports a limited role.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The more credible long-run estimates mostly fall between $100 and $600 per tonne by 2050, and two research sources consider the $100 goal unlikely to be met [5][10][11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Scale is as big a barrier as cost: IEA net-zero scenarios call for roughly 70 to 85 million tonnes a year by 2030, far above any reported capacity today [7][8][16].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "On this evidence, direct air capture (DAC) is better treated as an expensive supplement than as a cheap fix.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Current estimates vary widely, and most come from trade sites, vendors or second-hand reports.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "| \u20ac350\u2013500 per tonne | Indicative 2026 market range [3] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| $400\u2013600 per tonne | Operational costs, 2026 [1] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| $480\u2013620 per tonne | Levelized capture cost, first commercial plants [15] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| $500\u20131,000 per tonne | Operating plants [2] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| About $900 per tonne | BloombergNEF industry average, relayed in a LinkedIn post [14] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "These figures are not like-for-like: some cover capture only, while others describe prices or all-in removal.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The $480\u2013620 range also includes Occidental's Stratos plant [15], which another source says is not yet running and puts at an unverified $600\u2013800 [13].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The most useful benchmark is Harvard's Belfer Center, which counts net CO2 removed.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "It expects early full-scale plants coming online towards 2030 to cost $400\u20131,000 per net tonne [10].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "**By 2030, forecasts range from modest to steep declines:**",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- BloombergNEF's reported path reaches about $487 per tonne [14].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- Climeworks, a DAC developer, has projected $250\u2013350, but this excludes storage [4].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- One trade source cites \"credible roadmaps\" to $200\u2013300 [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- A stated goal of $100 by 2030 is a target, not a forecast [6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "It sits well below the other estimates here.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "**By 2050, the research is more cautious than the targets:**",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- A plant-level cost model finds costs could plateau at around $100\u2013600 per tonne, mainly through lower capital costs from aggressive deployment [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- An MIT thesis estimates $100\u2013400 for solid sorbent systems and $100\u2013220 for liquid solvent systems [5].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- Belfer judges $100 unlikely \"even in the longer term\" [10].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- Climeworks describes about $100 by 2050 as an aspiration [4].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A 2021 IEAGHG assessment is more optimistic, at about $194\u2013230 per net tonne for mature plants capturing 1 million tonnes a year [19].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "That depends on cheaper electricity, cheaper capital and lower upfront investment [19].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "By contrast, a 2026 study, reported second-hand, found many projects would cost over $300 even under optimistic assumptions [12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Overall, $100 looks like the bottom of the plausible range rather than its centre.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Roughly $200\u2013400 is a reasonable planning assumption for successful projects, though that is my judgement, not a published forecast.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The IEA scenarios differ by edition or scope:",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "| IEA carbon markets analysis | About 70 Mt a year [7] | About 600 Mt a year [7] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| IEA Direct Air Capture 2022 | More than 85 Mt a year [8] | About 980 Mt a year [8] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The first set covers DAC capacity for both CO2 storage and CO2 utilisation [7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A Medium post attributes to the IEA a count of 84 plants with about 569,000 tonnes of combined annual capacity in early 2026 [16].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "If that is right, capacity would need to grow more than 120-fold to reach even the lower 2030 figure.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Cost matters greatly at these volumes.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "As simple arithmetic, 600 million tonnes a year would cost $60 billion annually at $100 per tonne, or $180 billion at $300.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Cheap, clean heat:** About 80% of the energy used by DAC with storage goes to heat for regeneration, making low-cost, low-emission energy critical [20].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Early deployment despite high costs:** The modelled cost declines depend on aggressive building, so waiting for DAC to become cheap could prevent it from doing so [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Cheaper finance:** Cost of capital and upfront investment are among the main drivers of the lower mature-plant estimate [19].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **What counts as \"cheap enough\".** The findings give no carbon price, climate-damage value or cost comparison with specific alternatives, so there is no firm affordability threshold here.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Real operating costs.** Stratos's cost has not been confirmed by operating data [13], and many current figures rest on weak or secondary sources.",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Actual capacity.** IEA publications cite roughly 0.01 Mt a year [7][8], against about 0.57 Mt in the Medium post [16].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Different dates may explain some of the gap, but the findings do not settle it.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Who pays.** The findings do not show whether governments or carbon markets would fund hundreds of millions of tonnes a year at $200 or more.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  }
+]

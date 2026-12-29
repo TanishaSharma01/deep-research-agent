@@ -1,0 +1,43 @@
+{
+  "id": "15",
+  "domain": "technology",
+  "question": "Is WebAssembly replacing containers for server-side workloads?",
+  "system": "baseline",
+  "report": "# Is WebAssembly replacing containers for server-side workloads?\n\n# Research Report: Is WebAssembly Replacing Containers for Server-Side Workloads?\n\n## Summary\n\nAcross the five sources, the consensus is that WebAssembly (Wasm) is **not replacing containers** for server-side workloads. It is establishing a narrower niche: short-lived, stateless, multi-tenant, and edge-oriented execution, where its fast cold starts, small footprint, and capability-based sandboxing offer clear advantages. Containers remain the better fit for long-running services with complex state. The sources frame Wasm and containers as complementary tools, and the more cautious ones say the two will coexist. The evidence here is qualitative, drawn from blog posts and truncated excerpts, so the strength of these claims is limited.\n\n## Key Findings\n\n- **Consensus is complementarity, not replacement.** Pavan Rangani states that \"Wasm is not replacing Docker \u2014 it is complementing it,\" and AnhTu.dev makes a similar point. The candede.com analysis describes Wasm as \"a narrower\u2014and increasingly credible\u2014execution class,\" not a successor to Docker, Kubernetes, or Linux containers.\n\n- **Wasm's strongest use cases are specific.** Sources consistently point to:\n  - Sub-millisecond cold starts for serverless and edge functions\n  - Sandboxed execution of untrusted or third-party plugin code\n  - Memory efficiency for IoT, embedded, and high-density hosting\n  - Polyglot component composition across languages\n\n- **Containers remain preferable for stateful, long-running services.** AnhTu.dev notes that containers \"are still a good fit for long-running services with complex state,\" while Wasm \"shines where you need super-fast cold start, high workload density, and strong isolation.\"\n\n- **The edge is where Wasm has already gained traction.** DevOpsBoys reports that Cloudflare Workers, Fastly Compute, and Vercel Edge Functions run Wasm in production. This is the strongest adoption signal in the set, though the excerpt does not quantify it.\n\n- **WASI's capability model is a security differentiator.** Daymain.com explains that WASI lets the host grant specific access to files, sockets, and other resources, rather than exposing a full assumed operating system environment. The same source describes WASI as \"best suited to small, portable and short-lived workloads.\"\n\n- **Performance gains depend on configuration.** Daymain.com notes that ahead-of-time (AOT) compilation can improve image size and cold-start time, but that \"runtime choice, I/O and execution mode change the result.\" Performance claims should therefore be treated as workload-dependent.\n\n- **Ecosystem maturity is a real obstacle.** AnhTu.dev identifies the runtime ecosystem as \"one of the biggest obstacles to server-side\" adoption. The excerpt is truncated, but it suggests tooling and runtime fragmentation still constrain general-purpose use.\n\n- **Some claims outrun the evidence.** DevOpsBoys describes an \"order of magnitude difference in startup time, size, and overhead,\" but the excerpt provides no benchmarks to support it. The headline (\"will challenge containers\") is also forward-looking rather than descriptive of current deployments.\n\n## Conclusion\n\nWebAssembly is not replacing containers for server-side workloads. It is carving out a credible role in edge computing, serverless functions, and plugin sandboxing, where its startup and isolation properties matter most. For general-purpose, long-running, stateful services, containers remain the default. Teams evaluating Wasm should benchmark their own workloads, because the sources agree that results vary with runtime, I/O pattern, and compilation mode.\n\n## Sources\n\n1. Rangani, P. \"WebAssembly in 2026: Beyond the Browser into Server-Side Computing.\" *Pavan Rangani Blog.* https://blogs.pavanrangani.com/webassembly-beyond-browser\n2. \"WebAssembly & WASI 2026: A Cross-Platform Runtime Replacing Containers?\" *AnhTu.dev.* https://anhtu.dev/webassembly-wasi-2026-cross-platform-runtime-replacing-containers-1110\n3. \"Server-Side WebAssembly and WASI vs. Containers: When to Use Each.\" *Daymain.* https://www.daymain.com/en/articles/665-server-side-webassembly-wasi-alternative-to-containers\n4. \"WebAssembly on the Server Will Challenge Containers for Lightweight Workloads.\" *DevOpsBoys.* https://www.devopsboys.com/blog/wasm-will-challenge-containers-2026\n5. \"WebAssembly vs Containers: Stateless Compute Boundary.\" *Candede.* https://www.candede.com/articles/wasm-vs-docker\n\n*Note: Sources 1\u20135 are practitioner blogs, and the analysis is based on search excerpts rather than full articles. Independent benchmarks or adoption surveys would strengthen these conclusions.*\n",
+  "latency_s": 10.8,
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1309,
+      "output_tokens": 2210
+    }
+  },
+  "searches": 1,
+  "evidence": [
+    {
+      "url": "https://blogs.pavanrangani.com/webassembly-beyond-browser",
+      "title": "WebAssembly in 2026: Beyond the Browser into Server-Side Computing | Pavan Rangani",
+      "text": "# WebAssembly in 2026: Beyond the Browser into Server-Side Computing\n## When to Choose Wasm Over Containers\nWasm is not replacing Docker \u2014 it is complementing it. Here is when each makes sense:\n\nChoose Wasm when:\n- Sub-millisecond cold starts matter (serverless, edge functions).\n- You need sandboxed plugin execution for untrusted code.\n- Memory efficiency is critical (IoT, embedded, high-density hosting).\n- You want polyglot component composition across languages.\nStick with containers when:"
+    },
+    {
+      "url": "https://anhtu.dev/webassembly-wasi-2026-cross-platform-runtime-replacing-containers-1110",
+      "title": "WebAssembly & WASI 2026: A Cross-Platform Runtime Replacing Containers? | AnhTu.dev",
+      "text": "# WebAssembly & WASI 2026: A Cross-Platform Runtime Replacing Containers?\n## Wasm vs Container \u2014 A Real-World Comparison\n#### A realistic take\n\nWasm doesn't replace containers in every scenario. Containers are still a good fit for long-running services with complex state. Wasm shines where you need super-fast cold start, high workload density, and strong isolation \u2014 serverless functions, edge computing, plugin systems.\n\n## The Runtime Ecosystem in 2026\n\nOne of the biggest obstacles to server-sid"
+    },
+    {
+      "url": "https://www.daymain.com/en/articles/665-server-side-webassembly-wasi-alternative-to-containers",
+      "title": "Server-Side WebAssembly and WASI vs. Containers: When to Use Each",
+      "text": "# Where Server-Side WebAssembly Makes More Sense Than Containers\n## Key points\n* WASI is not a blanket replacement for containers; it is best suited to small, portable and short-lived workloads.\n* Its capability model lets the host grant specific access to files, sockets and other resources instead of exposing an assumed operating system environment.\n* Ahead-of-time WebAssembly can improve image size and cold-start performance, but runtime choice, I/O and execution mode change the result. [...] "
+    },
+    {
+      "url": "https://www.devopsboys.com/blog/wasm-will-challenge-containers-2026",
+      "title": "WebAssembly on the Server Will Challenge Containers for Lightweight Workloads | DevOpsBoys",
+      "text": "# WebAssembly on the Server Will Challenge Containers for Lightweight Workloads\n## What Makes Wasm Different From Containers\nThat's not a marginal improvement. That's an order of magnitude difference in startup time, size, and overhead.\n\n## Where Wasm Makes Sense Today\n\n### 1. Edge Computing\n\nThis is where Wasm already won. Cloudflare Workers, Fastly Compute, and Vercel Edge Functions all run Wasm. When you need to execute code in 300+ locations worldwide with sub-millisecond cold starts, contai"
+    },
+    {
+      "url": "https://www.candede.com/articles/wasm-vs-docker",
+      "title": "WebAssembly vs Containers: Stateless Compute Boundary |...",
+      "text": "# WebAssembly vs Containers: Stateless Compute Boundary\nThat distinction captures the state of server-side WebAssembly in 2026. Wasm is not replacing Docker, Kubernetes, or Linux containers. It is establishing a narrower\u2014and increasingly credible\u2014execution class for short-lived, stateless, multi-tenant, and edge-oriented code."
+    }
+  ],
+  "cost": 0.0012
+}

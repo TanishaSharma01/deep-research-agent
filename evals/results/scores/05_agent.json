@@ -1,0 +1,268 @@
+[
+  {
+    "sentence": "On balance, the evidence here suggests open-plan offices reduce face-to-face interaction rather than increase it, but it does not settle whether they reduce collaboration itself.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The most detailed study found face-to-face time fell by roughly 70% after two companies moved to open-plan space, while electronic messaging rose [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Other studies report more communication in open layouts, and a systematic review of 31 studies found the expected collaboration benefit \"was not consistently demonstrated\" [7][8][9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The safest reading is that open plan cannot be relied on to boost collaboration.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The key study is Bernstein and Turban (2018), which measured interaction before and after moves to open-plan offices at two company headquarters [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **First company:** face-to-face time over 15 days fell from 5,266 to 1,492 minutes, about 72% [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "One account puts this at 5.8 to 1.7 hours per person per day, among 52 employees wearing sociometric badges [6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Second company:** face-to-face time fell by 67\u201371%, depending on the analysis [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Several other sources give the drop as 73% [3][4][5].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "These appear to be reports of the same research, so they should not be counted as independent confirmation.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "A Journal of Corporate Real Estate paper goes further, stating that \"most empirical research\" shows open-plan offices decrease interaction, job satisfaction and productivity [8].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Email and messaging rose as face-to-face time fell [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The size of the shift is reported inconsistently:",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "| [6], first company | +56% | +67% |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| [4] | +67% | +75% |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| [3] | +67% | not given |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The direction is consistent, but the exact figures should be treated with caution because these are secondary accounts.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "This matters because less talking is not automatically less collaboration.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The study's evidence on work performance came only from reports by one company's executives [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Some research points the other way:",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Proximity:** a paper hosted by Steelcase cites studies from 2002 and 2011 finding that open plan enables impromptu interactions and increased collaboration because co-workers are closer together [7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Visibility:** Zahn (1991) found that the more visible people were to one another, the longer they spent talking face to face [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Sociability:** the Journal of Corporate Real Estate paper also cites findings of increased communication among colleagues and more group sociability [8].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "This evidence is less persuasive as presented here.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The findings give no effect sizes or measurement details for these studies, whereas Bernstein and Turban report measured changes in interaction time [1][7][8].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Zahn's result also concerns visibility, which is not the same as a move to open plan [1].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Do not justify open plan on collaboration alone.** The expected benefit was not consistently demonstrated across the 31-study review [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **If you do move, measure the results.** Track face-to-face time, messaging and work outcomes before and after, ideally against a comparable team that stays put.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Watch well-being too.** In a simulated office experiment, open-office noise did not reduce cognitive task performance, but it worsened psychological well-being on measures including mood and heart rate [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Whether the layout caused the drop.** Bernstein and Turban's study had no random assignment or concurrent comparison group, so other changes could have contributed [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Whether the effect lasts.** The post-move data was collected two months after the move, according to one account [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The findings include no longer-term follow-up.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **How far it generalises.** The headline figures come from two companies [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Whether collaboration quality changed.** Interaction time is a proxy, and the study did not measure focus, stress or satisfaction [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **How to reconcile the literature.** The Journal of Corporate Real Estate paper reports both increased communication and decreased interaction, and cites Brennan et al. (2002) for both [8].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The findings do not explain the conflict.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **How reliable the summaries are.** Much of this brief rests on secondary accounts, including blogs and commercial sites, rather than the original papers.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The 31-study review is known here only through one such summary [9].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  }
+]

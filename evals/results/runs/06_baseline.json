@@ -1,0 +1,43 @@
+{
+  "id": "06",
+  "domain": "health",
+  "question": "Does intermittent fasting work better than ordinary calorie restriction for weight loss?",
+  "system": "baseline",
+  "report": "# Does intermittent fasting work better than ordinary calorie restriction for weight loss?\n\n# Research Report: Does Intermittent Fasting Work Better Than Ordinary Calorie Restriction for Weight Loss?\n\n## Summary\n\nWhen total calorie intake is matched, intermittent fasting (IF) and continuous daily calorie restriction produce broadly similar weight loss. Systematic reviews and randomized controlled trials (RCTs) report small differences, usually 1 to 2 kg or less over a year, and these are often not statistically significant. Both approaches produce meaningful weight loss, and the gap between them is smaller than many people assume. The most consistent exception is a 2025 trial of a milder 4:3 fasting pattern, which showed a modest edge, mainly attributed to better adherence rather than a distinct metabolic effect. Some single-study findings suggest larger benefits when IF is combined with higher protein intake, but these need replication.\n\nThe sources are secondary summaries and blogs, not primary papers, so the specific figures below should be checked against the original studies before being relied on.\n\n## Key Findings\n\n- **No consistent advantage for IF on weight loss when calories are matched.** Multiple reviews and meta-analyses find roughly equivalent results for IF and continuous calorie restriction.\n- **Cochrane-style review:** One source reports a review of 21 studies with 1,430 participants with overweight or obesity. It found IF produced about 0.33% additional weight loss compared with standard dieting, a difference described as statistically insignificant. I could not verify this from the primary review in these results.\n- **TREATY trial:** A source describes this trial (attributed to NEJM) as finding that time-restricted eating did not produce significantly greater fat loss than daily calorie restriction when total calories were matched.\n- **Largest one-year trials:** Differences are reported at about 1 to 2 kg or less, usually not statistically significant.\n- **2025 4:3 fasting RCT (Annals of Internal Medicine, per one source):** The 4:3 pattern showed a modest advantage of about 2.89 kg at 12 months. The authors' explanation, as reported, is that participants adhered to it better, not that it was metabolically superior.\n- **Protein combined with IF (single study):** One source reports that an IF plus higher-protein group lost 9% of body weight versus 5% for calorie restriction, with a 33% versus 14% reduction in visceral fat, and reduced hunger. This is a single trial and should be treated as preliminary.\n- **Adherence is a key variable.** Whichever method people can sustain tends to produce more weight loss, which suggests the choice should favor the approach a person can maintain.\n\n## Caveats\n\n- Most sources are secondary summaries or commercial blogs. Several citations could not be verified against primary literature.\n- Fasting protocols vary widely (time-restricted eating, alternate-day fasting, 5:2, 4:3), so conclusions about \"IF\" may not apply equally to all patterns.\n- Trial durations, populations, and adherence measures differ, which limits direct comparison.\n- Long-term outcomes beyond 12 months and effects on health markers beyond weight are less well covered in these sources.\n\n## Sources\n\n1. thrive.md, \"Is Intermittent Fasting Better Than Plain Calorie Restriction?\" https://thrive.md/blog/intermittent-fasting-vs-calorie-restriction\n2. Clinically Spoken (Substack), \"Intermittent Fasting vs. Caloric Restriction: What 2024\u201325 RCTs Actually Show.\" https://clinicallyspoken.substack.com/p/intermittent-fasting-vs-caloric-restriction\n3. Fitonomy, \"Does Intermittent Fasting Work for Fat Loss? (2026).\" https://fitonomyapp.com/en/blog/does-intermittent-fasting-work-for-fat-loss\n4. Auma\u00ef, \"Intermittent Fasting: What Science Really Says (2026).\" https://www.aumai.app/blog/intermittent-fasting-science-verdict\n5. WisPaper, \"Does intermittent fasting outperform daily calorie restriction for weight loss?\" https://wispaper.ai/en/research/intermittent-fasting-calorie-restriction\n",
+  "latency_s": 9.8,
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1313,
+      "output_tokens": 2019
+    }
+  },
+  "searches": 1,
+  "evidence": [
+    {
+      "url": "https://thrive.md/blog/intermittent-fasting-vs-calorie-restriction",
+      "title": "Is Intermittent Fasting Better Than Plain Calorie Restriction? \u2014 thrive.md",
+      "text": "# Is Intermittent Fasting Better Than Plain Calorie Restriction?\nThe short answer: for most people, no. When total calories match, randomized trials find that intermittent fasting and daily calorie restriction produce similar weight loss. The largest one-year trials show differences of about 1 to 2 kilograms or less, usually not statistically significant. One 2025 trial gave a milder 4:3 fasting pattern a modest edge of 2.89 kilograms at 12 months, mainly because people stuck to it better. The b"
+    },
+    {
+      "url": "https://clinicallyspoken.substack.com/p/intermittent-fasting-vs-caloric-restriction",
+      "title": "Intermittent Fasting vs. Caloric Restriction: What 2024\u201325 RCTs Actually Show",
+      "text": "# Intermittent Fasting vs. Caloric Restriction: What 2024\u201325 RCTs Actually Show\n## Key Takeaways\n* Both intermittent fasting and continuous caloric restriction produce meaningful weight loss. The gap between them is smaller than most people assume.\n* The landmark NEJM TREATY trial found that time-restricted eating did not produce significantly greater fat loss than daily caloric restriction when total calories were matched.\n* A 2025 RCT published in Annals of Internal Medicine found that 4:3 int"
+    },
+    {
+      "url": "https://fitonomyapp.com/en/blog/does-intermittent-fasting-work-for-fat-loss",
+      "title": "Does Intermittent Fasting Work for Fat Loss? (2026)",
+      "text": "# Is it actually better than just eating less?\nThis is the key question, and the research answer is remarkably consistent: no, not meaningfully. Multiple systematic reviews and meta-analyses have compared intermittent fasting head to head against plain continuous calorie restriction (eating a bit less every day), and they find roughly equivalent results for weight loss, with no significant advantage for fasting once calories are accounted for.\n\nThe individual trials tell the same story."
+    },
+    {
+      "url": "https://www.aumai.app/blog/intermittent-fasting-science-verdict",
+      "title": "Intermittent Fasting: What Science Really Says (2026) | Auma\u00ef",
+      "text": "# Intermittent Fasting: Science Finally Has a Verdict\n## What the Cochrane Study Found\nThe Cochrane Library analyzed 21 studies involving 1,430 participants who were overweight or obese. The verdict is clear: compared to standard calorie-restricted diets, intermittent fasting produces little to no difference in weight loss.\n\n> Stat: Intermittent fasting resulted in just -0.33% additional weight loss compared to standard dieting \u2014 a statistically insignificant difference across 21 studies and 1,4"
+    },
+    {
+      "url": "https://wispaper.ai/en/research/intermittent-fasting-calorie-restriction",
+      "title": "Does intermittent fasting outperform daily calorie restriction for weight loss?",
+      "text": "# When might intermittent fasting be the better choice?\nThe IF-P group lost 9% of body weight versus 5% for calorie restriction, and crucially, lost 33% of visceral fat versus 14%\u2014a much larger reduction in the dangerous fat around internal organs [\\[6\\]](#paper-6). The IF-P group also reported a 17% decrease in desire to eat, while the calorie-restriction group reported a 1% increase [\\[6\\]](#paper-6). These findings suggest that combining IF with higher protein intake may amplify fat loss and "
+    }
+  ],
+  "cost": 0.0011
+}

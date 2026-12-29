@@ -112,7 +112,10 @@ def main():
             "latency_s": round(latency, 1),
             "input_tokens": usage["input_tokens"],
             "output_tokens": usage["output_tokens"],
-            "search_results": [{"url": r.get("url"), "title": r.get("title")} for r in result["search_results"]],
+            "search_results": [
+                {"url": r.get("url"), "title": r.get("title"), "content": (r.get("content") or "")[:500]}
+                for r in result["search_results"]
+            ],
         }
         args.save.parent.mkdir(parents=True, exist_ok=True)
         args.save.with_suffix(".md").write_text(f"# {args.query}\n\n{result['report']}\n")

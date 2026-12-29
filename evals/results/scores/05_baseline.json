@@ -1,0 +1,156 @@
+[
+  {
+    "sentence": "The search results point toward open-plan offices **reducing face-to-face collaboration**, not increasing it, and the evidence is concentrated in one field study.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The most cited finding is that moving from cubicles to open-plan layouts at two large companies cut face-to-face interaction sharply (about 70%, per the sources), while email and instant messaging rose.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Most sources reach their conclusions by citing this same study, so the results are not independent confirmation.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Whether open-plan layouts \"reduce collaboration\" overall depends on whether digital communication counts as collaboration.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The sources suggest it only partly compensates for lost in-person contact.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Face-to-face interaction fell sharply.** Sources consistently report a drop of roughly 70% after a move to open-plan layouts, citing Bernstein & Turban (2018) as a field study at two large companies.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Digital communication partly offset the loss.** Email and instant messaging rose after the move, so total communication did not fall as much as in-person contact.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Sources describe this as only a partial substitute.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **The proposed mechanism is cited.** One source argues that constant visibility works as a cue of being monitored, which may discourage interaction.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "This explanation is plausible but is not directly tested in the results.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Physical proximity still matters.** One source argues that proximity genuinely drives informal communication, but that open-plan layouts rarely exploit this reliably.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The benefit of proximity is real; open-plan design simply does not deliver it consistently.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Privacy and noise complaints recur.** A review-style source reports that complaints about noise and privacy appear repeatedly across studies, which may contribute to workers withdrawing into headphones, screens, or messaging.",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Productivity concerns are reported but less developed.** One source says earlier studies found open-plan offices reduce productivity, though the excerpt suggests these studies did not fully account for the proposed collaboration benefits.",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Claims of a broad evidence base are unverified.** One source references \"23 studies,\" but the excerpt does not show them, so the breadth of support cannot be confirmed from these results.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Concentrated source base:** Nearly all quantitative claims trace to one study (Bernstein & Turban, 2018).",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The \"70%\" figure is repeated across sources but is not independently replicated in these results.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Small sample:** The primary study covers two companies, which limits generalizability.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Secondary sourcing:** Most results are blogs, social media posts, and summaries rather than the original research.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Some attribute the study to \"Harvard\" and others simply to \"a study,\" so readers should check the original paper before citing specifics.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Definition dependence:** \"Collaboration\" is largely measured as face-to-face interaction.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "If digital exchange is included, the net effect may look smaller.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  }
+]

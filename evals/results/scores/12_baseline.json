@@ -1,0 +1,191 @@
+[
+  {
+    "sentence": "The search results do not support a clear yes or no.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "SMR costs today appear higher than solar and wind, and comparable to or above large nuclear.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Projected costs for mature, \"Nth-of-a-kind\" (NOAK) designs fall toward ranges that could compete with gas combined-cycle plants on a decarbonized basis, but those figures are projections rather than demonstrated outcomes.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The most favorable competitiveness claims come from developers and advocates, and the most cautionary evidence is the cost escalation of NuScale's canceled Carbon Free Power Project (CFPP).",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Microreactors are generally described as competitive only within their small-scale niche (remote sites, mining, military), not against grid-scale low-carbon sources.",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": false
+  },
+  {
+    "sentence": "The sources provide no direct, like-for-like comparison with solar, wind, or storage-backed renewables, so that conclusion is incomplete.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Cost-escalation risk is real.** NuScale's CFPP cancellation, where estimated costs rose from about $5.3B to $9.2B, is cited as evidence that small reactors can suffer the same cost overruns as large reactors (smrintel.com).",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **First-of-a-kind (FOAK) costs are high.** One estimate puts FOAK SMR electricity at roughly $80\u2013150/MWh, which is competitive with large nuclear but not with solar or wind (smrintel.com).",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Nth-of-a-kind costs are the key uncertainty.** Estimates fall to roughly $50\u201380/MWh once designs are standardized and manufacturing is repeated.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "This depends on learning-curve assumptions that have not yet been demonstrated at scale (smrintel.com).",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Projected LCOE for mature designs is in the $60\u201390/MWh range by the early 2030s.** Market-research sources describe this as competitive with combined-cycle gas on a fully decarbonized basis.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "This is a forecast from a market report, not an independent cost study (Dataintelo).",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Capital cost is above large reactors.** An older academic estimate puts SMR overnight capital cost at about $4,500\u20135,350/kW, roughly 6\u201326% higher than the average large reactor.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "That study also compared SMRs against coal and gas combined-cycle plants (ResearchGate).",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The snippet is garbled and its figures should be checked against the original paper.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Developer claims favor SMRs for firm, low-carbon power.** UAMPS, the developer behind the Carbon Free Power Project, says it found its SMR project cost-competitive with renewables plus battery backup, green hydrogen, and fossil fuel with carbon capture and storage (NLI).",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "This is a self-assessment by a project sponsor.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Microreactors are a niche.** A review cited in a LinkedIn opinion piece found microreactors \"are not cost competitive with large nuclear plants but they are competitive with technologies with similar scale,\" which points to remote communities, mining, and military installations as the strongest use cases (LinkedIn).",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| smrintel.com | Industry explainer | Useful for range estimates; the 2026 date and specific figures should be verified against primary sources |",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| NLI (Northern Lights, Inc.) | Project-sponsor advocacy | Competitiveness claims are self-reported and not independently verified |",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Dataintelo | Commercial market report | Forecasts are likely optimistic and not peer-reviewed |",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| ResearchGate paper | Academic study (older) | Text is partly garbled; figures need verification against the original |",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| LinkedIn opinion piece | Opinion | Secondhand citation of a review; treat as a pointer to primary literature |",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- No direct LCOE comparison with utility-scale solar, onshore/offshore wind, or solar/wind plus storage in the same cost basis.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- No peer-reviewed analysis of NOAK cost assumptions.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Limited treatment of financing costs, construction timelines, and grid-integration value (firm capacity, dispatchability).",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- No data on the actual cost of any operating commercial SMR.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  }
+]

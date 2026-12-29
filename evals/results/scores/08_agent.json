@@ -1,0 +1,331 @@
+[
+  {
+    "sentence": "The best blood tests, which measure a protein called p-tau217, are roughly 82\u201388% sensitive and 86\u201389% specific for Alzheimer's-related brain changes in pooled studies [1][2][3].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "In people who already have cognitive symptoms, some tests reach about 90% accuracy, similar to spinal fluid tests [5][12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "They are much less reliable for confirming disease in low-risk people, where one model suggests more than half of positive results would be false [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "They are also weak at predicting who will later develop dementia [13][14].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Three meta-analyses of plasma p-tau217 give broadly similar results:",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "| Pooled analysis reported in a trade publication [2] | Amyloid PET or spinal fluid | 88.1% | 88.7% |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Fagan nomogram meta-analysis [1] | Biomarker-defined Alzheimer's | 85.4% | 88.0% |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| 30 studies [3] | Amyloid PET | 82% | 86% |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Same 30 studies [3] | Tau PET | 83% | 83% |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The 88.1% and 88.7% figures are cited here from a trade publication article [2].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Higher figures exist but deserve more caution.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "A preprint in Chinese cohorts reported 95.0% sensitivity and 96.0% specificity, but it had not been peer reviewed and compared Alzheimer's patients with healthy controls [4].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The pooled estimates are the better guide.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "This is where the evidence is most encouraging.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Compared with spinal fluid tests:** One measure, %p-tau217, was clinically equivalent to FDA-approved spinal fluid tests at classifying amyloid PET status, with an AUC of 0.95\u20130.97 for both [5].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "In cognitively impaired groups, its accuracy, positive predictive value and negative predictive value were all 89\u201390% for amyloid PET [5].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "They were 87\u201388% for tau PET [5].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **In clinics:** The PrecivityAD2 test was 90% accurate against spinal fluid analysis among 1,213 primary and secondary care patients with cognitive symptoms [12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Compared with doctors alone:** Among 515 patients seen in primary care, the same test was around 90% accurate, while primary care physicians were 63% accurate at identifying Alzheimer's [7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Cutoffs also matter.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "A 2024 study of PrecivityAD2 in more than 1,200 patients found a positive predictive value of 91% and a negative predictive value of 92% with a single cutoff [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Using two cutoffs raised both to 95% [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "These figures come from an announcement about the test's maker, C2N Diagnostics, although the underlying study was published in JAMA [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The same test performs differently depending on how common Alzheimer's pathology is in the group tested.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "In a modelled group of 1,000 adults where 10% have the pathology [2]:",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- 88 people would test true positive and 102 would test false positive [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- A positive result would be correct only 46.3% of the time [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- A negative result would be correct 98.5% of the time [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "In low-risk settings, the test is therefore better at ruling Alzheimer's pathology out than confirming it.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Positive results there need clinical review or confirmatory testing [2].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A separate report says the Lumipulse test wrongly flagged 30 of 75 patients (40%) whose earlier PET or spinal fluid tests were definitively negative [8].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "This is a small sample reported by a blog, so it is a warning sign rather than a reliable error rate [8].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Other factors can also mislead.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "One study reportedly showed that the heart medication Entresto can alter A\u03b242/40 levels and cause a false positive [10].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "That finding concerns A\u03b242/40, not p-tau217 [10].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Two long-running cohorts show that blood markers are only modest forecasters:",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Sweden:** Among 2,148 dementia-free adults followed for up to 16 years, markers including p-tau217 had 10-year AUCs of 70.9\u201382.6% [13].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Negative predictive values exceeded 90%, but positive predictive values were low, reaching only 43% when p-tau217 was combined with NfL or GFAP [13].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Whitehall II:** Over a median follow-up of 12.2 years, positive predictive values were 16.4\u201323.5% and sensitivity was 41.7\u201359.5% [14].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Negative predictive values were 92.3\u201394.7% [14].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A positive result in someone without dementia should therefore not be read as a forecast that dementia will follow.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **How well each brand performs:** The Alzheimer's Association's 2026 guideline update says only that some commercially available tests meet its pre-specified thresholds [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **How firm the clinical guidance is:** That guideline recommendation covers specialised care, is conditional and rests on low-certainty evidence [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Real-world accuracy in low-risk groups:** The 46.3% figure is a modelled illustration, not an observed result [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The encouraging primary care results involved patients being evaluated for symptoms, so they may not apply to screening [12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Which pooled estimate is closest:** Sensitivity ranges from 82% to 88% across the meta-analyses, and the findings do not explain the difference [1][2][3].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **How independent the PrecivityAD2 results are:** The reports of about 1,200 patients appear to describe the same or overlapping study populations, so they should not be counted as separate confirmation [11][12].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  }
+]

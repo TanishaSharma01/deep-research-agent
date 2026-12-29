@@ -1,0 +1,107 @@
+[
+  {
+    "sentence": "Recent research suggests blood tests can identify Alzheimer's-related brain changes with substantial accuracy, reported at roughly 90% in some studies.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The strongest figure comes from a study of patients with cognitive symptoms seen in primary care and specialized memory clinics, where the blood test outperformed clinicians working without it.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Earlier work from Washington University in St.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Louis reported about 94% accuracy, but that result concerns predicting amyloid buildup in the brain, which is a biological marker, not a clinical diagnosis.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Accuracy figures depend heavily on the population studied and the reference standard used, and the available sources are summaries and press materials rather than full study data, so the numbers should be read as promising but preliminary.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Clinical accuracy (~90%):** A blood test was about 90% accurate in identifying Alzheimer's disease in patients with cognitive symptoms seen in primary care and at specialized memory care clinics (AAIC 2024).",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Comparison with clinicians:** Without the blood test, primary care physicians were about 63% accurate and specialists about 73% accurate in the same study, a substantial gap if the test's performance holds.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Early amyloid detection (~94%):** Researchers at Washington University School of Medicine measured the amyloid beta protein in blood and used it to predict whether amyloid had accumulated in the brain.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Accuracy reached about 94% when blood amyloid levels were combined with age and the APOE4 genetic variant, and the work was reported as useful for identifying early brain changes before symptoms appear.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Potential benefits:** Experts describe blood tests as a simpler, less invasive, and less costly alternative to brain scans and spinal taps, which are currently used for confirmation.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Confirmed tests could also speed recruitment for clinical trials and shorten diagnostic wait times.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Caveats:** Media coverage notes ongoing questions about accuracy and how the tests fit into clinical practice.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A 90% accuracy rate still implies a meaningful share of misclassified patients, and results from research settings may differ in routine primary care.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Evidence gaps:** The sources provided are press summaries and partial excerpts.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Sample sizes, confidence intervals, false positive and false negative rates, and performance across diverse populations are not reported in the available material and should be checked in the original publications.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  }
+]

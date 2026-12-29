@@ -1,0 +1,317 @@
+[
+  {
+    "sentence": "Probably not by much, on current evidence.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Most studies find that school phone bans make little or no measurable difference to students' mental health, and one large Icelandic study found no meaningful change in depressive symptoms or anxiety [2][9][11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Effects on grades are mixed: the largest US study here found average test score effects close to zero, while some other studies found gains, sometimes larger for low achievers or only after a year [4][5][8].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Bans may still be worthwhile for other reasons, but these findings do not support promising large gains in either area.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "**Reviews and larger studies point to no clear effect.**",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- A 2026 rapid review found no overall improvement in mental wellbeing, anxiety or depression from restrictive phone policies in the studies it identified [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- In Iceland, 22 of 70 schools introduced a ban between 2018 and 2023 [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Bans were not associated with meaningful changes in depressive symptoms (\u03b2 0.65, 95% CI 0.01 to 1.30) or anxiety (\u03b2 0.21, 95% CI \u22120.08 to 0.50) [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The depression estimate leaned towards slightly stronger symptoms in schools with bans [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- The same study reportedly found no significant change in in-person bullying or cyberbullying [12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- A study of 20 English secondary schools found well-being estimates that were uncertain and close to zero, so it did not show clear benefit or harm [9].",
+    "cited": true,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "- A 2026 working paper on early US state bans found no clear evidence of lower overall screen time or better psychological well-being [10].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "**Some evidence points the other way.**",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- An analysis of South Australia's statewide ban found small but statistically significant reductions in psychological distress and negative affect [3].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- A national US study of strict pouch policies linked the first year to lower student well-being and more disciplinary problems [10].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- One of the authors of a Florida study says students there report improved well-being after a short negative period, but he was describing evidence planned for a future version of the paper [13].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The \"little or no effect\" reading is better supported, because it recurs across a review and studies in several countries [2][9][10][11].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The South Australian result is a single, small effect, known here only through a secondary summary [3].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Allcott et al. | 4,608 US public schools, lockable pouches | About \u22120.003 student-level standard deviations (SD); gains above about 0.007 ruled out [4] |",
+    "cited": true,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "| Harvard-led study | 844 US pouch schools | Reading and math growth up about 0.01 SD a year [6] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Figlio and Ozek | One Florida district | No change in year 1; up 1.1 percentiles on average in year 2 [8] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Beland and Murphy (2015) | 91 English high schools | Up 6.41% of an SD (about 0.06 SD) [5][8] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Sungu et al. | 16,683 college students in India | GPA up 0.073 SD [4] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "**The two US pouch studies differ, but both effects are tiny.** The Allcott study is described as peer reviewed, while the Harvard-led study was not yet peer reviewed [4][6].",
+    "cited": true,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "That favours the near-zero estimate for now, although the results may not be directly comparable because the Harvard-led figure measures yearly growth [4][6].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "**The strongest positive trial was not in schools.** The Indian study was a randomised controlled trial, but it collected college students' phones at the start of lectures [4].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "It suggests that removing phones in class can help, but not that a school-wide ban will have the same effect [4].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "**The wider literature is inconsistent.** A January 2025 rapid review of high-income countries found \"limited and inconsistent evidence\" that bans improve attainment [15].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Lower achievers:** In England, the lowest achievers gained 14.23% of an SD, more than double the average gain [5].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Schools that enforce the rule:** The English study found no significant gain where bans were not followed [5].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Older students, possibly:** In the national US study, effects were slightly positive in high schools, especially in math, and slightly negative in middle schools [8].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Florida's second-year gains were 1.3 percentiles in middle and high schools [8].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Schools past the first year:** Florida's test gains appeared only in year 2, and the US pouch study linked the first year to more discipline problems [8][10].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "National restrictions are now common: UNESCO reports them in 58% of countries as of March 2026, up from 24% in June 2023 [7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Popularity is not evidence of effect, and the details of these policies vary substantially [7].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "If you are considering a ban, the findings suggest three things:",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Treat it as one measure among several, since the Iceland authors conclude that bans \"implemented in isolation may be insufficient\" to improve adolescent mental health at population level [11].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- Plan for enforcement and a potentially difficult first year [5][10].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- Judge academic results over more than one year, and check low achievers separately [5][8].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Whether benefits grow over time.** The Florida evidence of later gains comes from one district and a working paper [8].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Whether well-being recovers after a dip.** The Florida claim rests on an author's preview of future results [13].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Why studies disagree.** The policies differ, from lockable pouches to school-wide bans to collection at lectures, and the findings do not isolate which design works best [4][8][11].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Whether the Iceland depression result signals harm.** Its confidence interval sits just above zero, but the authors describe the change as not meaningful [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **What the pooled evidence shows.** A 2024 meta-analysis covered 22 studies from 12 countries, but its results are not in the findings supplied [14].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **How far to trust some details.** Many of the figures here come from secondary summaries rather than the original papers, including those for South Australia, England and India [3][4][5].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  }
+]

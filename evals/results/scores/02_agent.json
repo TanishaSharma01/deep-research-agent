@@ -1,0 +1,282 @@
+[
+  {
+    "sentence": "Probably not in a broad, proven way, though it does appear to raise spending.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "BNPL users are more indebted and more financially stressed than non-users, but the strongest evidence on cause and effect finds no consistent sign that BNPL itself drives up other debts or missed payments [1][8][14].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The best-supported harm is higher total spending after people start using it [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Late payments on BNPL are commonly reported by users, but few loans end up written off [12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Survey data linked to credit bureau records show BNPL borrowers are more likely than non-users to have higher indebtedness, larger card balances, delinquencies and lower credit scores [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A report based on Consumer Financial Protection Bureau (CFPB) data likewise found borrowers were, on average, much more likely to be highly indebted and to revolve on credit cards [15].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "These are correlations.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "They could mean that BNPL creates debt problems, or that people already under strain are more likely to use it.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Studies that address causation mostly do not find that BNPL creates wider debt problems:",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **UK regulator:** The Financial Conduct Authority (FCA) found no consistent evidence that this borrowing causes medium-term indebtedness on other credit products, or higher arrears on them, or financial distress [8][13].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **UK credit files:** Chan et al. (2025), using regulatory data linked to credit files, found no strong evidence of increased broader indebtedness or missed payments [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Richmond Fed:** Users tend to carry higher balances on other unsecured credit, but there is no clear evidence of a causal relationship [14].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A US working paper found that total spending rises by around $130 at the time of first BNPL use [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "To test causation, the authors used differences in when retailers adopted BNPL, and estimated a permanent increase of around $60 per week [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "They say the effect is too large for standard substitution effects to explain [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Users report something similar: 68% in a 2026 LendingTree survey said BNPL makes them overspend, according to a social media post citing the survey [6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A National Consumer Law Center advocate also says people often spend more than they can afford with it [7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Higher spending is a plausible route to debt trouble, but it is not the same as debt trouble.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The spending finding and the UK debt findings can both be true.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "| Users paying late at least once in the past year, LendingTree | 34% in 2024, 41% in 2025, 47% in 2026 [12] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Users making at least one late payment, Federal Reserve | 18% in 2023, 24% in 2024 [5] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Pay-in-four loans assessed a late fee, four lenders, CFPB | Fell from 5.2% to 4.1% in 2023 [10][12] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Pay-in-four charge-off rate, six lenders, CFPB | 2.63% in 2022, 1.83% in 2023 [12] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "These figures measure different things.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The surveys count people who were late even once, while the CFPB figures count loans or dollars [5][12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "One late payment among several loans is enough to put a user in the survey figure.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The two surveys also disagree on the level for 2024, at 34% versus 24% [5][12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Both show an increase over time [5][12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The CFPB figures stop at 2023, so they cannot show whether losses have risen since [12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The Richmond Fed notes that BNPL is associated with much smaller outstanding debts and lower default rates than other consumer credit [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Several loans at once:** In LendingTree's survey of 2,060 consumers, 63% of BNPL users said they had held multiple loans at one time, including 25% with three or more [7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **BNPL combined with social media shopping:** One study associated BNPL use with an increase of about 1.3 points on its credit-card debt measure, which classified debt across ten categories [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Joint exposure to both was associated with a 1.462-point rise on an unsecured-debt measure and more financial insecurity [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "This is an association among comparable consumers, not proof of cause [2].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Whether the UK results apply to the US.** The most direct evidence against a causal debt effect is from the UK, while the spending evidence is from the US [1][8][11].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Whether average results hide harm to some groups.** The findings here do not show separate causal effects for financially fragile users or those with several loans.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Whether extra spending becomes debt over time.** The spending study's quoted results do not track later debt or arrears [11].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The FCA result covers other credit products over the medium term, so it does not rule out problems on BNPL loans themselves or over longer periods [8].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Whether conditions have worsened since 2023.** The recent rise in late payments rests largely on LendingTree's self-reported survey, reported here through secondary sources [3][12].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **How platform design matters.** A Middle East and North Africa study links BNPL platform features to debt accumulation, but its authors say their design does not establish causation [16].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  }
+]

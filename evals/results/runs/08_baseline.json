@@ -1,0 +1,43 @@
+{
+  "id": "08",
+  "domain": "health",
+  "question": "How accurate are blood tests for detecting Alzheimer's disease?",
+  "system": "baseline",
+  "report": "# How accurate are blood tests for detecting Alzheimer's disease?\n\n# Research Report: Accuracy of Blood Tests for Detecting Alzheimer's Disease\n\n## Summary\n\nRecent research suggests blood tests can identify Alzheimer's-related brain changes with substantial accuracy, reported at roughly 90% in some studies. The strongest figure comes from a study of patients with cognitive symptoms seen in primary care and specialized memory clinics, where the blood test outperformed clinicians working without it. Earlier work from Washington University in St. Louis reported about 94% accuracy, but that result concerns predicting amyloid buildup in the brain, which is a biological marker, not a clinical diagnosis. Accuracy figures depend heavily on the population studied and the reference standard used, and the available sources are summaries and press materials rather than full study data, so the numbers should be read as promising but preliminary.\n\n## Key Findings\n\n- **Clinical accuracy (~90%):** A blood test was about 90% accurate in identifying Alzheimer's disease in patients with cognitive symptoms seen in primary care and at specialized memory care clinics (AAIC 2024).\n- **Comparison with clinicians:** Without the blood test, primary care physicians were about 63% accurate and specialists about 73% accurate in the same study, a substantial gap if the test's performance holds.\n- **Early amyloid detection (~94%):** Researchers at Washington University School of Medicine measured the amyloid beta protein in blood and used it to predict whether amyloid had accumulated in the brain. Accuracy reached about 94% when blood amyloid levels were combined with age and the APOE4 genetic variant, and the work was reported as useful for identifying early brain changes before symptoms appear.\n- **Potential benefits:** Experts describe blood tests as a simpler, less invasive, and less costly alternative to brain scans and spinal taps, which are currently used for confirmation. Confirmed tests could also speed recruitment for clinical trials and shorten diagnostic wait times.\n- **Caveats:** Media coverage notes ongoing questions about accuracy and how the tests fit into clinical practice. A 90% accuracy rate still implies a meaningful share of misclassified patients, and results from research settings may differ in routine primary care.\n- **Evidence gaps:** The sources provided are press summaries and partial excerpts. Sample sizes, confidence intervals, false positive and false negative rates, and performance across diverse populations are not reported in the available material and should be checked in the original publications.\n\n## Sources\n\n1. Alzheimer's Association International Conference (AAIC) 2024. \"Blood tests biomarkers\" presentation/summary. https://aaic.alz.org/downloads2024/AAIC-2024-Blood-tests-biomarkers.pdf\n2. PR Newswire (AAIC 2024 press release). \"Alzheimer's Disease Blood Tests Could Improve Diagnosis in Primary Care, Speed Recruiting for Research & Reduce Wait Times.\" https://www.prnewswire.com/news-releases/alzheimers-disease-blood-tests-could-improve-diagnosis-in-primary-care-speed-recruiting-for-research--reduce-wait-times-302208107.html\n3. Alzheimer's Society (2019). \"Blood test is 94 per cent accurate at identifying early Alzheimer's disease.\" https://www.alzheimers.org.uk/news/2019-08-01/blood-test-94-accurate-identifying-early-alzheimers-disease\n4. Washington University School of Medicine in St. Louis. \"Blood test is highly accurate at identifying Alzheimer's before symptoms arise.\" https://medicine.washu.edu/news/blood-test-is-94-accurate-at-identifying-early-alzheimers-disease\n5. Yahoo Health. \"A new chapter in Alzheimer's detection: Blood tests are getting more attention and questions about accuracy.\" https://health.yahoo.com/conditions/neurological/alzheimers-disease/articles/chapter-alzheimer-detection-blood-tests-230000927.html\n",
+  "latency_s": 9.4,
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1507,
+      "output_tokens": 1753
+    }
+  },
+  "searches": 1,
+  "evidence": [
+    {
+      "url": "https://aaic.alz.org/downloads2024/AAIC-2024-Blood-tests-biomarkers.pdf",
+      "title": "FROM THE ALZHEIMER\u2019S ASSOCIATION INTERNATIONAL CONFERENCE 2024",
+      "text": "# FOR RESEARCH & REDUCE WAIT TIMES\n|||Key Takeaways|\n|---|---|---|\n| \u25cf \u25cf \u25cf | Blood tests that accurately and reliably detect Alzheimer\u2019s hallmark brain changes signal a shift to simpler, more accurate and earlier detection and diagnosis, potentially superseding current methods that are expensive, invasive and not always accessible. A blood test was around 90% accurate in identifying Alzheimer\u2019s disease in patients with cognitive symptoms seen in primary care and at specialized memory care clinic"
+    },
+    {
+      "url": "https://www.alzheimers.org.uk/news/2019-08-01/blood-test-94-accurate-identifying-early-alzheimers-disease",
+      "title": "Blood test is 94 per cent accurate at identifying early Alzheimer's disease | Alzheimer's Society",
+      "text": "# Blood test is 94 per cent accurate at identifying early Alzheimer's disease\nResearchers from Washington University School of Medicine in St. Louis report that they can measure levels of the Alzheimer's protein amyloid beta in the blood and use such levels to predict whether the protein has accumulated in the brain.\n\nWhen blood amyloid levels are combined with two other major Alzheimer's risk factors - age and the presence of the genetic variant APOE4 - people with early Alzheimer's brain chang"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/alzheimers-disease-blood-tests-could-improve-diagnosis-in-primary-care-speed-recruiting-for-research--reduce-wait-times-302208107.html",
+      "title": "ALZHEIMER'S DISEASE BLOOD TESTS COULD IMPROVE DIAGNOSIS IN PRIMARY CARE, SPEED RECRUITING FOR RESEARCH & REDUCE WAIT TIMES",
+      "text": "Key Takeaways\n- A blood test was around 90% accurate in identifying Alzheimer's disease in patients with cognitive symptoms seen in primary care and at specialized memory care clinics. In the research study, primary care physicians were 63% accurate and specialists were 73% accurate when not using the blood test.\n- Blood tests, once they are confirmed, could enhance recruitment for Alzheimer's clinical trials and slash wait times for Alzheimer's disease assessment. [...] \n- Among 698 patients se"
+    },
+    {
+      "url": "https://health.yahoo.com/conditions/neurological/alzheimers-disease/articles/chapter-alzheimer-detection-blood-tests-230000927.html",
+      "title": "A new chapter in Alzheimer\u2019s detection: Blood tests are getting more attention and questions about accuracy",
+      "text": "# A new chapter in Alzheimer\u2019s detection: Blood tests are getting more attention and questions about accuracy\nFor families watching a loved one slip into cognitive decline, an accurate diagnosis has typically required expensive brain scans, spinal taps or long waits at specialty clinics. A new generation of blood tests could change that. Researchers now say a simple blood draw can flag Alzheimer's disease with roughly 90% accuracy, and doctors are racing to figure out how the tools fit into ever"
+    },
+    {
+      "url": "https://medicine.washu.edu/news/blood-test-is-94-accurate-at-identifying-early-alzheimers-disease",
+      "title": "Blood test is highly accurate at identifying Alzheimer\u2019s before symptoms arise \u2013 WashU Medicine",
+      "text": "# Blood test is highly accurate at identifying Alzheimer\u2019s before symptoms arise\nResearchers from Washington University School of Medicine in St. Louis report that they can measure levels of the Alzheimer\u2019s protein amyloid beta in the blood and use such levels to predict whether the protein has accumulated in the brain. When blood amyloid levels are combined with two other major Alzheimer\u2019s risk factors \u2013 age and the presence of the genetic variant APOE4\u2013 people with early Alzheimer\u2019s brain chan"
+    }
+  ],
+  "cost": 0.001
+}

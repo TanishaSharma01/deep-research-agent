@@ -1,0 +1,100 @@
+[
+  {
+    "sentence": "The available sources indicate that there is **no clinical evidence that continuous glucose monitors (CGMs) improve health or prevent disease in people without diabetes**.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "CGMs have documented benefits for people with diabetes, particularly those on insulin or at risk of hypoglycemia.",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": false
+  },
+  {
+    "sentence": "For people without diabetes, the sources describe CGMs as a possible awareness or curiosity tool, but one that has not been shown to change weight, energy, or long-term metabolic outcomes.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Some sources also warn that CGM data may cause anxiety or lead to unnecessary dietary restriction.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "These sources are secondary summaries, and I did not review the underlying trials directly.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **No demonstrated health benefit without diabetes.** A 2026 MedicalXpress report states there is no evidence that CGMs improve health or prevent disease in people without diabetes.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Normal glucose variability is real but small.** A Stanford Snyder Lab study (Hall et al., 2018, *PLOS Biology*), cited by The Science of Stuff, found that glucose fluctuations in non-diabetic people exist but are modest.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Clinical trial evidence is lacking.** The Science of Stuff reports no strong trial evidence that wearing a CGM changes weight, energy levels, or long-term metabolic outcomes in healthy adults.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Possible harms from over-interpreting data.** The MedicalXpress report notes that normal glucose fluctuations may cause anxiety, restrictive diets, and unnecessary medical visits.",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Established benefits are in diabetes.** CGMs can help adjust treatment, reduce fingerstick testing, and modestly lower HbA1c in some people with type 2 diabetes, especially those at risk of hypoglycemia.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Dr. Sears notes that CGMs are most valuable for people with type 1 or type 2 diabetes.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Marketing outpaces evidence.** Dr. Sears notes that CGMs for non-diabetics are often marketed as lifestyle or weight-loss tools, and that any benefit in this group is limited.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Source caveat:** The Harvard Health article (listed twice under two URLs) is titled as if it addresses people without diabetes, but its content concerns people with type 2 diabetes who do not use insulin (A1c fell from 8.8% to 7.2% with CGM versus 8.7% to 8.0% with routine care).",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "It is relevant to diabetes management, not to the non-diabetic question.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  }
+]

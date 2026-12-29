@@ -1,0 +1,62 @@
+{
+  "01": {
+    "baseline": 2,
+    "agent": 5
+  },
+  "02": {
+    "baseline": 2,
+    "agent": 4
+  },
+  "03": {
+    "agent": 4,
+    "baseline": 2
+  },
+  "04": {
+    "baseline": 3,
+    "agent": 5
+  },
+  "05": {
+    "baseline": 2,
+    "agent": 5
+  },
+  "06": {
+    "agent": 4,
+    "baseline": 2
+  },
+  "07": {
+    "agent": 4,
+    "baseline": 2
+  },
+  "08": {
+    "baseline": 3,
+    "agent": 5
+  },
+  "09": {
+    "baseline": 3,
+    "agent": 4
+  },
+  "10": {
+    "baseline": 3,
+    "agent": 4
+  },
+  "11": {
+    "agent": 5,
+    "baseline": 3
+  },
+  "12": {
+    "baseline": 3,
+    "agent": 4
+  },
+  "13": {
+    "baseline": 2,
+    "agent": 5
+  },
+  "14": {
+    "agent": 4,
+    "baseline": 2
+  },
+  "15": {
+    "agent": 5,
+    "baseline": 3
+  }
+}

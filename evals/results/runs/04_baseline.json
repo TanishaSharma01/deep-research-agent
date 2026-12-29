@@ -1,0 +1,43 @@
+{
+  "id": "04",
+  "domain": "business",
+  "question": "Do return-to-office mandates improve company performance?",
+  "system": "baseline",
+  "report": "# Do return-to-office mandates improve company performance?\n\n# Research Report: Do Return-to-Office Mandates Improve Company Performance?\n\n## Summary\n\nThe available evidence does not show that return-to-office (RTO) mandates improve company performance. A University of Pittsburgh study of S&P 500 firms found no significant gain in financial performance or firm value after mandates took effect, and it linked mandates to lower employee job satisfaction. A randomized controlled trial of hybrid work found productivity matching in-office levels, with lower quit rates. Some sources argue that the office still has value for certain roles, such as mentoring junior staff, so the picture is not uniformly negative. However, the evidence base here is thin, and several sources are commentary pieces rather than primary research.\n\n## Key Findings\n\n- **No clear financial benefit (strongest evidence):** A University of Pittsburgh study of 137 S&P 500 firms with announced RTO mandates found no significant improvement in financial performance or firm value after the mandates took effect (as reported by MIT Sloan Management Review and The Blindspot Intel).\n- **Mandates may function as control tools:** The same Pittsburgh research, as quoted by MIT Sloan, suggests executives use RTO mandates \"to reassert control over employees and blame employees as a scapegoat for bad firm performance.\"\n- **Satisfaction declines:** The SSRN paper by Ding and Ma (difference-in-differences design) reports significant declines in employee job satisfaction following mandates. The abstract excerpt does not show the financial results, so those rely on the secondary sources above.\n- **Mandates are more likely at struggling firms:** Ding and Ma report that RTO mandates are more common at firms with poor prior stock performance, more powerful CEOs, and male CEOs, and less common where institutional ownership and board independence are higher.\n- **Hybrid work matched in-office productivity (RCT):** A randomized controlled trial of 1,612 employees at Trip.com, as reported by The Blindspot Intel, found hybrid work matched in-office productivity and was associated with a 33% reduction in quit rates.\n- **Role-dependence:** A LinkedIn analysis of seven studies concludes that the evidence does not support blanket mandates. It finds remote work clearly better for some roles and the office valuable for others, especially junior workers who need mentorship.\n- **Unsupported claim to treat with caution:** One LinkedIn post states that \"99% of companies\" that adopted RTO policies saw satisfaction fall. No source is cited, so this figure should not be relied on.\n\n## Caveats\n\n- Most sources are secondary commentary (LinkedIn posts, a Substack newsletter). The Pittsburgh study and the Trip.com RCT should be checked against their original publications before citation.\n- Correlational and difference-in-differences studies can show association, not definitive causation. Outcomes also depend on how \"performance\" is measured (financial metrics, output, retention, or satisfaction).\n- The evidence concerns mandates specifically. It does not establish that in-office work is worse in all circumstances.\n\n## Sources\n\n1. Jain, P. \"The Return to Office Mandates Are Not About Productivity. The Data Proves It.\" LinkedIn. https://www.linkedin.com/pulse/return-office-mandates-productivity-data-proves-prince-jain-gdfuf\n2. MIT Sloan Management Review. \"Return-to-Office Mandates: How to Lose Your Best Performers.\" https://sloanreview.mit.edu/article/return-to-office-mandates-how-to-lose-your-best-performers\n3. Tiu, et al. \"What Return To Office Mandates Get All Wrong (And, How To Make It Actually Work).\" LinkedIn. https://www.linkedin.com/pulse/what-return-office-mandates-get-all-wrong-how-make-actually-tiu-nscgc\n4. The Blindspot Intel. \"RTO Mandates Don't Improve Performance. The Data Has Been In For Years.\" Substack. https://theblindspotintel.substack.com/p/rto-mandates-dont-improve-performance\n5. Ding, Y., & Ma, M. S. \"Return-to-Office Mandates: Determinants and Impacts on Employee Satisfaction and Firm Financial Performance.\" SSRN. https://papers.ssrn.com/abstract=4675401\n",
+  "latency_s": 8.8,
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1323,
+      "output_tokens": 1777
+    }
+  },
+  "searches": 1,
+  "evidence": [
+    {
+      "url": "https://www.linkedin.com/pulse/return-office-mandates-productivity-data-proves-prince-jain-gdfuf",
+      "title": "The Return to Office Mandates Are Not About Productivity. The Data Proves It.",
+      "text": "# The Return to Office Mandates Are Not About Productivity. The Data Proves It.\n## What the data actually shows\nThe research spans seven studies across multiple institutions. The conclusion is not that offices are useless. The conclusion is that the evidence does not prove blanket return-to-office mandates improve productivity. For some roles, remote work is clearly better. For others, the office has real value, especially for junior workers who need mentorship. The mandates treat everyone the s"
+    },
+    {
+      "url": "https://sloanreview.mit.edu/article/return-to-office-mandates-how-to-lose-your-best-performers",
+      "title": "Return-to-Office Mandates: How to Lose Your Best Performers",
+      "text": "# Return-to-Office Mandates: How to Lose Your Best Performers\n## What\u2019s Behind the RTO Drive\nBut there\u2019s no clear evidence that these mandates improve financial performance. A recent study of S&P 500 companies that was conducted by University of Pittsburgh researchers found that executives are \u201cusing RTO mandates to reassert control over employees and blame employees as a scapegoat for bad firm performance.\u201d Those policies result in \u201csignificant declines in employees\u2019 job satisfaction but no sig"
+    },
+    {
+      "url": "https://www.linkedin.com/pulse/what-return-office-mandates-get-all-wrong-how-make-actually-tiu-nscgc",
+      "title": "What Return To Office Mandates Get All Wrong (And, How To Make It Actually Work)",
+      "text": "# What Return To Office Mandates Get All Wrong (And, How To Make It Actually Work)\n## 1. Confusing Presence With Performance\nLeaders often equate \u201cseeing people work\u201d with higher productivity. In reality, studies find no clear link between stricter RTO mandates and better financial or productivity outcomes, while engagement and satisfaction often drop. One large analysis showed 99% of companies that implemented RTO policies saw employee satisfaction fall, with no corresponding performance boost."
+    },
+    {
+      "url": "https://theblindspotintel.substack.com/p/rto-mandates-dont-improve-performance",
+      "title": "RTO Mandates Don't Improve Performance. The Data Has Been In For Years.",
+      "text": "The University of Pittsburgh studied 137 S&P 500 firms with announced RTO mandates. Result: no significant improvement in financial performance or firm value after the mandates kicked in. Trip.com's randomized controlled trial of 1,612 employees found hybrid work matched in-office productivity exactly, with a 33% reduction in quit rates. [...] \n# What the headline RTO narrative is missing\nThe popular framing is that hybrid work is a productivity drag and RTO restores rigor. The Pittsburgh resear"
+    },
+    {
+      "url": "https://papers.ssrn.com/abstract=4675401",
+      "title": "<div> Return-to-Office Mandates: Determinants and Impacts on Employee <span>Satisfaction and Firm Financial Performance</span> </div> by Yuye Ding, Mark (Shuai) Ma :: SSRN",
+      "text": "# Return-to-Office Mandates: Determinants and Impacts on Employee Satisfaction and Firm Financial Performance\n## Abstract\nIn particular, RTO mandates are more likely for firms with poor prior stock price performance, more powerful CEOs and male CEOs. Further, RTO mandates are less likely when a firm has higher institutional ownership and board independence. In terms of organizational outcomes, our difference in differences tests report significant declines in employees\u2019 job satisfactions mandate"
+    }
+  ],
+  "cost": 0.001
+}

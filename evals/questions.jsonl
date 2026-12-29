@@ -1,0 +1,15 @@
+{"id": "01", "domain": "business", "question": "Do bans on noncompete agreements raise workers' wages?"}
+{"id": "02", "domain": "business", "question": "Does buy now, pay later increase consumer debt problems?"}
+{"id": "03", "domain": "business", "question": "Are AI customer service agents reducing support costs for companies?"}
+{"id": "04", "domain": "business", "question": "Do return-to-office mandates improve company performance?"}
+{"id": "05", "domain": "business", "question": "Do open-plan offices increase or reduce collaboration?"}
+{"id": "06", "domain": "health", "question": "Does intermittent fasting work better than ordinary calorie restriction for weight loss?"}
+{"id": "07", "domain": "health", "question": "Do continuous glucose monitors benefit people without diabetes?"}
+{"id": "08", "domain": "health", "question": "How accurate are blood tests for detecting Alzheimer's disease?"}
+{"id": "09", "domain": "health", "question": "Does creatine improve cognitive function?"}
+{"id": "10", "domain": "health", "question": "Do school smartphone bans improve students' mental health and grades?"}
+{"id": "11", "domain": "technology", "question": "Are heat pumps cheaper to run than gas boilers in cold climates?"}
+{"id": "12", "domain": "technology", "question": "Are small modular nuclear reactors cost-competitive with other low-carbon power?"}
+{"id": "13", "domain": "technology", "question": "How reliable are AI text detectors?"}
+{"id": "14", "domain": "technology", "question": "Can direct air capture become cheap enough to matter for climate goals?"}
+{"id": "15", "domain": "technology", "question": "Is WebAssembly replacing containers for server-side workloads?"}

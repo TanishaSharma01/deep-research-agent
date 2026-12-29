@@ -1,0 +1,43 @@
+{
+  "id": "11",
+  "domain": "technology",
+  "question": "Are heat pumps cheaper to run than gas boilers in cold climates?",
+  "system": "baseline",
+  "report": "# Are heat pumps cheaper to run than gas boilers in cold climates?\n\n## Summary\n\nWhether heat pumps are cheaper to run than gas boilers in cold climates depends mainly on the local price ratio of electricity to gas. Where natural gas is cheap and electricity is expensive, gas boilers are often as cheap or cheaper to run, even though heat pumps are more efficient. Where gas is expensive, or the comparison is against oil, propane, or electric resistance heating, heat pumps usually win. Modern cold-climate heat pumps work at low temperatures, but their efficiency drops as it gets colder, and the sources disagree on the size of the typical gap. Local energy prices should drive any decision.\n\n## Key Findings\n\n- **Fuel prices decide the outcome.** Heat pumps are \"usually a wash or modestly worse\" than cheap natural gas in cold climates with pricey electricity, but they \"almost always beat oil and propane boilers,\" with typical savings of $500 to $2,500 per year (HeatPumpLab).\n- **Boilers can be cheaper to run.** Boilers \"can be cheaper where electricity is expensive and gas is cheap,\" though heat pumps often win on efficiency and on protection against future fuel-price changes (Pick Comfort).\n- **A crossover temperature exists.** As outdoor temperatures fall, heat pump efficiency (COP) drops and the cost per BTU rises. Where gas is cheap, the crossover can fall around 25\u201330\u00b0F, above which the boiler is cheaper. Where gas is expensive or unavailable, the heat pump wins all winter (Metercost).\n- **Cold-climate units still perform.** Modern cold-climate heat pumps hold up well down to about 5\u00b0F, though backup heat may be needed in extreme cold (Metercost; Pick Comfort).\n- **Estimated annual costs vary by source.**\n  - One source estimates a high-efficiency cold-climate heat pump (HSPF 9\u201311) at 6,000\u201312,000 kWh per year, or $720\u2013$1,440 at $0.12/kWh, versus $700\u2013$1,800 per year for a gas boiler (Heating News Journal).\n  - Another estimates cold-region heat pump costs at $150\u2013$220 per month, including auxiliary heat, versus $90\u2013$150 per month for boilers. That implies roughly $1,800\u2013$2,640 per year for the heat pump, which conflicts with the first estimate (Design Transition Studio).\n- **Ground-source heat pumps change the math.** They reduce operating energy to an estimated $400\u2013$900 per year, but they have a much higher upfront cost (Heating News Journal).\n- **Electric-resistance boilers are the clearest case.** Heat pumps beat them by 50% to 65% in every climate (HeatPumpLab).\n- **Heat pumps add cooling.** Heat pumps provide air conditioning as well, which a boiler cannot, so the comparison is not purely about heating (HeatPumpLab; Pick Comfort).\n\n**Caveats:** These sources are mostly commercial or SEO-oriented content, with no shared methodology, dated price assumptions, and no specified local electricity or gas rates. Some cost comparisons also mix heating-only boilers with heat pumps that cover both heating and cooling. Treat the figures as indicative. A reliable answer for a specific home requires local electricity and gas prices, the home's heat load, the heat pump's HSPF or COP at the local design temperature, and the boiler's AFUE.\n\n## Sources\n\n1. Design Transition Studio, \"Heat Pump vs Boiler Running Cost: Realistic Price Ranges for U.S. Homes 2026.\" https://designtransitionstudio.com/heat-pump-boiler-running-cost-realistic-price-ranges-u-s\n2. Heating News Journal, \"Heat Pump vs Boiler Running Cost Comparison for U.S. Homes 2026.\" https://heatingnewsjournal.com/heat-pump-boiler-running-cost-comparison-u-s-homes\n3. Pick Comfort, \"Heat Pump vs Boiler: Choosing the Best Home Heating System.\" https://www.pickcomfort.com/heat-pump-boiler-choosing-home-heating-system\n4. Metercost, \"Heat Pump vs Gas Furnace: Which Costs Less to Run?\" https://metercost.com/compare/heat-pump-vs-furnace\n5. HeatPumpLab, \"Heat Pump vs. Boiler Cost Calculator (2026): Oil, Propane & Gas.\" https://heatpumplab.com/calculators/heat-pump-vs-boiler\n",
+  "latency_s": 11.7,
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1407,
+      "output_tokens": 2375
+    }
+  },
+  "searches": 1,
+  "evidence": [
+    {
+      "url": "https://designtransitionstudio.com/heat-pump-boiler-running-cost-realistic-price-ranges-u-s",
+      "title": "Heat Pump vs Boiler Running Cost: Realistic Price Ranges for U.S. Homes 2026 \u2013 Design Transition Studio",
+      "text": "# Annual Operating Cost Range by System Type and Climate\nHomeowners typically pay more for running a heat pump in very cold regions, and less in milder climates. In moderate climates, a heat pump often costs around $90-$140 per month for heating and cooling, while a gas boiler runs roughly $60-$110 per month for heating. In colder regions, heat pumps may rise to $150-$220 monthly, especially if auxiliary heat is used; boilers in the same regions run about $90-$150 monthly, though efficiency and "
+    },
+    {
+      "url": "https://heatingnewsjournal.com/heat-pump-boiler-running-cost-comparison-u-s-homes",
+      "title": "Heat Pump vs Boiler Running Cost Comparison for U.S. Homes 2026 | Heating News Journal",
+      "text": "# Typical Annual Running Cost for a Heat Pump vs Boiler\nDetails: A high-efficiency cold-climate heat pump (HSPF 9\u201311) typically uses 6,000\u201312,000 kWh annually for heating and some cooling. At $0.12/kWh this equals about $720-$1,440. Ground-source heat pumps lower operating energy to $400-$900 but have higher upfront cost.\n\nGas boilers usually run $700-$1,800 per year for the same house in many U.S. markets, depending on AFUE and gas price. [...] \n# Efficiency, Climate, and Home Size That Change "
+    },
+    {
+      "url": "https://www.pickcomfort.com/heat-pump-boiler-choosing-home-heating-system",
+      "title": "Heat Pump vs Boiler: Choosing the Best Home Heating System - Pick Comfort",
+      "text": "# Common Misconceptions\n- Heat Pumps Don\u2019t Work In Cold Climates: Modern cold-climate heat pumps work efficiently at lower temperatures than older models, though backup heat may be needed in extreme cold.\n- Boilers Are Always Cheaper To Run: Boilers can be cheaper where electricity is expensive and gas is cheap, but heat pumps often win on efficiency and future fuel-price risk.\n- Heat Pumps Are Only For Cooling: Heat pumps provide both heating and cooling, offering year-round climate control in "
+    },
+    {
+      "url": "https://metercost.com/compare/heat-pump-vs-furnace",
+      "title": "Heat Pump vs Gas Furnace \u2014 Which Costs Less to Run?",
+      "text": "# The crossover temperature\nAs outdoor air gets colder, a heat pump\u2019s COP falls. Modern cold-climate units hold up well to 5\u00b0F, but the cost per BTU rises. Where gas is cheap, the crossover can land around 25\u201330\u00b0F; where gas is expensive or unavailable, the heat pump wins all winter. This is why the same equipment advice is correct in Georgia and wrong in parts of the Midwest."
+    },
+    {
+      "url": "https://heatpumplab.com/calculators/heat-pump-vs-boiler",
+      "title": "Heat Pump vs. Boiler Cost Calculator (2026) \u2014 Oil, Propane & Gas | HeatPumpLab",
+      "text": "# Heat Pump vs. Boiler Cost Calculator (2026)\nThe short answer\n\nHeat pumps almost always beat oil and propane boilers on running cost \u2014 typical savings run $500 to $2,500 per year. Heat pumps are usually a wash or modestly worse against cheap natural gas, especially in cold climates with pricey electricity. They beat electric-resistance boilers by 50% to 65% in every climate. The free AC the heat pump adds is a real bonus a boiler can't match.\n\nAnnual heating cost\n\nHeat pump saves about $20/yr o"
+    }
+  ],
+  "cost": 0.0013
+}

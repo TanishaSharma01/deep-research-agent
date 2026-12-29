@@ -1,0 +1,345 @@
+[
+  {
+    "sentence": "Usually not, on this evidence.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Where gas is cheap relative to electricity, as in Ontario, heat pumps cost clearly more to run, and the better-documented comparisons from Fargo and the UK also favour gas.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Heat pumps can win where gas is expensive or electricity is cheap.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The deciding factor is the ratio of electricity price to gas price, set against the heat pump's seasonal efficiency.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Some US websites do show heat pumps ahead in cold regions, but their figures are weakly supported.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "| Toronto, November 2026 rates | About 5.8\u00a2 per kWh of heat | About 2.8\u00a2 | Gas [18] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Ontario, cold-climate heat pump | $48\u2013$66 per 1,000 kWh of heat | $31 (95% efficient furnace) | Gas [19] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Scotland, three-bedroom home, standard tariff | About \u00a3840 a year | \u00a3650\u2013\u00a3750 (90% efficient boiler) | Gas [3] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Fargo, 2019 study | 31.3% more than gas | Furnace baseline | Gas [11] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| \"Cold Northeast\" US example | $900\u2013$1,500 a year | $1,000\u2013$2,200 (boiler) | Heat pump, but ranges overlap [1] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Cold-climate model, location not specified | $700\u2013$1,200 a year | $1,000\u2013$1,800 (mid-efficiency boiler) | Heat pump, but ranges overlap [4] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The Ontario and Fargo figures are for furnaces, not boilers.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "A boiler's fuel cost should be in the same range as a furnace's at the same efficiency [20].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The two results favouring heat pumps come from HVAC websites and are given as broad, overlapping ranges [1][4].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The case for gas is better supported: the Ontario figures state the heat pump efficiencies assumed [18][19], and the Fargo result comes from a Columbia University study [11].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "That study is from 2019, however, and is reported here through a policy brief [11].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A separate simulation of a cascade air-to-water heat pump retrofitted into homes also found it could not beat gas boilers [12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A heat pump's coefficient of performance (COP) is the heat it delivers per unit of energy it consumes, and it can drop sharply in extreme cold [5][6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Mild cold:** Most air-source units stay above a COP of 3.0 at 8.3\u00b0C (47\u00b0F) [6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Severe cold:** COP can fall to 1.5\u20132.0 below -15\u00b0C (5\u00b0F) [5].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Cold-climate models:** These typically deliver 1.8\u20132.5 at -10\u00b0F, though defrosting and short-cycling can pull that closer to 1.5 [7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Seasonal averages matter more for annual bills than the coldest days.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Norwegian field data show 2.5\u20133.0 across the heating year [15].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A UK trial measured a median of 2.78 across 428 air-source systems [14].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Cold snaps can still tip the balance temporarily.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "In one UK case, heat from a heat pump cost about 10% more per unit than gas at -5\u00b0C [13].",
+    "cited": true,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "A heat pump is cheaper when its seasonal COP exceeds the electricity price divided by the gas price, multiplied by the boiler's efficiency.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The last two columns below are my calculations from the cited prices, not figures given by the sources.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "They convert one therm to 29.3 kWh, assume a 95% efficient gas appliance and exclude fixed charges.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "| US average, November 2026 | 19.4\u00a2/kWh [17] | $1.70/therm [17] | About 3.3 | About 3.2 |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Manitoba | $27.69/GJ [10] | About $5.79/GJ [10] | About 4.8 | About 4.5 |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| New Brunswick | $44.00/GJ [10] | $21.53/GJ [10] | About 2.0 | About 1.9 |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Against the seasonal efficiencies above, gas would win clearly in Manitoba, and narrowly to moderately at US average prices.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "A heat pump could win in New Brunswick.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "An older, less efficient boiler lowers the break-even point and helps the heat pump.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "From August 2019 to November 2026, average US gas prices rose 64%, against 40% for electricity [17].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The Columbia model also found that heat pumps could compete with new gas furnaces and air conditioners in Fargo by the 2030s, but that assumed a carbon price and steady innovation [16].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Take the per-unit electricity and gas prices from your bills and convert them to the same unit.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Divide electricity by gas, then multiply by your boiler's efficiency (for example, 0.90).",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Compare the result with a realistic seasonal COP for your climate, not the rating at mild temperatures.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "If you would disconnect gas entirely, count the saved fixed charge separately.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Boiler-specific evidence is thin.** The strongest North American comparisons use furnaces [11][18][19].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **The Fargo dollar figure is unclear.** The source gives a $3,193 difference, but the quoted passage does not state the period it covers [11].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The percentage is safer to use.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Nordic running costs are unresolved.** Sweden had the highest reported EU household gas price in the first half of 2026 [8], and Norway lets households fix power at 40 \u00f8re/kWh before VAT through 2026 [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Neither finding includes a matching heat pump and boiler comparison.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Tariffs could change the answer.** The Scottish figure uses a standard tariff [3], and the findings give no cost on a heat pump or off-peak tariff.",
+    "cited": true,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Ground-source systems are not covered.** The cost evidence here is for air-source units or unspecified heat pumps.",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Many sources are commercial sites or blogs.** Their figures are best treated as indicative.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  }
+]

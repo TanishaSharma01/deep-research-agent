@@ -1,0 +1,282 @@
+[
+  {
+    "sentence": "No, not on the available evidence: the main study of S&P 500 firms found no significant change in profitability or stock market valuation after mandates [5][7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The better-documented effects are costs, namely lower job satisfaction, higher turnover and slower hiring [3][6][7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The mandate evidence comes mostly from two related working papers that are not peer-reviewed, so \"no demonstrated benefit\" is safer than \"proven harm\" [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Ding and Ma of the University of Pittsburgh studied 137 S&P 500 firms between June 2019 and January 2023 [1][6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "They found no significant effect on stock returns or profitability [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "One research review said it found no study showing that mandates improve company results [7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Many articles repeat this result, but they appear to describe the same paper, so they should not be counted as independent confirmation [5][6][7][10].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Randomized evidence:** Trip.com's trial covered 1,612 university-educated staff and was published in Nature in 2024 [12][13].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Performance grades over the next two years showed no effect from hybrid schedules compared with five office days, using tests designed to show that an effect is close to zero [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Manager opinion:** Trip.com managers' average estimate of hybrid's productivity effect moved from -2.6% before the trial to +1.0% after it [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Survey evidence:** A Gartner survey of 2,080 knowledge workers found no performance benefit from mandated on-site requirements [5].",
+    "cited": true,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Engineers:** At one Fortune 500 company, co-located engineers wrote 11.7% fewer programs than distributed ones during the second return-to-office phase [1][14].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "This is one output measure in one phase at one firm, not a measure of company performance.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Trip.com is the strongest causal evidence here because it was randomized.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "However, it tested hybrid against full-time office work, not the effect of imposing a mandate on an existing flexible workforce.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Turnover:** At 54 S&P 500 technology and finance firms, turnover above industry trends rose by a relative 13 to 14 percent on average after announcements [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The increase was greater among women, managers and highly skilled employees [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Hiring:** Vacancies took 23 percent longer to fill, rising from roughly 51 to 63 days, and hire rates fell 17 percent after adjusting for market-wide trends [3].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Satisfaction:** Ding and Ma found a significant decline in job satisfaction after mandates [7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "One report says 99% of companies with mandates saw a drop [6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Intent to stay:** Gartner's October 2024 survey found strict mandates cut intent to stay by up to 10 percent overall and 16 percent for high performers [3].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "This measures intentions, not actual departures.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The Trip.com trial points the same way: resignations were one-third lower in the group allowed two days at home than in the office group [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The findings do not support a mandate justified by expected financial gains.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "A company considering one should weigh the risk of losing skilled staff and hiring more slowly.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Target offers a recent example of a company easing its policy.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "It introduced a three-day requirement for corporate employees in July 2025, then announced a phased reduction to two days in Q1 2026 [4].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Its internal analysis found no statistically significant difference in store-to-office communication effectiveness between two-day and three-day teams [4].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "This is a single secondary report of an internal analysis, and it covers communication rather than profit.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Causation:** One review advises reading the two Pittsburgh papers as \"strong description rather than settled causal fact\" [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Small or delayed effects:** Finding no significant financial change does not prove the effect is zero.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The 137-firm data end in January 2023, so they cannot show the results of later mandates [6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Which mandates work best or worst:** The findings do not compare financial results by required office days, enforcement or industry.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Generalisability:** The turnover study covers large technology and finance firms, while the trial covers one company's airfare and IT divisions [7][12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Neither settles the question for smaller firms or other sectors.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Conflicting study details:** One source reports a 14% rise in departures and gives an April 2020 to June 2023 mandate window for the S&P 500 study [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Others tie the 13 to 14 percent turnover result to the separate 54-firm paper [2][7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The latter account is better supported because two sources describe that sample.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Net cost:** Global Workplace Analytics estimates that hybrid work saves $11,000 per employee annually, but this combines real estate, turnover, absenteeism and productivity [10].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "It is not a measured cost of mandates.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  }
+]

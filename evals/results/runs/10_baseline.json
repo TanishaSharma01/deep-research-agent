@@ -1,0 +1,43 @@
+{
+  "id": "10",
+  "domain": "health",
+  "question": "Do school smartphone bans improve students' mental health and grades?",
+  "system": "baseline",
+  "report": "# Do school smartphone bans improve students' mental health and grades?\n\n# Research Report: Do School Smartphone Bans Improve Students' Mental Health and Grades?\n\n## Summary\n\nThe evidence is mixed and does not support a simple yes or no. A large UK study from the University of Birmingham (1,227 students in 30 secondary schools) found no clear differences in mental health, sleep, grades, or classroom behavior between schools with and without bans. Other studies report benefits: a Norwegian study linked bans to better grades, fewer bullying incidents, and fewer mental health diagnoses among girls, and a large randomized controlled trial (about 17,000 students) found a small academic gain. The strongest claims come from secondary sources, and the underlying studies should be checked before the findings are relied on. Overall, bans may improve academic outcomes modestly and in some groups, but the case that they improve mental health is weak and inconsistent.\n\n## Key Findings\n\n- **UK (University of Birmingham) study shows null results.** Among 1,227 students in 30 secondary schools, restrictive phone policies were not associated with better grades or mental well-being. Sleep, exercise, academic record, and overall phone use did not differ significantly between schools with and without bans.\n- **Phone use may fall, but not in ways that translated into outcomes.** One summary reports that bans cut daily phone use by about 40 minutes and social media scrolling by about 30 minutes. This conflicts with the Birmingham summary's finding that overall phone use did not differ, so the reduction may apply only to school-day use or to specific measures.\n- **Norway shows benefits for girls and disadvantaged students.** A 2024 Norwegian study (Abrahamsson) of middle schools reports fewer GP visits for mental health among girls, higher grade point averages, and fewer bullying incidents. The effects were strongest among students from socioeconomically disadvantaged families.\n- **Academic gains appear in a large randomized trial.** A randomized controlled trial of roughly 17,000 students found a 0.086 standard deviation improvement in grades when phones were restricted. Effects were largest for lower-performing students, first-year students, and students in non-STEM subjects.\n- **An older UK study found larger academic effects.** It reported a 6.4% increase in test scores for 16-year-olds after bans, though it is not clear whether this estimate holds up in newer research.\n- **A South Australian study found modest psychological benefits.** It reported small improvements in psychological well-being, though it was smaller in scale than the others.\n- **Mental health findings are inconsistent.** The UK study found no mental health benefit, while the Norwegian and South Australian studies found some improvements. No single finding is clear enough to settle the question.\n- **Effects may vary by subgroup.** Several studies suggest bans help lower-achieving, disadvantaged, and female students more than others, which may explain why average effects look small or null in some samples.\n\n## Caveats\n\n- **Source quality varies.** The Yahoo and Techlicious pieces report on peer-reviewed or institutional research. Locksta, Skrid, and Aralia are commercial or education blogs that summarize studies without full citations, and some numbers (such as the 17,000-student trial) cannot be traced to a specific publication from these snippets alone.\n- **Differences in design matter.** Comparing schools with and without bans, natural experiments in policy rollouts, and randomized trials answer somewhat different questions and have different strengths.\n- **Policy details matter.** \"Restrictive\" bans differ in scope (full confiscation, pouches, or storage during school hours), and outcomes may depend on enforcement and on what students do instead.\n- **Outcome measures differ.** Studies measure mental health through self-report, GP visits, or well-being scales, which may not be directly comparable.\n\n## Sources\n\n1. Yahoo News. \"School phone bans do not improve grades or mental health, study says.\" https://www.yahoo.com/lifestyle/school-phone-bans-not-improve-085423182.html\n2. Locksta. \"Norway Phone Ban 2024: Mental Health and Grades\" (summarizing Abrahamsson, 2024). https://www.locksta.com/en/studien/abrahamsson-2024-norwegen-handyverbot\n3. Skrid Blog. \"Phone Bans in Schools: Grades Up, Mental Health Unchanged.\" https://skrid.app/blog/phone-bans-in-schools\n4. Techlicious. \"New study: School phone bans didn't improve teen mental health.\" https://www.techlicious.com/blog/school-phone-bans-teen-mental-health-study\n5. Aralia Education. \"Smartphone Bans Around the World and What They Mean for Students.\" https://www.aralia.com/education-news/smartphone-bans-around-the-world\n",
+  "latency_s": 10.3,
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1152,
+      "output_tokens": 2011
+    }
+  },
+  "searches": 1,
+  "evidence": [
+    {
+      "url": "https://www.yahoo.com/lifestyle/school-phone-bans-not-improve-085423182.html",
+      "title": "School phone bans do not improve grades or mental health, study says",
+      "text": "# School phone bans do not improve grades or mental health, study says\n* A new study from the University of Birmingham found that restrictive phone policies in schools do not improve grades or mental well-being in young people.\n* The study, which compared 1,227 students in 30 different secondary schools, showed that students' sleep, exercise, academic record, and overall phone usage did not differ between schools with and without phone bans. [...] \nRestricting phone use at school does not improv"
+    },
+    {
+      "url": "https://www.locksta.com/en/studien/abrahamsson-2024-norwegen-handyverbot",
+      "title": "Norway Phone Ban 2024: Mental Health and Grades | LOCKSTA",
+      "text": "# Norwegian study 2024: smartphone bans improve school results AND mental health\nKey finding\n\nSmartphone bans at Norwegian middle schools significantly reduce the rate of mental health diagnoses among girls, improve grade point averages and reduce bullying incidents. The effect is strongest among students from socio-economically disadvantaged families. [...] \n## Three key effects: better grades, less bullying, healthier girls\n### Key findings\n- Mental health (girls): GP visits for mental health "
+    },
+    {
+      "url": "https://skrid.app/blog/phone-bans-in-schools",
+      "title": "Phone Bans in Schools: Grades Up, Mental Health Unchanged | Skrid Blog",
+      "text": "# Phone Bans in Schools: Grades Up, Mental Health Unchanged\n## The academic gains are real\nA large randomized controlled trial involving roughly 17,000 students found a 0.086 standard deviation improvement in grades when phones were restricted. The effects were strongest for lower-performing students, first-year students, and those in non-STEM subjects. An older UK study found larger effects: a 6.4% increase in test scores for 16-year-olds after bans, which researchers estimated was equivalent t"
+    },
+    {
+      "url": "https://www.techlicious.com/blog/school-phone-bans-teen-mental-health-study",
+      "title": "New study: School phone bans didn\u2019t improve teen mental health",
+      "text": "# New study: School phone bans didn\u2019t improve teen mental health\nEarlier research cited in the paper has produced mixed results. A U.K. study found that school phone restrictions were not associated with improvements in mental health, sleep, physical activity, academic performance, or classroom behavior. A Norwegian study linked bans to reduced bullying and mental health care use among girls, as well as some academic gains. A smaller South Australian study found modest improvements in psychologi"
+    },
+    {
+      "url": "https://www.aralia.com/education-news/smartphone-bans-around-the-world",
+      "title": "Smartphone Bans Around the World and What They Mean for Students | Aralia Education",
+      "text": "A landmark UK study of 1,227 students found no clear differences in mental health, sleep, grades, or classroom behavior between schools with bans and those without. Phone bans reduced daily use by approximately 40 minutes and social media scrolling by about 30 minutes, but the overall impact was limited (University of Birmingham, The Guardian)."
+    }
+  ],
+  "cost": 0.0011
+}

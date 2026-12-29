@@ -1,0 +1,156 @@
+[
+  {
+    "sentence": "When total calorie intake is matched, intermittent fasting (IF) and continuous daily calorie restriction produce broadly similar weight loss.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Systematic reviews and randomized controlled trials (RCTs) report small differences, usually 1 to 2 kg or less over a year, and these are often not statistically significant.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Both approaches produce meaningful weight loss, and the gap between them is smaller than many people assume.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The most consistent exception is a 2025 trial of a milder 4:3 fasting pattern, which showed a modest edge, mainly attributed to better adherence rather than a distinct metabolic effect.",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "Some single-study findings suggest larger benefits when IF is combined with higher protein intake, but these need replication.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The sources are secondary summaries and blogs, not primary papers, so the specific figures below should be checked against the original studies before being relied on.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **No consistent advantage for IF on weight loss when calories are matched.** Multiple reviews and meta-analyses find roughly equivalent results for IF and continuous calorie restriction.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Cochrane-style review:** One source reports a review of 21 studies with 1,430 participants with overweight or obesity.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "It found IF produced about 0.33% additional weight loss compared with standard dieting, a difference described as statistically insignificant.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "I could not verify this from the primary review in these results.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **TREATY trial:** A source describes this trial (attributed to NEJM) as finding that time-restricted eating did not produce significantly greater fat loss than daily calorie restriction when total calories were matched.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Largest one-year trials:** Differences are reported at about 1 to 2 kg or less, usually not statistically significant.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **2025 4:3 fasting RCT (Annals of Internal Medicine, per one source):** The 4:3 pattern showed a modest advantage of about 2.89 kg at 12 months.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The authors' explanation, as reported, is that participants adhered to it better, not that it was metabolically superior.",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Protein combined with IF (single study):** One source reports that an IF plus higher-protein group lost 9% of body weight versus 5% for calorie restriction, with a 33% versus 14% reduction in visceral fat, and reduced hunger.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "This is a single trial and should be treated as preliminary.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Adherence is a key variable.** Whichever method people can sustain tends to produce more weight loss, which suggests the choice should favor the approach a person can maintain.",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": false
+  },
+  {
+    "sentence": "- Most sources are secondary summaries or commercial blogs.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Several citations could not be verified against primary literature.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Fasting protocols vary widely (time-restricted eating, alternate-day fasting, 5:2, 4:3), so conclusions about \"IF\" may not apply equally to all patterns.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Trial durations, populations, and adherence measures differ, which limits direct comparison.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Long-term outcomes beyond 12 months and effects on health markers beyond weight are less well covered in these sources.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  }
+]

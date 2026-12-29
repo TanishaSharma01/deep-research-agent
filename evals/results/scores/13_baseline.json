@@ -1,0 +1,170 @@
+[
+  {
+    "sentence": "AI text detectors are not reliable enough to serve as standalone proof that a text was or was not AI-generated.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Accuracy varies widely by tool, and it drops significantly for edited, paraphrased, or mixed human-AI text.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The most rigorous evidence in these results points to fundamental limits, not just imperfect products.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Several sources also report false positives, where human writing is flagged as AI, which carries real consequences.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Most sources are vendor or marketing blogs, so the headline accuracy figures (such as \"90%+\") should be treated as unverified claims.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Accuracy is inconsistent across tools.** One source reports general accuracy of 65% to 90%, depending on the tool, text length, and writing style.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Another claims \"90%+\" for modern detectors, but this is a vendor claim without independent verification.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Performance drops on edited or hybrid text.** Detectors are most accurate on raw, unedited AI output.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Accuracy falls sharply with human editing, paraphrasing, or \"humanized\" AI text.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Mixed authorship is a structural problem.** Real-world text is often drafted by a person and edited by a model, or vice versa.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Detectors return a single score for text that may have multiple authors, so the score is hard to interpret.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Paraphrasing can evade detection.** A University of Maryland study (as summarized by ManageEngine) found that lightweight paraphrasing attacks can defeat watermarking schemes, zero-shot classifiers, and neural-network-based detectors.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The study concluded that reliable detection is effectively impossible in general.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **OpenAI's own detector performed poorly.** OpenAI withdrew its AI text classifier in 2023, a few months after launch, citing low accuracy.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Per the reported figures, it correctly flagged only about 26% of AI-written text and falsely flagged about 9% of human-written text.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **False positives are documented and unavoidable.** Multiple sources describe false positives, and at least one notes that free tools are frequently cited for them.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Falsely accusing a human writer carries serious consequences.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Results differ between tools.** Different detectors can give conflicting verdicts on the same text because of differences in model design and training data.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Detectors work best as screening aids.** The consensus across sources is that detector output should prompt further review, not serve as a verdict.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Detection is an arms race.** Accuracy depends on how well a detector keeps pace with newer LLMs and evasion techniques, so results can age quickly.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Most sources are commercial blogs from detector vendors or competitors, which may have incentives to overstate or understate accuracy.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- The ManageEngine summary and the OpenAI figures are the most concrete evidence here.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The original University of Maryland paper and OpenAI's announcement should be checked directly before citing specific numbers.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Accuracy figures vary by test methodology, text length, and genre, and none of these sources provides a standardized benchmark.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  }
+]

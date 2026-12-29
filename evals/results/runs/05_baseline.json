@@ -1,0 +1,43 @@
+{
+  "id": "05",
+  "domain": "business",
+  "question": "Do open-plan offices increase or reduce collaboration?",
+  "system": "baseline",
+  "report": "# Do open-plan offices increase or reduce collaboration?\n\n# Research Report: Do Open-Plan Offices Increase or Reduce Collaboration?\n\n## Summary\n\nThe search results point toward open-plan offices **reducing face-to-face collaboration**, not increasing it, and the evidence is concentrated in one field study. The most cited finding is that moving from cubicles to open-plan layouts at two large companies cut face-to-face interaction sharply (about 70%, per the sources), while email and instant messaging rose. Most sources reach their conclusions by citing this same study, so the results are not independent confirmation. Whether open-plan layouts \"reduce collaboration\" overall depends on whether digital communication counts as collaboration. The sources suggest it only partly compensates for lost in-person contact.\n\n## Key Findings\n\n- **Face-to-face interaction fell sharply.** Sources consistently report a drop of roughly 70% after a move to open-plan layouts, citing Bernstein & Turban (2018) as a field study at two large companies.\n- **Digital communication partly offset the loss.** Email and instant messaging rose after the move, so total communication did not fall as much as in-person contact. Sources describe this as only a partial substitute.\n- **The proposed mechanism is cited.** One source argues that constant visibility works as a cue of being monitored, which may discourage interaction. This explanation is plausible but is not directly tested in the results.\n- **Physical proximity still matters.** One source argues that proximity genuinely drives informal communication, but that open-plan layouts rarely exploit this reliably. The benefit of proximity is real; open-plan design simply does not deliver it consistently.\n- **Privacy and noise complaints recur.** A review-style source reports that complaints about noise and privacy appear repeatedly across studies, which may contribute to workers withdrawing into headphones, screens, or messaging.\n- **Productivity concerns are reported but less developed.** One source says earlier studies found open-plan offices reduce productivity, though the excerpt suggests these studies did not fully account for the proposed collaboration benefits.\n- **Claims of a broad evidence base are unverified.** One source references \"23 studies,\" but the excerpt does not show them, so the breadth of support cannot be confirmed from these results.\n\n## Limitations of the Evidence\n\n- **Concentrated source base:** Nearly all quantitative claims trace to one study (Bernstein & Turban, 2018). The \"70%\" figure is repeated across sources but is not independently replicated in these results.\n- **Small sample:** The primary study covers two companies, which limits generalizability.\n- **Secondary sourcing:** Most results are blogs, social media posts, and summaries rather than the original research. Some attribute the study to \"Harvard\" and others simply to \"a study,\" so readers should check the original paper before citing specifics.\n- **Definition dependence:** \"Collaboration\" is largely measured as face-to-face interaction. If digital exchange is included, the net effect may look smaller.\n\n## Sources\n\n1. HPC Trend Breakdown, \"Are Open-Plan Offices Bad for Collaboration? The Evidence.\" https://hiperformanceculture.com/leadership/trend-open-plan-office\n2. Scott Hutcheson, LinkedIn post, \"Open offices were designed to increase collaboration.\" https://www.linkedin.com/posts/scotthutcheson_workplacedesign-futureofwork-collaboration-activity-7414652104352555008-zIsK\n3. Gadgeteer, \"A New Study From Harvard Reveals That Open-plan Offices Decrease Rather Than Increase Face-to-face Collaboration.\" https://gadgeteer.co.za/new-study-harvard-reveals-open-plan-offices-decrease-rather-increase-face-face-collaboration\n4. tlooto, \"Do Open Offices Boost Collaboration? 23 Studies.\" https://tlooto.com/media/en-US/489\n5. Pastel, \"Are Open Plan Offices a Bad Idea?\" https://usepastel.com/blog/open-plan-offices-are-just-no-good\n6. Original primary study cited throughout: Bernstein, E. S., & Turban, S. (2018). \"The impact of the 'open' workspace on human collaboration.\" *Philosophical Transactions of the Royal Society B*. (Cited in sources above; not directly retrieved in these results. Verify before relying on specific figures.)\n",
+  "latency_s": 11.8,
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1263,
+      "output_tokens": 2119
+    }
+  },
+  "searches": 1,
+  "evidence": [
+    {
+      "url": "https://hiperformanceculture.com/leadership/trend-open-plan-office",
+      "title": "Are Open-Plan Offices Bad for Collaboration? The Evidence | HPC Trend Breakdown",
+      "text": "# Do open-plan offices boost collaboration, or quietly kill it?\n## Open-plan offices cut face-to-face interaction by ~70% and drive hidden stress; collaboration gains do not materialise.\n### What holds up\nSilver\n\n\u2713\n\nPhysical proximity genuinely drives informal communication; the mechanism is sound, even though open-plan layouts rarely exploit it reliably 23\n\nBronze\n\n\u2715\n\n### What doesn't\n\n\u2715\n\nTransitioning to open-plan reduces face-to-face interaction by approximately 70% as workers withdraw into d"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/scotthutcheson_workplacedesign-futureofwork-collaboration-activity-7414652104352555008-zIsK",
+      "title": "Open offices were designed to increase collaboration. | Scott Hutcheson",
+      "text": "# Open Offices May Stifle Collaboration and Innovation\nOpen offices were designed to increase collaboration. But one of the strongest real-world studies we have suggests the opposite: when two large companies moved from cubicles to open-plan layouts, face-to-face interaction dropped sharply, while email and instant messaging increased (Bernstein & Turban, 2018). The biology of behavior helps explain why. Constant visibility is not neutral. It is a cue that you are being monitored."
+    },
+    {
+      "url": "https://gadgeteer.co.za/new-study-harvard-reveals-open-plan-offices-decrease-rather-increase-face-face-collaboration",
+      "title": "A New Study From Harvard Reveals That Open-plan Offices Decrease Rather Than Increase Face-to-face Collaboration",
+      "text": "# A new study from Harvard reveals that open-plan offices decrease rather than increase face-to-face collaboration\nThey start using email and messaging with much greater frequency than before. In other words, even if collaboration were a great idea (it\u2019s a questionable notion), open plan offices are the worst possible way to make it happen. [...] Previous studies of open plan offices have shown that they make people less productive, but most of those studies gave lip service to the notion that o"
+    },
+    {
+      "url": "https://tlooto.com/media/en-US/489",
+      "title": "Do Open Offices Boost Collaboration? 23 Studies | tlooto",
+      "text": "> In short \u2014 There is little evidence that removing partitions increases collaboration. In field studies at two companies, face-to-face interaction fell by about 70% after the move to an open-plan office while email and messaging rose, and complaints about noise and privacy came up again and again across studies.\n\n\ud83d\udc49 See tlooto\u2019s full answer and the cited studies [...] \n# 2. Evidence that collaboration did not improve or costs were high: interaction, noise and privacy\n## Face-to-face interaction "
+    },
+    {
+      "url": "https://usepastel.com/blog/open-plan-offices-are-just-no-good",
+      "title": "Are Open Plan Offices a Bad Idea?",
+      "text": "# Open plan offices are just no good\nThat's my opinion on office design. But I'm a firm believer of strong opinions held weakly, so if I'm missing any benefits of open plan offices I would love to hear from you.\n\n## FAQ\n\n### Do open plan offices actually improve collaboration?\n\nThe evidence says no. A Harvard study cited in the post found open plan layouts reduced face-to-face interaction by around 70%, with only a partial offset from increased email and messaging."
+    }
+  ],
+  "cost": 0.0012
+}

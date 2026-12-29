@@ -1,0 +1,43 @@
+{
+  "id": "07",
+  "domain": "health",
+  "question": "Do continuous glucose monitors benefit people without diabetes?",
+  "system": "baseline",
+  "report": "# Do continuous glucose monitors benefit people without diabetes?\n\n# Research Report: Do Continuous Glucose Monitors Benefit People Without Diabetes?\n\n## Summary\n\nThe available sources indicate that there is **no clinical evidence that continuous glucose monitors (CGMs) improve health or prevent disease in people without diabetes**. CGMs have documented benefits for people with diabetes, particularly those on insulin or at risk of hypoglycemia. For people without diabetes, the sources describe CGMs as a possible awareness or curiosity tool, but one that has not been shown to change weight, energy, or long-term metabolic outcomes. Some sources also warn that CGM data may cause anxiety or lead to unnecessary dietary restriction. These sources are secondary summaries, and I did not review the underlying trials directly.\n\n## Key Findings\n\n- **No demonstrated health benefit without diabetes.** A 2026 MedicalXpress report states there is no evidence that CGMs improve health or prevent disease in people without diabetes.\n- **Normal glucose variability is real but small.** A Stanford Snyder Lab study (Hall et al., 2018, *PLOS Biology*), cited by The Science of Stuff, found that glucose fluctuations in non-diabetic people exist but are modest.\n- **Clinical trial evidence is lacking.** The Science of Stuff reports no strong trial evidence that wearing a CGM changes weight, energy levels, or long-term metabolic outcomes in healthy adults.\n- **Possible harms from over-interpreting data.** The MedicalXpress report notes that normal glucose fluctuations may cause anxiety, restrictive diets, and unnecessary medical visits.\n- **Established benefits are in diabetes.** CGMs can help adjust treatment, reduce fingerstick testing, and modestly lower HbA1c in some people with type 2 diabetes, especially those at risk of hypoglycemia. Dr. Sears notes that CGMs are most valuable for people with type 1 or type 2 diabetes.\n- **Marketing outpaces evidence.** Dr. Sears notes that CGMs for non-diabetics are often marketed as lifestyle or weight-loss tools, and that any benefit in this group is limited.\n- **Source caveat:** The Harvard Health article (listed twice under two URLs) is titled as if it addresses people without diabetes, but its content concerns people with type 2 diabetes who do not use insulin (A1c fell from 8.8% to 7.2% with CGM versus 8.7% to 8.0% with routine care). It is relevant to diabetes management, not to the non-diabetic question.\n\n## Sources\n\n1. MedicalXpress (2026). \"No evidence that continuous glucose monitors improve health in people without diabetes.\" https://medicalxpress.com/news/2026-08-evidence-glucose-health-people-diabetes.html\n2. The Science of Stuff. \"Do continuous glucose monitors help people without diabetes?\" https://www.thescienceofstuff.com/do-continuous-glucose-monitors-help-people-without-diabetes\n3. Harvard Health. \"Continuous glucose monitors benefit people who don't need insulin.\" https://www.health.harvard.edu/diabetes-and-metabolic-health/continuous-glucose-monitors-benefit-people-who-dont-need-insulin (also available at https://www.harvardhealth.org/diabetes-and-metabolic-health/continuous-glucose-monitors-benefit-people-who-dont-need-insulin)\n4. Dr. Sears. \"Are Continuous Glucose Monitors (CGMs) Useful for People Without Diabetes?\" https://drsears.com/ask-dr-sears-are-continuous-glucose-monitors-useful\n5. Hall, K. et al. (2018). Cited in source 2; *PLOS Biology*. Not independently reviewed.\n",
+  "latency_s": 8.7,
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1366,
+      "output_tokens": 1769
+    }
+  },
+  "searches": 1,
+  "evidence": [
+    {
+      "url": "https://medicalxpress.com/news/2026-08-evidence-glucose-health-people-diabetes.html",
+      "title": "No evidence that continuous glucose monitors improve health in people without diabetes",
+      "text": "# No evidence that continuous glucose monitors improve health in people without diabetes\nproofread\n\n###### Get Instant Summarized Text (GIST)\n\nContinuous glucose monitoring can aid treatment adjustment, reduce fingerstick testing, and modestly lower HbA1c in some people with type 2 diabetes, particularly those at risk of hypoglycemia. No evidence supports health improvement or disease prevention in people without diabetes; normal glucose variability may prompt anxiety, restrictive diets, and unn"
+    },
+    {
+      "url": "https://www.thescienceofstuff.com/do-continuous-glucose-monitors-help-people-without-diabetes",
+      "title": "Do continuous glucose monitors help people without diabetes?",
+      "text": "# Do continuous glucose monitors help people without diabetes?\n## TL;DR\nStudies like the one from Stanford's Snyder Lab (Hall et al., 2018, PLOS Biology) confirm that non-diabetic glucose variability is real but small, and there's no strong clinical trial evidence yet that wearing a CGM changes weight, energy, or long-term metabolic outcomes in healthy adults. The verdict: promising as a curiosity and behavior-awareness tool, but under-studied as a health intervention. [...] \n## What does the re"
+    },
+    {
+      "url": "https://www.health.harvard.edu/diabetes-and-metabolic-health/continuous-glucose-monitors-benefit-people-who-dont-need-insulin",
+      "title": "Continuous glucose monitors benefit people who don't need insulin - Harvard Health",
+      "text": "# Continuous glucose monitors benefit people who don't need insulin\n## News briefs\nPeople who used CGMs experienced greater improvements in their A1c values, which reflect average blood sugar values over a three-month period and are an important indicator of how well a person is controlling their diabetes. On average, A1c levels dropped from 8.8% to 7.2% in those using CGM, compared to an average drop of 8.7% to 8.0% in the routine care group. [...] Those in the CGM group also spent about five a"
+    },
+    {
+      "url": "https://drsears.com/ask-dr-sears-are-continuous-glucose-monitors-useful",
+      "title": "Are Continuous Glucose Monitors (CGMs) Useful for People Without Diabetes? -",
+      "text": "# Are Continuous Glucose Monitors (CGMs) Useful for People Without Diabetes?\n## Key Takeaways\n* Continuous glucose monitors (CGMs) are valuable tools for individuals with type 1 or type 2 diabetes because they help prevent dangerous drops in blood sugar (hypoglycemia).\n* CGMs allow diabetics to monitor glucose levels continuously without frequent finger-stick blood tests.\n* In people without diabetes, CGMs may offer limited benefits and are often marketed as lifestyle or weight-loss tools. [...]"
+    },
+    {
+      "url": "https://www.harvardhealth.org/diabetes-and-metabolic-health/continuous-glucose-monitors-benefit-people-who-dont-need-insulin",
+      "title": "Continuous glucose monitors benefit people who don't need insulin - Harvard Health",
+      "text": "# Continuous glucose monitors benefit people who don't need insulin\n## News briefs\nA tiny sensor measures the sugar level in the fluid just under the skin (which closely mirrors blood sugar) and wirelessly transmits the results to a smartphone or other device.\n\nPeople who used CGMs experienced greater improvements in their A1c values, which reflect average blood sugar values over a three-month period and are an important indicator of how well a person is controlling their diabetes. [...] On aver"
+    }
+  ],
+  "cost": 0.001
+}

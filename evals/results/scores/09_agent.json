@@ -1,0 +1,352 @@
+[
+  {
+    "sentence": "Probably not in any way most healthy, well-rested people would notice.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Overall cognition did not improve significantly in the most-cited meta-analysis, and an apparent memory benefit in a separate 2023 meta-analysis lost statistical significance once outcomes were averaged within each study [8][11][12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Two groups show more promise: older adults, for memory, and people who are acutely sleep-deprived.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Both signals rest on small or weak studies, so they are reasons for further research, not proof of benefit.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "**Overall cognition:** A 2024 meta-analysis pooled 16 randomised trials in adults aged about 21 to 76, including people with illnesses [12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Creatine did not differ significantly from placebo on these measures [12]:",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Overall cognition | 0.34 (\u22120.20 to 0.88) [12] | 6 |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Executive function | 0.32 (\u22120.08 to 0.71) [12] | 4 |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Attention scores | 0.22 (\u22120.40 to 0.84) [12] | 4 |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "These intervals are wide, so they do not rule out a benefit.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "**Individual trials:** Results conflict.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Positive:** A 2003 crossover trial gave 45 young adults 5 g/day for six weeks and found better working memory and fluid intelligence scores [13].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Another source describes the participants as vegetarians [5].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Null:** A later preregistered, double-blind crossover trial tested the same dose and duration in 123 people, roughly half of them vegetarian [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Neither primary outcome reached significance [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Null at higher doses:** In a six-week double-blind trial of 30 healthy young adults given 10 g/day, 20 g/day or placebo, creatine had no significant effect on processing speed, episodic memory or attention at either dose [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The 123-person result deserves more weight than the 45-person 2003 one because the trial was larger and preregistered [1][13].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "It also weakens the idea that vegetarians reliably benefit, although the findings do not report separate results for them.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "A 2023 meta-analysis pooled eight randomised trials in healthy people [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "It reported a small improvement over placebo (0.29; 95% CI 0.04 to 0.53) [1][2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A later reanalysis averaged the memory outcomes within each study, and the effect fell to 0.19 (95% CI \u22120.07 to 0.46; p=0.15) [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The corrected figure is the better guide, because counting several results from the same volunteers as independent makes an estimate look more precise than it is.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The 2024 meta-analysis also found a memory effect [8].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A 2026 commentary raised the same problem there, saying correlated outcomes from the same volunteers were entered as independent [10].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "That analysis has reportedly not been rerun, so its memory result should be treated cautiously [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "**Older adults:** The memory effect at ages 66 to 76 was originally 0.88 and remained significant after correction, at 0.80 (p=0.004) [2][11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "That is a large effect, but it rests on 57 participants in two trials whose results were highly inconsistent [12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- In one trial of 32 people aged 68 to 85, 20 g/day for a week improved every memory task tested except backward number recall [12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- A broader review of adults aged 55 and over found positive associations between creatine and cognition in five of six studies [3].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Only one study was rated \"good\", while two were \"fair\" and three \"poor\" [3].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "**Sleep deprivation:** Studies suggest creatine may limit the decline in performance that follows sleep loss, which is different from improving normal cognition [1][14].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- In 29 adults kept awake for 21 hours, a single 0.2 g/kg dose reduced deterioration in logical and numerical tasks compared with placebo [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- A 2024 trial reported better cognition during 21 hours of sleep deprivation after a single 0.35 g/kg dose [6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- In a 2006 study using 20 g/day for seven days, declines after sleep loss were less pronounced with creatine [5][14].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Healthy adults:** Sharper thinking is not a well-supported reason to take creatine.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Older adults:** A memory benefit is plausible but unconfirmed.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Sleep-deprived people:** Creatine may soften some short-term effects; the sleep-deprivation studies described above used a single dose of 0.2 or 0.35 g/kg, or 20 g/day for seven days [1][5][6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The European Food Safety Authority reached a similarly cautious view in 2024, concluding that cause and effect had \"not been established\" between creatine and improved cognitive function [8].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Whether the older-adult effect is real:** It needs larger, better-quality trials, given the 57-person evidence base [12].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Whether a small general benefit exists:** The corrected memory estimate is compatible with no effect or a modest gain [11].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Whether diet matters:** The evidence here does not settle whether vegetarians respond differently.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **What dose works:** Trials ranged from 5 g/day for six weeks to large single doses, and these findings include no direct comparison showing an optimal regimen for cognition.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **How far to trust the details:** Most findings come from secondary websites, not the original papers.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The account of the corrected reanalysis relies on a single source [11], as does the EFSA quotation [8].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "One source also reports that a systematic review of 10 intervention studies in healthy people under normal conditions found no consistent cognitive effect [7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Safety:** The findings do not address side effects or long-term use.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "*Correction note, not part of the report: I kept [1] for the 30-person trial.",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The fact-checker attributes it to [5], but in the findings supplied, the quote describing that trial appears under [1] and nothing under [5] mentions it.",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "For the 10-study review, the result appears in the finding's claim but not in its quoted text, so check it against the full passage.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "I also removed the title, because the brief calls for none.*",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  }
+]

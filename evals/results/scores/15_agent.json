@@ -1,0 +1,317 @@
+[
+  {
+    "sentence": "No.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The evidence points to WebAssembly (Wasm) taking over specific niches, mainly edge functions, serverless functions and sandboxed plugins, while containers remain the default for general backend services.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "One 2026 article puts Docker at more than 85% of containerized workloads [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Another reports that nobody is running general-purpose microservices on Wasm at scale [3].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Interest is rising, but most of the figures come from blogs and secondary articles, so treat exact numbers with caution.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Wasm's strongest cases are short-lived, isolated pieces of code that must start quickly:",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Edge functions:** On platforms such as Fastly Compute and Cloudflare Workers, small sandboxed modules beat containers on cold start [6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Untrusted plugins:** Envoy filters and Shopify Functions are cited as good fits because they run untrusted code safely [6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Serverless platforms:** Spin and wasmCloud run Wasm modules directly on Wasm runtimes rather than inside containers [7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "There are real deployments behind this.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "American Express is reported to run an internal functions platform on wasmCloud [13].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Akamai is reported to have acquired Fermyon, the company behind Spin, in late 2025 and deployed Spin across more than 4,000 edge locations [7][8].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Two articles say Fermyon's platform handles about 75 million requests per second, though neither quote shows how that was measured [8][13].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Simple services gain little:** For a standard CRUD API talking to Postgres, a container is simpler and \"you lose nothing\" [6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Stateful services fit poorly:** Containers remain the better choice for long-running services with persistent connections, filesystem state and complex networking [7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Features are missing:** Server-side Wasm is reported to lack multi-threading, dynamic linking and mature debugging [8].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **The ecosystem is small:** The component registry wa.dev has only a few hundred packages [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "One migration account shows the practical effect.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "A team moving a client's eleven microservices from Docker Compose to a Wasm-native stack had ported only two by week three [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The others were blocked by problems including filesystem access and native libraries with no Wasm compilation target [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "This is a single team's experience, but it matches the limits described elsewhere [7][8].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The startup and memory gains are substantial, but the size depends on the setup.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "| Cold start, 2022 academic study, server-class host [4][12] | 47\u2013180 ms | 869\u20132873 ms |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Memory per warm container, same study [4][12] | 2.93 MiB (WAMR) to 6.34 MiB (Wasmtime) | 22.28 MiB |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Cold start, one blog benchmark [5] | 5 ms (Wasmtime) | 3200 ms (with Node.js) |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The 2022 study is the best-supported comparison here because its origin is identified, although both sources reporting it are secondary [4][12].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A separate article's own lab test reports a 0.35 ms p99 cold start for embedded Wasmtime, but that is not a production result [14].",
+    "cited": true,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "The advantage also depends on architecture.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Invoking a Wasm runtime directly gives near-zero startup and tiny memory use, while running Wasm through a full container pipeline inherits container overhead [12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "These figures cover startup and memory, so they do not show that Wasm is faster for sustained work.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Two articles cite a 31% figure from a CNCF 2026 survey, but they describe it differently [1][10]:",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- One says 31% are \"evaluating or using\" it, up from about 15% two years earlier [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- The other says 31% are \"evaluating\" it as a container alternative for specific workloads, up from 8% in 2024 [10].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The 31% figure is better supported than either baseline, and neither version shows how many organizations run Wasm in production.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "An older 53% figure for server-side usage in 2023 comes from the State of WebAssembly Survey, a different survey, so it should not be read as a trend line with the CNCF number [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Another article reports 28% year-over-year growth while still calling adoption niche [3].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Consider Wasm where cold starts, density or safe execution of untrusted code are the main constraint.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Keep containers as the default for stateful, long-running or dependency-heavy services.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Before migrating anything, check filesystem use, native libraries and threading needs, since these are the reported blockers [8][9].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Production share:** No finding separates organizations running Wasm in production from those only evaluating it.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **The survey's true trend:** The 15% and 8% baselines conflict, and the original CNCF survey is not among the findings [1][10].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A similar 31% figure elsewhere counts developers rather than organizations and appears to trace to a 2022 post, so it does not corroborate the 2026 result [11].",
+    "cited": true,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Docker's share:** The 85% figure rests on one article, and it covers containerized workloads rather than all server-side workloads [1].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Sustained performance and cost:** The findings include no throughput comparison under steady load and no cost data.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Whether the gaps are closing:** The findings give no timeline for resolving the threading, debugging or library limits.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  }
+]

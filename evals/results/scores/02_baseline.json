@@ -1,0 +1,156 @@
+[
+  {
+    "sentence": "The search results suggest that buy now, pay later (BNPL) can contribute to consumer debt problems, mainly when it is used heavily or for essentials.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Economists and researchers argue that spreading payments out can encourage people to take on more debt than they otherwise would.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The risks are compounded by weak regulation, the fact that BNPL loans have historically not been reported to credit bureaus, and rising use among financially vulnerable consumers.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The evidence here is largely expert commentary, journalism, and one literature review, so it points to a plausible and widely voiced concern rather than a established causal effect.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The sources also acknowledge that BNPL can provide short-term flexibility when used with restraint.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Behavioral concern:** Wells Fargo senior economist Tim Quinlan argues that BNPL \"could lead to an increase in consumer debt, as consumers may be more likely to take on additional debt if they know they can spread out the payments\" (CNBC; Upworthy).",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **\"Phantom debt\":** BNPL providers have historically not reported loans to credit agencies, so consumers may hold multiple loans invisibly.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Fortune reports some consumers may carry five to ten BNPL loans at once.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Late payments:** Fortune cites LendingTree data indicating that 47% of BNPL users were late repaying a loan.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The article is truncated, so the timeframe and full methodology could not be confirmed.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Fees and penalties:** Missed payments can trigger late fees, overdraft charges, negative credit report entries, and referral to collections (TPR).",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Essentials and vulnerable users:** Fortune reports that about 30% of Americans have used BNPL to pay for groceries, and TPR notes that usage is rising among financially vulnerable people.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Critics warn this may strain household budgets.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Management difficulty:** Juggling multiple loans with different payment dates is challenging, which can lead to missed payments (CNBC).",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Regulatory gap:** BNPL is described as largely unregulated, and consumers may not fully understand the risks (Fortune; TPR).",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Academic review:** A review of financial behavior finds that BNPL simplifies shopping and offers short-term flexibility, but excessive or unrestrained use can increase debt, make repayment harder, and add financial strain.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The authors recommend stronger consumer protections and financial education (Adarsh Journals).",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Industry perspective:** Affirm CEO Max Levchin has framed BNPL as a model \"perfect for uncertain times,\" indicating the industry's view that it serves consumers' needs (CNBC).",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- Most sources are journalism or commentary.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The results contain no large-scale causal study isolating BNPL's effect on debt.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- The 47% late-payment figure comes from a secondhand citation with missing methodology.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- The academic review's findings are conditional (\"when used excessively or without restraint\"), so the effect likely depends on user behavior and circumstances.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  }
+]

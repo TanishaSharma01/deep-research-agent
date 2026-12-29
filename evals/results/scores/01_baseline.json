@@ -1,0 +1,177 @@
+[
+  {
+    "sentence": "The search results point to a consistent finding: bans on noncompete agreements raised wages, particularly for low-wage and hourly workers.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Nearly all of the evidence traces back to one study by economists Michael Lipsitz and Evan Starr on Oregon's 2008 ban for hourly workers.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Estimates of the size of the effect vary across sources, from 2\u20133% to \"up to 6%\" five years after the ban.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The results also show that the ban raised wages for workers who had not signed noncompetes, and that it increased job mobility.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The sources are mostly secondary (press coverage, policy briefs, advocacy letters, and an opinion piece), so the underlying study should be checked directly before the figures are relied on.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Oregon's 2008 ban (Lipsitz & Starr):** Banning noncompetes for hourly workers raised their wages.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Average hourly wages grew about 6% five years after the ban (UMD Robert H.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Smith School; ProMarket).",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Size of the effect varies by source:** A 2021 study of Oregon's ban is cited as finding hourly wage increases of 2\u20133% on average (Leadership Conference on Civil and Human Rights comment to the FTC).",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "ProMarket reports \"up to 6 percent.\" The results don't explain the difference, which may reflect different specifications, time horizons, or how the study was cited.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Gains reached workers without noncompetes:** The ban raised the hourly wages of workers both covered and not covered by noncompetes (Mercatus Center policy brief).",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "This suggests the effect works partly through the broader labor market, not only through the workers directly bound by the agreements.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Low-wage workers drove the effect:** The wage gains were concentrated among low-wage workers.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The positive effects appeared across all age groups and education levels (UMD; Mercatus).",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Job mobility increased:** Workers changed jobs more often after the ban (UMD; NBC News opinion piece).",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Broader policy support:** Advocacy groups cite the evidence in support of the FTC's proposed rule banning noncompetes, arguing it would likely raise earnings across the workforce (Leadership Conference comment).",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The Mercatus brief, from a free-market think tank, reports the Oregon findings in a document about the FTC rulemaking but does not present them as a verdict on the rule.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Additional claims (unverified here):** An NBC News opinion piece says another study found noncompetes increased racial and gender wage gaps.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "It doesn't name the study, and the results contain no direct source for it.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Single-state evidence:** The main findings come from Oregon's ban on hourly workers.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Applying them to other states or to high-wage, professional workers is an inference, not something these sources test.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Few primary sources:** The results are press summaries and advocacy or policy documents.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The original paper's methodology, sample, and confidence intervals are not included.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Unresolved discrepancy:** The 2\u20133% and \"up to 6%\" estimates may come from different versions or specifications of the research and should be reconciled against the original paper.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Multiple studies are asserted but not identified:** The Leadership Conference letter says \"multiple studies\" found similar results, but the results don't name them.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  }
+]

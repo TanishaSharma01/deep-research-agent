@@ -1,0 +1,289 @@
+[
+  {
+    "sentence": "For healthy people with normal blood sugar, the evidence does not show a benefit: a 2026 meta-analysis saw no appreciable glycemic improvement in this group [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A separate 2026 review in JAMA Internal Medicine found no scientific evidence that continuous glucose monitors (CGMs) improve health or prevent disease in people without diabetes [7].",
+    "cited": true,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "The main exception is prediabetes, where CGM use improved glycemic control [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Small trials hint at modest weight loss in some overweight adults, but the results are not settled [2][3].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "\"Without diabetes\" covers two groups with different results, which explains much of the conflicting coverage.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **All non-diabetic people pooled:** CGM use significantly improved mean blood glucose compared with controls (SMD -0.54, 95% CI -1.02 to -0.07) [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The interval is wide, running from a near-zero effect to a large one [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Prediabetes:** CGM use improved glycemic control [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Normal blood sugar:** No appreciable glycemic benefit was observed [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "One fact-check page says the pooled improvement is driven by the prediabetic subgroups, not healthy users [6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "That fits the review's own subgroup findings [9].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Read alone, the pooled result can therefore make the case for healthy users look stronger than it is [6][9].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The review covered 23 studies and 1,074 participants from 11 countries, but only 7 of the studies were randomized controlled trials [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| 2026 UK trial [2] | 49 adults who had already lost over 5 kg, all given five dietitian consultations | 24 weeks | Lost 2.5 kg | Gained 0.4 kg |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| 2022 study [3] | 40 overweight adults without diabetes | 8 weeks | Lost 3.1 kg | Lost 2.3 kg |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The UK difference was statistically significant (p=0.012) [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "However, everyone in that trial also had dietitian support, so it does not show what a CGM does on its own [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The gap in the 2022 study was only 0.8 kg, and the reporting described it as not dramatic [3].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "By contrast, one wellness site says CGMs have not been shown to have any meaningful effect on body weight, or to produce behavior change that lasts past 12 weeks [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The 24-week UK result challenges the weight claim, at least for people maintaining earlier weight loss with professional help [2].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "It is the more specific evidence, but it is one small trial, known here only through a secondary source [2].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A CGM can show which foods and meal combinations produce larger glucose spikes in someone without diabetes, and how exercise timing affects the response [4].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Two people can also respond quite differently to the same food, because of factors such as genetics, sleep, activity and muscle mass [5].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "These points come from a health website and a dietitian's article, not from outcome trials [4][5].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "They support CGMs as a source of information, but do not show that acting on it improves health.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "A University of Bath trial compared the Abbott Freestyle Libre 2 with fingerprick tests in healthy people and found that it systematically overestimated glucose [12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The study was small, with 15 participants [11].",
+    "cited": true,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Food ratings:** The CGM gave a smoothie a glycemic index of 69 (medium), against 53 (low) with the traditional test [10].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Time above threshold:** CGMs overstated time above the blood sugar threshold by nearly 400%, which could cause unneeded concern [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Inconsistent error:** The difference varied by food and by participant, so there may be no simple correction [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A healthy user could therefore cut out a food because of a spike that is partly measurement error.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Normal blood sugar:** Current evidence gives little reason to expect a health benefit.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Prediabetes:** This group has the best-supported case, though the demonstrated benefit is in glucose control, not disease prevention.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Weight management:** A CGM may help as an addition to dietitian support, but the evidence is early.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Curiosity:** Treat single readings and food rankings with caution.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Long-term health:** The JAMA Internal Medicine review found no evidence of improved health or disease prevention, which is not the same as proof that there is no effect [7].",
+    "cited": true,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Durability:** One wellness site says there is no proof that behavior change holds past 12 weeks [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The UK trial measured weight over 24 weeks, which leaves longer-term effects open [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Which part works:** The findings do not separate the effect of the device from that of coaching or extra attention to diet.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Accuracy across devices:** The accuracy evidence comes from one small study of one named device, so it may not apply to other models [11][12].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Source quality:** Several claims, including the weight-loss results, come from blogs or news coverage, not the original papers [1][2][3].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  }
+]

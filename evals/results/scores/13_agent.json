@@ -1,0 +1,359 @@
+[
+  {
+    "sentence": "AI text detectors are not reliable enough for their results to serve as proof of who wrote something.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The better ones can catch raw, unedited AI output, but performance varies widely between tools and often drops when text is edited or paraphrased [1][5][8].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "False accusations are also a real risk: one study found false positive rates from 0.05% to 68.6% across five commercial tools [8].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A flag is best treated as a prompt to look further, not a verdict.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **University of Florida:** Researchers ran five commercial detectors on roughly 6,000 papers and AI-generated clones of them [18].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The papers were submitted to security conferences before ChatGPT existed, so human authorship was certain [18].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Alongside the wide false positive range, false negative rates ran from 0.3% to 99.6% [8].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Weber-Wulff et al.:** All 14 tools tested scored below 80% accuracy, and only five exceeded 70% [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The authors called the tools \"neither accurate nor reliable\" and found a systematic bias toward classifying AI text as human [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **RAID benchmark:** Originality.ai was reported as the strongest commercial detector, at 85.0% accuracy with a 5% false positive rate [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "GPTZero reached 66.5% at the same false positive rate [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "These figures come from different tests and should not be read as a single league table.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "In one test, six of eight detectors caught every unedited AI essay, but the same eight ranged from 0% to 96.0% on essays a model had edited [5].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "On 150 paraphrased essays, detection ranged from 0.7% (ZeroGPT) to 93.3% (Copyleaks) [5].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "This test was published by Clever AI Humanizer, whose similarly named Clever AI Detector ranked second at 92.0%, so treat the ranking cautiously [5].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Other evidence points the same way, with exceptions:",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Machine paraphrasing:** Weber-Wulff et al. is cited as finding 26% accuracy on machine-paraphrased AI text [1][13].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Simple tricks:** Originality.ai's RAID result fell to 9.3% under a homoglyph attack, which one source contrasts with GPTZero's unusual robustness to character-level attacks [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Synonym swaps:** Replacing a small share of words cut some metric-based detectors' accuracy by as much as 36.1% [10].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Stronger results:** In RAID's paraphrase attack, at a fixed 1% false positive rate, Winston AI reportedly detected 99.34% of AI samples and GPTZero 71.60% [6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "This rests on a single Medium post [6].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Some tools may therefore withstand paraphrasing, but that cannot be assumed of detectors in general.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "A Stanford paper, Liang et al. (2023), tested detectors on TOEFL essays written by real students [2][11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Detectors flagged an average of about 61% of human-written TOEFL essays as AI-generated [9][11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "At least one detector flagged 97% of the essays [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Secondary accounts differ on the native-speaker comparison: one says near zero for U.S.-born eighth-graders [2], another roughly 5% [3].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Having ChatGPT diversify the essays' word choices cut the false positive rate from 61.3% to 11.6% [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "In that test, using AI made human essays less likely to be flagged.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Vendor evidence is mixed:",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Turnitin** tested about 2,000 samples from English language learners and reported false positive rates of 0.014, versus 0.013 for native speakers [15].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "It concluded there was no statistically significant bias [15].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **GPTOne** reported 8% for its own tool on non-native writing, versus 34\u201342% for others, in its own 600-sample benchmark [4].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The Stanford finding is stronger evidence that the problem exists because it does not come from a detector vendor, but its average should not be applied to every current tool.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Turnitin claims about 98% accuracy and a false positive rate below 1% for documents with at least 20% AI-generated content [14].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Independent testing offers partial support: Weber-Wulff et al. found it the most accurate of 14 tools, with no false positives on human text [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "By contrast, GPTZero's false positive rate in that study was 50% [12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "However, one compilation says independent studies of real student populations find false positive rates of 5\u201312%, rising to 15\u201320% or more for non-native writing [16].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The underlying studies are not identified in the finding, so this is weaker than a directly traceable result.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Even a low rate matters at scale.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "One vendor blog reports roughly 750 false positives among 75,000 Vanderbilt submissions, or about 1% [17].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- Do not penalise anyone on a detector score alone.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Ask for results on text like yours, including edited text and non-native writing.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Look at false positive and false negative rates separately, since a single accuracy figure can hide either.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Do not treat a \"human\" result as clearance.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Which tools did best or worst in the Florida study:** The published summaries do not name them [20].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **How current tools perform:** The Weber-Wulff tests date from spring 2023 [12], and the Liang study is also from 2023 [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Neither can settle how today's versions perform.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **The exact effect of light editing:** Weber-Wulff is cited as showing about 50% accuracy for Turnitin specifically [1], but 42% for detectors generally [13].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "These may measure different things.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Whether Turnitin is biased against non-native writers:** Its internal study [15] conflicts with the compiled independent figures [16], and neither is conclusive here.",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **How far to trust the numbers:** Many come from secondary blogs or companies with a commercial interest, rather than from the original papers.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  }
+]

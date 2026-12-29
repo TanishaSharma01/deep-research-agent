@@ -1,0 +1,184 @@
+[
+  {
+    "sentence": "Across the five sources, the consensus is that WebAssembly (Wasm) is **not replacing containers** for server-side workloads.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "It is establishing a narrower niche: short-lived, stateless, multi-tenant, and edge-oriented execution, where its fast cold starts, small footprint, and capability-based sandboxing offer clear advantages.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Containers remain the better fit for long-running services with complex state.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The sources frame Wasm and containers as complementary tools, and the more cautious ones say the two will coexist.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The evidence here is qualitative, drawn from blog posts and truncated excerpts, so the strength of these claims is limited.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Consensus is complementarity, not replacement.** Pavan Rangani states that \"Wasm is not replacing Docker \u2014 it is complementing it,\" and AnhTu.dev makes a similar point.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The candede.com analysis describes Wasm as \"a narrower\u2014and increasingly credible\u2014execution class,\" not a successor to Docker, Kubernetes, or Linux containers.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Wasm's strongest use cases are specific.** Sources consistently point to:",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- Sub-millisecond cold starts for serverless and edge functions",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Sandboxed execution of untrusted or third-party plugin code",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Memory efficiency for IoT, embedded, and high-density hosting",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Polyglot component composition across languages",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Containers remain preferable for stateful, long-running services.** AnhTu.dev notes that containers \"are still a good fit for long-running services with complex state,\" while Wasm \"shines where you need super-fast cold start, high workload density, and strong isolation.\"",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **The edge is where Wasm has already gained traction.** DevOpsBoys reports that Cloudflare Workers, Fastly Compute, and Vercel Edge Functions run Wasm in production.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "This is the strongest adoption signal in the set, though the excerpt does not quantify it.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **WASI's capability model is a security differentiator.** Daymain.com explains that WASI lets the host grant specific access to files, sockets, and other resources, rather than exposing a full assumed operating system environment.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The same source describes WASI as \"best suited to small, portable and short-lived workloads.\"",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Performance gains depend on configuration.** Daymain.com notes that ahead-of-time (AOT) compilation can improve image size and cold-start time, but that \"runtime choice, I/O and execution mode change the result.\" Performance claims should therefore be treated as workload-dependent.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Ecosystem maturity is a real obstacle.** AnhTu.dev identifies the runtime ecosystem as \"one of the biggest obstacles to server-side\" adoption.",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "The excerpt is truncated, but it suggests tooling and runtime fragmentation still constrain general-purpose use.",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Some claims outrun the evidence.** DevOpsBoys describes an \"order of magnitude difference in startup time, size, and overhead,\" but the excerpt provides no benchmarks to support it.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The headline (\"will challenge containers\") is also forward-looking rather than descriptive of current deployments.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "WebAssembly is not replacing containers for server-side workloads.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "It is carving out a credible role in edge computing, serverless functions, and plugin sandboxing, where its startup and isolation properties matter most.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "For general-purpose, long-running, stateful services, containers remain the default.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Teams evaluating Wasm should benchmark their own workloads, because the sources agree that results vary with runtime, I/O pattern, and compilation mode.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  }
+]

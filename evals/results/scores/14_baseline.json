@@ -1,0 +1,177 @@
+[
+  {
+    "sentence": "Direct air capture (DAC) is not yet cheap enough to matter at climate scale.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Current costs are commonly cited at $600 to over $1,000 per tonne of CO\u2082 removed, several times higher than the roughly $200 per tonne that analysts say is needed for widespread adoption by 2050.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Sources agree that DAC's technical potential is large, and that cost reduction depends on scale-up, stable demand, and cheaper energy and capture methods.",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": false
+  },
+  {
+    "sentence": "The sources in this set are mostly industry, consulting, and advocacy pieces, and several are short excerpts, so the cost targets and trajectories should be read as estimates rather than settled forecasts.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Current costs are far above the target.** Estimates place DAC at $600 to over $1,000 per tonne of CO\u2082 (Prism; World Economic Forum).",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "BCG puts the figure at $800 or more.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Reaching about $200 per tonne implies a cost reduction of roughly 67\u201380%.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Cost targets are consistent but not identical.** BCG argues DACS costs must fall to $200 or below by 2050, \"and preferably earlier.\" The WEF body text also says costs must fall below $200 per tonne, although its URL refers to \"under $150.\" The difference is worth noting when citing either figure.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Scale needed is very large.** The WEF estimates that up to 10 billion tonnes of CO\u2082 per year may need to be removed by 2050 to reach net zero.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Technical potential is substantial but conditional.** A 2026 U.S.-focused study (cited via a secondary summary) estimates that low-temperature, adsorbent-based DAC could remove up to 9 billion tonnes of CO\u2082 per year, roughly a quarter of current global annual emissions.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "This depends on available land, renewable electricity, and geologic storage.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "It also depends on costs falling below $300 per tonne, which the study says is possible by 2050 for many locations but not everywhere.",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "The summary text is truncated at that point, so the full conditions should be checked in the original paper.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Economic barriers are structural.** Prism identifies high capital and operating expenditures and a nascent market for captured CO\u2082 and carbon removal credits as the core obstacles.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Compared with renewable deployment or afforestation, DAC is a much more expensive route to removing carbon.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Scale is seen as the path to lower costs.** The Hub quotes Heirloom, a DAC company, arguing that \"the faster DAC is scaled up, the cheaper removals will become,\" which would strengthen voluntary carbon markets or ease the impact of future mandates.",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "This is a learning-curve argument made by a developer, so it reflects an industry view.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Corporate demand is a factor in the economics.** BCG describes DACS as one of the most promising carbon dioxide removal methods today, largely because the offsets purchased to fund it are reliable.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The Hub reports large corporations are increasingly betting on DAC.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Viability depends on conditions beyond cost.** Energy source, storage access, and land availability all shape what DAC can deliver, as the 2026 study's conditions show.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Cost alone does not determine whether DAC matters for climate goals.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The evidence supports a conditional answer.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "DAC could matter for climate goals if costs fall by about two-thirds to four-fifths, deployment scales rapidly, and it is powered by low-carbon energy and paired with secure storage.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Current costs and early-stage deployment make that outcome uncertain.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The sources agree on the size of the gap and the importance of scale, but they do not establish how quickly costs will fall.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  }
+]

@@ -144,6 +144,23 @@ Five questions, one run each, and I haven't fact-checked the reports against the
 - **Bug fixed:** the progress box closed itself and hid the plan. All tests passed; I only saw it in the browser.
 - **Seen in a real run:** the battery report still had 2 citation problems after its rewrite (94% supported), and the page listed them.
 
+## Step 11: Evaluation against the baseline
+
+**Files:** `evals/questions.jsonl`, `evals/run_evals.py`, `evals/score.py`, `evals/rate.py`
+
+- **What it does:** runs 15 questions (business, health, technology) through both agents, then scores every report the same way.
+- **Result:** 98% of facts have a numbered citation (baseline 0%, or 55% counting sources named in words), and 96% are backed by the evidence (baseline 90%). The agent is about 8 times slower and 140 times more expensive.
+- **How sure:** the 96% vs 90% gap could really be anywhere from 1 to 11 points, and the baseline won on 5 of 15 questions.
+- **Decision:** a different model (Sonnet 5.6) does the judging. If the agent's own checker graded the agent, it would be marking its own homework.
+- **Decision:** the judge sees only the evidence each agent had. So "supported" means "matches its sources", not "true".
+- **Decision:** count both numbered citations and sources named in words. The baseline names sources but never numbers them, so its 0% alone would be unfair.
+- **Problem fixed in the trial:** the judge first marked baseline sentences wrong for how they named a publisher. I changed the rule after seeing question 1, before scoring the rest.
+- **The agent's own checker:** 2 of 15 first drafts passed, and 8 passed after the rewrite. The other 7 list their problems.
+- **Bug fixed:** the scorer called a baseline link broken because the report had dropped its tracking code.
+- **Problem hit:** Claude credit ran out halfway. Both scripts skip finished work, so nothing was lost.
+- **Still to do:** my own 1-5 ratings with `evals/rate.py`, then run `evals/score.py` again.
+- **Limit:** the rating is not fully blind, because only one agent uses numbered citations.
+
 ## Known issues to handle later
 
 - Reports run slightly over the 1,000-word limit (1,058–1,101 words in the last three).

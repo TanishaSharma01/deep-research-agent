@@ -1,0 +1,163 @@
+[
+  {
+    "sentence": "The evidence is mixed and does not support a simple yes or no.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "A large UK study from the University of Birmingham (1,227 students in 30 secondary schools) found no clear differences in mental health, sleep, grades, or classroom behavior between schools with and without bans.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Other studies report benefits: a Norwegian study linked bans to better grades, fewer bullying incidents, and fewer mental health diagnoses among girls, and a large randomized controlled trial (about 17,000 students) found a small academic gain.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The strongest claims come from secondary sources, and the underlying studies should be checked before the findings are relied on.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Overall, bans may improve academic outcomes modestly and in some groups, but the case that they improve mental health is weak and inconsistent.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **UK (University of Birmingham) study shows null results.** Among 1,227 students in 30 secondary schools, restrictive phone policies were not associated with better grades or mental well-being.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Sleep, exercise, academic record, and overall phone use did not differ significantly between schools with and without bans.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Phone use may fall, but not in ways that translated into outcomes.** One summary reports that bans cut daily phone use by about 40 minutes and social media scrolling by about 30 minutes.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "This conflicts with the Birmingham summary's finding that overall phone use did not differ, so the reduction may apply only to school-day use or to specific measures.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Norway shows benefits for girls and disadvantaged students.** A 2024 Norwegian study (Abrahamsson) of middle schools reports fewer GP visits for mental health among girls, higher grade point averages, and fewer bullying incidents.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The effects were strongest among students from socioeconomically disadvantaged families.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Academic gains appear in a large randomized trial.** A randomized controlled trial of roughly 17,000 students found a 0.086 standard deviation improvement in grades when phones were restricted.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Effects were largest for lower-performing students, first-year students, and students in non-STEM subjects.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **An older UK study found larger academic effects.** It reported a 6.4% increase in test scores for 16-year-olds after bans, though it is not clear whether this estimate holds up in newer research.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **A South Australian study found modest psychological benefits.** It reported small improvements in psychological well-being, though it was smaller in scale than the others.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Mental health findings are inconsistent.** The UK study found no mental health benefit, while the Norwegian and South Australian studies found some improvements.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "No single finding is clear enough to settle the question.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Effects may vary by subgroup.** Several studies suggest bans help lower-achieving, disadvantaged, and female students more than others, which may explain why average effects look small or null in some samples.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Source quality varies.** The Yahoo and Techlicious pieces report on peer-reviewed or institutional research.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Locksta, Skrid, and Aralia are commercial or education blogs that summarize studies without full citations, and some numbers (such as the 17,000-student trial) cannot be traced to a specific publication from these snippets alone.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Differences in design matter.** Comparing schools with and without bans, natural experiments in policy rollouts, and randomized trials answer somewhat different questions and have different strengths.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Policy details matter.** \"Restrictive\" bans differ in scope (full confiscation, pouches, or storage during school hours), and outcomes may depend on enforcement and on what students do instead.",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Outcome measures differ.** Studies measure mental health through self-report, GP visits, or well-being scales, which may not be directly comparable.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "id": "01",
+  "domain": "business",
+  "question": "Do bans on noncompete agreements raise workers' wages?",
+  "system": "baseline",
+  "report": "# Do bans on noncompete agreements raise workers' wages?\n\n# Research Report: Do Bans on Noncompete Agreements Raise Workers' Wages?\n\n## Summary\n\nThe search results point to a consistent finding: bans on noncompete agreements raised wages, particularly for low-wage and hourly workers. Nearly all of the evidence traces back to one study by economists Michael Lipsitz and Evan Starr on Oregon's 2008 ban for hourly workers. Estimates of the size of the effect vary across sources, from 2\u20133% to \"up to 6%\" five years after the ban. The results also show that the ban raised wages for workers who had not signed noncompetes, and that it increased job mobility. The sources are mostly secondary (press coverage, policy briefs, advocacy letters, and an opinion piece), so the underlying study should be checked directly before the figures are relied on.\n\n## Key Findings\n\n- **Oregon's 2008 ban (Lipsitz & Starr):** Banning noncompetes for hourly workers raised their wages. Average hourly wages grew about 6% five years after the ban (UMD Robert H. Smith School; ProMarket).\n- **Size of the effect varies by source:** A 2021 study of Oregon's ban is cited as finding hourly wage increases of 2\u20133% on average (Leadership Conference on Civil and Human Rights comment to the FTC). ProMarket reports \"up to 6 percent.\" The results don't explain the difference, which may reflect different specifications, time horizons, or how the study was cited.\n- **Gains reached workers without noncompetes:** The ban raised the hourly wages of workers both covered and not covered by noncompetes (Mercatus Center policy brief). This suggests the effect works partly through the broader labor market, not only through the workers directly bound by the agreements.\n- **Low-wage workers drove the effect:** The wage gains were concentrated among low-wage workers. The positive effects appeared across all age groups and education levels (UMD; Mercatus).\n- **Job mobility increased:** Workers changed jobs more often after the ban (UMD; NBC News opinion piece).\n- **Broader policy support:** Advocacy groups cite the evidence in support of the FTC's proposed rule banning noncompetes, arguing it would likely raise earnings across the workforce (Leadership Conference comment). The Mercatus brief, from a free-market think tank, reports the Oregon findings in a document about the FTC rulemaking but does not present them as a verdict on the rule.\n- **Additional claims (unverified here):** An NBC News opinion piece says another study found noncompetes increased racial and gender wage gaps. It doesn't name the study, and the results contain no direct source for it.\n\n## Limitations\n\n- **Single-state evidence:** The main findings come from Oregon's ban on hourly workers. Applying them to other states or to high-wage, professional workers is an inference, not something these sources test.\n- **Few primary sources:** The results are press summaries and advocacy or policy documents. The original paper's methodology, sample, and confidence intervals are not included.\n- **Unresolved discrepancy:** The 2\u20133% and \"up to 6%\" estimates may come from different versions or specifications of the research and should be reconciled against the original paper.\n- **Multiple studies are asserted but not identified:** The Leadership Conference letter says \"multiple studies\" found similar results, but the results don't name them.\n\n## Sources\n\n1. Robert H. Smith School of Business, University of Maryland. \"How Noncompete Agreements Stifle Workers.\" https://www.rhsmith.umd.edu/research/how-noncompete-agreements-stifle-workers\n2. ProMarket. \"Banning Noncompete Agreements Benefits Low-Wage Workers\" (Oct. 18, 2019). https://www.promarket.org/2019/10/18/banning-noncompete-agreements-benefits-low-wage-workers\n3. Mercatus Center, George Mason University. \"FTC Rulemaking on Noncompete Agreements\" (policy brief). https://www.mercatus.org/media/74736/download\n4. Leadership Conference on Civil and Human Rights. Comment, \"RE: Non-compete Clause Rulemaking, Matter No. P201200 (RIN 3084-AB74).\" https://civilrights.org/resource/re-non-compete-clause-rulemaking-matter-no-p201200-rin-3084-ab74\n5. NBC News. \"Noncompete agreements allow bosses to chain workers to their jobs. We need to free them.\" (Opinion). https://www.nbcnews.com/think/opinion/noncompete-agreements-allow-bosses-chain-workers-their-jobs-we-need-ncna1114031\n",
+  "latency_s": 9.9,
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1335,
+      "output_tokens": 1934
+    }
+  },
+  "searches": 1,
+  "evidence": [
+    {
+      "url": "https://www.rhsmith.umd.edu/research/how-noncompete-agreements-stifle-workers",
+      "title": "How Noncompete Agreements Stifle Workers | Robert H. Smith School of Business",
+      "text": "\u201cWe looked broadly at hourly workers, because hourly workers comprise 67% of working population in Oregon, and it was very clear in the bill that all noncompetes are banned for hourly workers,\u201d says Starr.\n\nThe findings were clear: Low-wage workers benefited from the ban, earning higher wages and changing jobs more. On average, hourly workers\u2019 wages grew by 6% five years after the ban. The positive wage effects were across the board, in all age groups and education levels. [...] The researchers "
+    },
+    {
+      "url": "https://www.promarket.org/2019/10/18/banning-noncompete-agreements-benefits-low-wage-workers",
+      "title": "Banning Noncompete Agreements Benefits Low-Wage Workers - ProMarket",
+      "text": "Examining the effects of a 2008 ban on noncompete agreements for low-wage workers in Oregon, a recent paper finds that the ban increased average hourly workers\u2019 wages by up to 6 percent.\n\nIn a moment of deep political polarization and weak income growth for the lowest-earning workers, bipartisan agreement is coalescing around one way to raise wages: ban employment provisions which prohibit low-wage workers from joining or starting competing firms (often referred to as noncompete agreements). [.."
+    },
+    {
+      "url": "https://www.mercatus.org/media/74736/download",
+      "title": "FTC Rulemaking on Noncompete Agreements",
+      "text": "# POLICY BRIEF\n## FTC Rulemaking on Noncompete Agreements\n### ECONOMIC IMPACT OF NONCOMPETE AGREEMENTS\nEconomists Michael Lipsitz and Evan Starr find that a 2008 ban on noncompete agreements in Oregon raised the hourly wage of workers both covered and not covered by noncompete agreements.\u00b9\u2077 The evidence shows that low-wage workers are driving the increase in wages associated with a ban, implying that low-wage workers are the ones primarily affected by noncompete agreements in states that do not "
+    },
+    {
+      "url": "https://civilrights.org/resource/re-non-compete-clause-rulemaking-matter-no-p201200-rin-3084-ab74",
+      "title": "RE: Non-compete Clause Rulemaking, Matter No. P201200 (RIN 3084-AB74)",
+      "text": "# RE: Non-compete Clause Rulemaking, Matter No. P201200 (RIN 3084-AB74)\nThe FTC\u2019s proposed rule will almost certainly raise wages. A 2021 study on the impact of Oregon\u2019s ban on non-competes found that hourly wages increased by 2 to 3 percent on average.(#_ftn6) Additionally, multiple studies have found similar results from the banning or limiting of non-compete clauses.(#_ftn7) These studies support the FTC\u2019s assessment that a ban on non-compete agreements could increase workers\u2019 earnings across"
+    },
+    {
+      "url": "https://www.nbcnews.com/think/opinion/noncompete-agreements-allow-bosses-chain-workers-their-jobs-we-need-ncna1114031",
+      "title": "Noncompete agreements allow bosses to chain workers to their jobs. We need to free them.",
+      "text": "Additionally, noncompetes reduce workers\u2019 wages and job mobility: If you can\u2019t get another job in your field, it\u2019s difficult to bargain for higher wages where you are. A recent study found that banning noncompetes for low-wage workers in Oregon increased hourly wages and job mobility. Another study in the fall came to the same conclusion, additionally finding that noncompetes increased racial and gender wage gaps."
+    }
+  ],
+  "cost": 0.0011
+}

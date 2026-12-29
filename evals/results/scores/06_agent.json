@@ -1,0 +1,310 @@
+[
+  {
+    "sentence": "Not meaningfully, on current evidence.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Most intermittent fasting regimens produce about the same weight loss as ordinary calorie restriction when the overall energy cut is similar [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Alternate-day fasting is the main possible exception, but its average advantage of about 1.3 kg fell below the reviewers' own 2 kg threshold for an important difference [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The practical choice is therefore mostly about which pattern you can sustain.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Four pooled analyses point in broadly the same direction:",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "| 2026 Cochrane review | 22 trials, 1,995 adults | No superior weight-loss benefit, including against standard healthy eating [8] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| 2026 network meta-analysis | 11,998 participants | Most regimens comparable at similar energy restriction [2] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| 2025 BMJ network meta-analysis | 99 trials, 6,582 adults | Only alternate-day fasting had a significant advantage [1] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| 2022 meta-analysis in *Obesity* | Not given | Mean difference of 0.26 kg, described as statistically the same [10] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "These are not four independent confirmations.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The BMJ and Cochrane reviews used different eligibility rules and comparisons, and the same trials can appear in both [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "**Alternate-day fasting** has the best case.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- The BMJ analysis put its advantage at 1.29 kg (95% CI 0.59 to 1.99) [1][11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- The authors rated that estimate as moderate certainty [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- However, analyses of trials lasting at least 24 weeks did not establish an additional advantage for fasting [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "**4:3 fasting** has one favourable trial.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- In a 12-month randomized trial of 165 people, the 4:3 group lost 2.89 kg more than the daily restriction group (95% CI -5.65 to -0.14 kg, where negative values favour 4:3 fasting; p=0.040) [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- The interval runs from almost nothing to a sizeable benefit, and only 125 participants completed the trial [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "**Time-restricted eating** does not appear to beat calorie restriction.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- In the BMJ analysis, it did not outperform continuous restriction [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- In a 12-month trial of 139 people with obesity, average loss was 8.0 kg with time restriction and 6.3 kg with daily calorie restriction [3].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- The net difference of 1.8 kg was not statistically significant (95% CI from 4.0 kg more loss to 0.4 kg less; P=0.11) [3].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- The time-restricted group was also cutting calories, so this trial tested whether an eating window adds anything to calorie restriction [4].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The evidence is mixed, and no format has a consistent advantage:",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Favours fasting:** the DRIFT trial reportedly had 19% dropout with intermittent fasting versus 30% with daily restriction over 12 months [14].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **No clear difference:** in a 12-month Norwegian trial of 112 people, completion and adherence were broadly comparable between 5:2 fasting and continuous restriction [12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Favours daily restriction:** in a 100-person trial, dropout was 38% with alternate-day fasting versus 29% with calorie restriction [13].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Favours daily restriction later on:** in another 5:2 trial, 71.1% of the intermittent group reported rarely or never following their regimen between weeks 50 and 102, versus 32.5% of the continuous group [15].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The regimens and measures differ, so these results do not cancel out neatly.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "They do suggest that early success with fasting may not last, although the longer-term signal comes from one trial's self-reported data [15].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Claims of a special metabolic effect are not settled.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "One 2018 study reported greater reductions in triglycerides and C-peptide with intermittent restriction despite similar weight loss, suggesting better insulin sensitivity [6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A separate evidence review concludes that cardiometabolic gains track weight loss rather than the fasting schedule [7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Another review proposes mechanisms involving the gut barrier, GLP-1 and autophagy, but proposed mechanisms do not show better outcomes [5].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "One caution is that lean mass can fall if fasting is not accompanied by adequate protein and resistance training [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- Choose fasting if skipping or limiting food on set days or hours makes eating less easier for you.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Choose daily restriction if long gaps without food are hard to maintain.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- If you want the fasting format with the strongest weight-loss evidence, that is alternate-day fasting, but expect a small average edge at most.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Long-term results:** the findings include little beyond 12 months, and the one later adherence result favours continuous restriction [15].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Whether the alternate-day advantage lasts:** the overall estimate is positive, but the analyses of longer trials did not establish a benefit [11].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Whether the 4:3 result will hold up:** it rests here on a single trial, reported through a Medium article [1].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **How accurate the secondary reports are:** apart from the 139-person trial, much of the key evidence comes through blogs or fasting-focused sites rather than the original papers.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "This includes the BMJ [1][11], Cochrane [8] and 2026 network analyses [2].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Who benefits most:** the findings do not show which people do better on fasting, and they provide no comparative safety data.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  }
+]

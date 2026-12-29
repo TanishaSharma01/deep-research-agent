@@ -1,0 +1,43 @@
+{
+  "id": "09",
+  "domain": "health",
+  "question": "Does creatine improve cognitive function?",
+  "system": "baseline",
+  "report": "# Does creatine improve cognitive function?\n\n# Research Report: Does Creatine Improve Cognitive Function?\n\n## Summary\n\nThe search results suggest creatine may modestly improve some cognitive functions, most consistently memory and processing speed. The benefits appear largest under conditions that strain the brain, such as sleep deprivation, aging, or diets low in baseline creatine (vegetarian and vegan diets). In healthy young adults under normal conditions, the effects seem small. Evidence for other cognitive domains is more variable. Most sources are secondary summaries, blogs, or supplement retailers rather than primary research, so the findings should be treated as preliminary and not fully verified against the original trials.\n\n## Key Findings\n\n- **Memory is the most consistent benefit.** Multiple sources report improvements in short-term and working memory. One cites a meta-analysis of 16 randomized controlled trials finding that creatine monohydrate significantly enhanced cognitive performance across several areas, though the specific effect sizes in the available excerpt are cut off.\n- **Processing speed may improve.** Sources report faster number recall and better performance on memory-scanning tasks compared with placebo groups.\n- **Effects appear context-dependent.** Benefits are most often reported in:\n  - Sleep-deprived individuals\n  - Older adults\n  - People with low baseline creatine, such as vegetarians and vegans\n  - Tasks involving cognitive stress or complex reasoning\n- **Healthy young adults may see little change.** One source states that overall cognitive function \"doesn't move much\" in healthy young adults under normal conditions, though this conclusion is not clearly attributed to a specific study.\n- **Other domains are less clear.** A systematic review cited by one source found variable effects on cognitive domains beyond short-term memory and reasoning under pressure. The review's conclusion was described as \"cautiously positive.\"\n- **Proposed mechanism:** Creatine supports cellular energy (ATP) buffering, which may help the brain when demand is high or resources are depleted. One source characterizes it as an \"energy buffer\" rather than a \"smart drug.\"\n- **Some claims are weakly supported.** A reported 10\u201315% improvement on complex cognitive tasks appears on a supplement retailer's site without a traceable citation. It should not be relied on until the original study is identified.\n\n## Evidence Quality Caveats\n\n- Several sources are commercial (supplement brands and wellness blogs) and may overstate findings.\n- The Consensus result is an AI-generated summary of studies, which is useful for orientation but should be checked against the underlying papers.\n- Sample sizes, dosages, study durations, and populations were not provided in the excerpts, so effect sizes cannot be assessed directly.\n- Recommended next step: retrieve the meta-analyses and systematic reviews cited (particularly the 16-RCT meta-analysis) to confirm effect sizes and heterogeneity.\n\n## Sources\n\n1. FitCraft, \"Does Creatine Improve Brain Function? The Research.\" https://getfitcraft.com/science/creatine-brain-benefits *(commercial blog)*\n2. Consensus, \"Does creatine improve cognition?\" https://consensus.app/search/does-creatine-improve-cognition/EoZMFZ27QJazF-LjYaOeWw *(AI-summarized research aggregator)*\n3. Well Being Nutrition, \"Creatine and Brain Health: Your Complete Guide.\" https://wellbeingnutrition.com/blogs/performance-sports/creatine-and-brain-health-your-complete-guide *(supplement retailer)*\n4. NeuroLaunch, \"Creatine's Cognitive Benefits: Boosting Brain Performance.\" https://neurolaunch.com/creatine-cognitive *(health information site)*\n5. Health.news, \"Creatine for the brain: Study reveals surprising boost in memory, focus and mental speed\" (dated 2026-04-24). https://www.health.news/2026-04-24-study-reveals-memory-focus-mental-speed-boost.html *(news summary of a meta-analysis)*\n",
+  "latency_s": 8.8,
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1182,
+      "output_tokens": 1718
+    }
+  },
+  "searches": 1,
+  "evidence": [
+    {
+      "url": "https://getfitcraft.com/science/creatine-brain-benefits",
+      "title": "Does Creatine Improve Brain Function? The Research | FitCraft",
+      "text": "Creatine produces a small, reliable improvement in memory across pooled trials. Processing speed gets faster. Attention time tightens up. Overall cognitive function doesn't move much in healthy young adults under normal conditions, but it does move in people who are sleep deprived, aging, or eating a vegetarian or vegan diet that lowers baseline creatine. The story is less \"smart drug\" and more \"energy buffer that helps when your brain needs help.\""
+    },
+    {
+      "url": "https://consensus.app/search/does-creatine-improve-cognition/EoZMFZ27QJazF-LjYaOeWw",
+      "title": "Does creatine improve cognition? - Consensus",
+      "text": "Creatine supplementation has shown some promise for improving certain aspects of cognitive function, particularly memory, in adults. Meta-analyses and systematic reviews indicate that creatine may enhance memory performance, with the most notable benefits observed in older adults and in situations of cognitive stress, such as sleep deprivation or complex tasks +3 MORE. Some studies also suggest improvements in short-term memory and reasoning, while effects on other cognitive domains like [...] a"
+    },
+    {
+      "url": "https://wellbeingnutrition.com/blogs/performance-sports/creatine-and-brain-health-your-complete-guide",
+      "title": "Creatine and Brain Health: Your Complete Guide",
+      "text": "# Proven Cognitive Benefits of Creatine Supplementation\n## Short-Term Memory and Processing Speed Enhancement\nMultiple studies show that creatine supplementation improves working memory and processing speed. Research participants taking creatine performed better on memory scanning tasks and showed faster number recall compared to placebo groups. [...] One significant study found that creatine supplementation improved performance on complex cognitive tasks by 10-15%. These improvements typically "
+    },
+    {
+      "url": "https://neurolaunch.com/creatine-cognitive",
+      "title": "Creatine's Cognitive Benefits: Boosting Brain Performance",
+      "text": "# Does Creatine Supplementation Actually Improve Cognitive Function?\nA systematic review of randomized controlled trials in healthy adults found that creatine supplementation produced consistent improvements in short-term memory and intelligence tasks, while effects on other cognitive domains were more variable. The review\u2019s overall conclusion was cautiously positive: creatine improves cognition, particularly in tasks that rely heavily on fast-access memory and reasoning under pressure."
+    },
+    {
+      "url": "https://www.health.news/2026-04-24-study-reveals-memory-focus-mental-speed-boost.html",
+      "title": "Creatine for the brain: Study reveals surprising boost in memory, focus and mental speed",
+      "text": "# Creatine for the brain: Study reveals surprising boost in memory, focus and mental speed\n* Creatine, traditionally used for muscle strength and recovery, is now being studied for its potential brain health benefits, including improved memory, focus and mental processing.\n* A meta-analysis of 16 randomized controlled trials found that creatine monohydrate can significantly enhance cognitive performance across multiple areas.\n* Supplementation was linked to measurable gains: memory improved by 1"
+    }
+  ],
+  "cost": 0.001
+}

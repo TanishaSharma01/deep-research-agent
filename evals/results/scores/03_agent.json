@@ -1,0 +1,345 @@
+[
+  {
+    "sentence": "Some companies are probably cutting support costs with AI agents, but the evidence does not show that this is typical or how large the net saving is.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Published estimates of average or year-one savings run from about 20% to 68%, but they come mostly from vendors, blogs and secondhand citations [1][2][3].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "One review concludes that net labor savings after supervision and escalation \"remain unproven in the published evidence reviewed\" [14].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The best-documented cases, Klarna and Salesforce, show real reductions in some measures, but the company claims are larger or cleaner than the filings can confirm [11][12].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| 68% per interaction, from $4.60 to $1.45 | Ringly.io analysis of 2026 deployment data [1] | Single source, reported secondhand [1] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| 50% per call | Replicant's CEO, quoted by McKinsey in March 2025 [6] | An executive's statement that McKinsey does not adopt as its own position [6] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| 30% of operational costs, on average | Statista report cited by ISG in February 2025 [3] | Third-hand figure covering contact centres that adopted AI [3] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| 20 to 35% net in year one | DigitalApplied's 2026 ROI dataset, enterprise customer service [2] | Single source, though framed as a net figure [2] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| More than 20% of cost-to-serve | One institution in a 2023 McKinsey study [6] | A case study, not an industry benchmark [6] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "These figures measure different things, so they should not be averaged.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The 20 to 35% range is the more useful planning reference because it claims to be net, but it still rests on one dataset [2].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Two problems affect the whole group:",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **No verified baseline:** One 2026 review found no analyst firm, vendor benchmark or paper with a reproducible dollar cost for a human-handled ticket [6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "That undermines widely quoted AI-versus-human cost multiples [6].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Missing costs:** Most published call center savings figures exclude offsetting costs, according to Plura AI [16].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "At least one estimate points the other way.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Goldman Sachs internal estimates, as reported by AmplifAI, put an AI call center representative at roughly $92 per day all-in, against roughly $90 for a human [7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Klarna's customer service and operations expense fell from $287 million in 2022 to $240 million in 2023 and $203 million in 2024, according to its March 2025 F-1 [12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "That is a 29% drop in two years [4].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "However, $47 million of the decline came in 2023, before the AI assistant launched [12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The further $37 million drop in 2024 cannot be credited to the assistant alone [12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Klarna said the assistant delivered approximately $39 million in savings in 2024, but this is a company estimate, not an audited line item [12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Total operating expenses were also falling sharply as a share of revenue over the period, which suggests broader cost-cutting was under way [13].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Quality was a problem too.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The CEO acknowledged that AI-handled conversations scored lower on customer satisfaction than human-handled ones [8].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Klarna later began rehiring human agents [7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Headcount:** Marc Benioff said in August 2025 that support had gone from 9,000 heads to about 5,000 [4].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Cost:** An executive said in October 2025 that Agentforce had taken about $100 million out of the support function, with customer satisfaction as good or better [10].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A July 2026 article put the support cost reduction at 17% since the start of 2025 [5].",
+    "cited": true,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Redeployment:** The company had earlier described moving 500 support employees into data and AI roles, so fewer support roles does not necessarily mean equivalent company-wide savings [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The filings do not clearly show the effect.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Cost of subscription and support revenues rose from $6,198 million to $6,796 million in fiscal 2026, and barely moved as a share of subscription revenue, from 17.4% to 17.3% [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Total employees rose 9.0% [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "This does not disprove the support savings, because these are company-level measures rather than a separate support budget.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "It does mean they offer no clear confirmation.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The opportunity is plausible because labor can represent up to 95% of contact center costs, according to Gartner in 2022 [6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "But payroll cuts can resurface as repeat contacts, escalations to understaffed human queues and brand damage, according to AmplifAI [7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Commonwealth Bank cut 45 roles in July 2025 as it introduced a voice-bot, then reversed the decision a month later and called it an error [4].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The strongest independent evidence here concerns AI helping human agents, not replacing them.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "A study of 5,179 support agents at one company found productivity rose about 14% on average with generative-AI assistance [15].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "It did not measure net cost after fees and escalations [15].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Treat vendor percentages as hypotheses to test.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Before cutting staff, compare total cost per resolved issue before and after deployment, including AI fees, supervision, escalations and repeat contacts.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Track customer satisfaction alongside it.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Typical net savings:** No finding provides an independent, reproducible, cross-company measure after all costs.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Causation:** Klarna's figures cannot separate AI from other cost-cutting [12], and Salesforce's filings do not isolate the claimed support savings [11].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Human versus AI unit cost:** The Goldman estimate of near parity conflicts with claims of 50 to 68% savings [1][6][7].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "None is well enough supported here to settle the question.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Durability:** Klarna's rehiring and Commonwealth Bank's reversal show early cuts may not last, but two cases do not establish how common this is [4][7].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  }
+]

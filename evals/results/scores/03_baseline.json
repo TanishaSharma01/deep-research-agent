@@ -1,0 +1,149 @@
+[
+  {
+    "sentence": "The sources consistently report that AI customer service agents lower support costs, mainly by automating high-volume, routine inquiries and lowering the cost per interaction.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The headline figures range from about 60% to 68% in cost reduction, and up to 90% of inquiries automated.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "However, every source is a vendor or vendor-adjacent marketing piece, and none cites independent data, sample sizes, or time frames.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The direction of the claim is plausible and widely echoed, but the magnitude is unverified.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The results also contain little evidence on implementation costs or the cost of escalations the AI cannot resolve.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Cost per interaction drops sharply.** One source reports a fall from $4.60 to $1.45 per interaction, a 68% reduction.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The arithmetic is internally consistent, but the figures are unattributed.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Routine queries drive the savings.** Vendor-reported analyses estimate that repetitive queries (such as password resets, billing questions, and FAQs) make up 60\u201380% of support volume.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "These are also the easiest to automate because their answers are defined and consistent.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Deflection rates vary by industry.** One source reports that AI agents deflect queries at an average rate, with retail companies seeing the highest rates, above 50%.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Headline savings claims cluster around 60%.** One vendor cites \"up to 60%\" cost reduction while claiming AI can handle 70\u201380% of inquiries without human intervention.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "These are ceiling figures, not typical outcomes.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Staffing shifts rather than only shrinks.** A SaaS-focused source describes reallocating human agents from password resets and billing to complex issues, so savings may come partly from redeployment rather than headcount cuts.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Savings extend beyond salaries.** Sources list reduced costs for agent training, overtime, support infrastructure, and customer churn, along with 24/7 coverage without night-shift staffing and easier scaling during peak demand.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Most of these claims are qualitative.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Escalations offset some savings.** One source notes that queries requiring escalation to senior or specialized agents cost more than those resolved at first contact.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Savings depend on how well the AI resolves issues without transferring them.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Source bias:** All sources sell AI support products or promote them, so their figures likely favor adoption.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **No methodology:** None report how savings were measured, over what period, or for which companies.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Omitted costs:** The results say little about implementation, integration, ongoing maintenance, or the cost of poor automated responses that drive repeat contacts or churn.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Unclear generalizability:** Results from retail or SaaS may not transfer to other sectors with more complex support needs.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  }
+]

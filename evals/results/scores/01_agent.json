@@ -1,0 +1,240 @@
+[
+  {
+    "sentence": "Probably yes, modestly, for some groups of workers, but the evidence is not uniform.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The best-documented case, Oregon's 2008 ban, was followed by average wage gains of about 2\u20133% for hourly workers relative to other states [4][7].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A ban covering Hawaii's high-tech workers was followed by 4% higher new-hire wages [5].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "However, a ban in Austria had no effect on wage growth [5], and a January 2026 study of 2021\u20132023 US state restrictions found no significant short-run effect on average earnings [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "**Oregon, hourly workers.** Lipsitz and Starr compared hourly workers before and after the 2008 ban with those in control states, and found wages rose 2\u20133% [4].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The gain was larger, at 4.6%, in occupations that used noncompetes at a relatively high rate [7].",
+    "cited": true,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "Wages reportedly rose both for workers covered by noncompetes and for those who were not [6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Starr's 2019 congressional testimony gave a higher figure: up to 6% five years after the ban [3].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "This need not contradict the 2\u20133%, because one is a peak at five years and the other an average.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The average is the better guide to the typical effect, and several sources report it [1][4][7].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "**Hawaii, high-tech workers.** New-hire wages rose 4% and mobility rose 11% after the ban [5].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The wage figure covers new hires, so it does not show that existing employees gained.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "**Recent US state restrictions.** The 2026 study used 2018\u20132024 data and covered restrictions including Minnesota's 2023 ban [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Its earnings estimate was slightly negative (-0.02 log points, standard error 0.01), and the authors report it as not statistically significant [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "They caution that effects may emerge over longer periods, or be concentrated in subgroups that state-level aggregates cannot detect [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "**Austria.** Young found that a ban increased employee mobility but had no effect on wage growth rates [5].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Easier job switching therefore does not guarantee faster wage growth.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The findings differ in who and what they measure.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Oregon's result concerns hourly workers [4], while the 2026 study looks at average earnings across state-level aggregates [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "A gain limited to certain workers could be hard to see in such averages, which the 2026 authors acknowledge [2].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Timing may also matter, since Oregon's largest reported gain came five years after the ban [3].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "On balance, the Oregon evidence is stronger support for a gain among affected hourly workers than the 2026 study is against one.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The 2026 study is still a useful warning against expecting quick, economy-wide raises.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Research on noncompetes and their enforceability, rather than on the results of specific bans, points in the same direction [1][2]:",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- Moving from no enforcement to the average state's level is associated with 4% lower hourly wages [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- Another study, as summarised in the 2026 paper, found noncompetes reduce wages by 4\u20138%, mainly by weakening outside options and bargaining power [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- Johnson, Lavetti and Lipsitz estimated that making noncompetes unenforceable nationwide would raise average earnings by 3.3% to 13.9% [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The last figure is a projection, not an observed result of a national ban, and its range is wide [1].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Long-run effects of recent bans.** The 2026 study covers only the short run [2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Whether Oregon generalises.** Much of the positive case rests on one state's ban and one research team, and repeated citations of that study are not independent confirmation.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Its results concern hourly workers, so they may not apply to salaried or senior staff.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Who gains.** The findings do not settle how benefits divide between new hires and existing staff, or between workers with and without noncompetes.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Why Austria differs.** The findings do not explain why mobility rose there without faster wage growth.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Source limits.** Many results here come from short secondary summaries, including an advocacy comment to the FTC [1], so study methods could not be fully checked.",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  }
+]

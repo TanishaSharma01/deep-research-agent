@@ -1,0 +1,366 @@
+[
+  {
+    "sentence": "Not today, on a plain cost-per-megawatt-hour basis.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "First-of-a-kind SMR power is estimated at $80-180/MWh, against $25-50/MWh for wind and $30-50/MWh for utility-scale solar [1][2].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The gap narrows, and may close, when the comparison includes the storage, transmission and backup needed for reliable supply.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Studies disagree on that point: Ontario's grid operator found SMRs cost effective on a system basis [18], while Australia's CSIRO found that including nuclear raises system costs more than other options do [17].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The case for SMRs depends on location, on how much firm power is needed, and on cost reductions not yet demonstrated in these findings.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "| First-of-a-kind SMR | $80-150 [1] or $80-180 [2] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Utility-scale solar | $30-50 [1][2] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Wind | $25-50 [1][2] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "| Future large reactors, after repeat builds | $56-87 [14] |",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The SMR, solar and wind ranges come from SMR-focused websites, so treat them as indicative.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "They also exclude any explicit allowance for firming wind and solar.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Other evidence points the same way on SMR costs:",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- A 2026 Vietnam study calculated $170.3/MWh in 2030, falling to $103.1/MWh in 2050, assuming a 10% real financing rate [3].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- CSIRO's 2022-23 GenCost work called SMRs a high-cost technology at the higher end of the cost curves [13].",
+    "cited": true,
+    "factual": true,
+    "supported": false,
+    "attributed": true
+  },
+  {
+    "sentence": "Wind and solar costs rise once grid integration is counted.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "In the NEA/EPRI 2025 study, as reported by an SMR website, onshore wind and solar fall below $100/MWh only when system integration costs are excluded [14].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "**Evidence favouring SMRs**",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Ontario's system operator found SMRs cost effective against an equivalent amount of wind, solar, storage and transmission upgrades, despite their higher project-level cost [18].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- A JLL and Kutak Rock analysis found SMRs cheapest with or without tax incentives, assuming a 60-year term [4].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Its comparison covered solar and wind with battery storage, and gas with carbon capture [4].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- One author argues that firming costs \"explode\" as renewables approach 90% of supply and beyond [8].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- Most utility-scale batteries are designed for two to four hours, because cost scales almost linearly with duration [10].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- Covering Europe's most extreme low-wind, low-sun events with storage alone would take about 351 TWh, roughly 7% of annual demand [8].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "That is a storage-only case, not a measure of what a mixed low-carbon grid would need.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "**Evidence against SMRs**",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- CSIRO's 2025-26 GenCost report found that including nuclear raises Australia's 2050 system costs by an average of 9% [17].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The equivalent figures were 2.5% for offshore wind and 3.4% for carbon capture [17].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- A Facebook post summarising GenCost puts new nuclear at roughly 1.5 to 2 times the cost of firmed renewables [9].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "This is second-hand and refers to new nuclear generally, not specifically SMRs.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "System-level studies are the better guide for planning a grid, because they count costs that generation-only figures omit.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The Ontario and Australian results are not directly contradictory, since they cover different grids.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Neither should be applied elsewhere without local analysis.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The JLL result is weaker support for a general claim, because it rests on a cost-per-MWh comparison over a long 60-year term.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Darlington in Ontario is the most useful live test in these findings:",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Budget:** four 300 MW reactors for C$20.9 billion [15].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Average cost:** C$17,417/kW across the four units [16], reported elsewhere as US$12,653/kW [6].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **First unit:** about C$25,700/kW, based on a C$7.7 billion estimate that includes a share of site works [5].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Latest news:** the owner said on November 10, 2026 that the first unit will exceed that estimate [16].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "One outlet's calculation from Darlington's published numbers puts its power at US$130-190/MWh [16].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Elsewhere, NuScale's UAMPS project was estimated in 2023 at $9.3 billion, or about $20,100/kW [5].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "IEEFA reported that China's Shidao Bay 1 took 12 years against a planned four, and Russia's floating reactors took 13 against a planned three [11].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "An IEEFA analyst says experience so far disproves claims that SMRs will be economically competitive [12].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Repeat building is the main route to lower costs.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "NEA/EPRI puts near-term SMR costs roughly 50% above their level after repeat builds [14].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The premium for near-term large reactors is steeper, at roughly double [14].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "Even so, Vietnam's modelled 2050 cost of $103.1/MWh remains above today's quoted wind and solar ranges [1][3].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "For a decision now, the practical test is whether an SMR beats a complete local portfolio of renewables, storage and transmission, using a cost estimate that allows for overruns.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Darlington's final cost.** No revised first-unit figure is due until a review finishes in mid-2027 [16].",
+    "cited": true,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Whether repeat builds will deliver savings.** The projected declines are modelled, and these findings include no completed SMR fleet that demonstrates them.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **The tipping point for renewables.** The claim that costs surge near 90% rests on one author's argument [8].",
+    "cited": true,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **How comparable the figures are.** Financing, currency, project life and cost scope vary or are not stated, so small differences should not be over-read.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Other low-carbon options.** The findings give no direct cost comparison with hydropower or geothermal.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "id": "13",
+  "domain": "technology",
+  "question": "How reliable are AI text detectors?",
+  "system": "baseline",
+  "report": "# How reliable are AI text detectors?\n\n# Research Report: How Reliable Are AI Text Detectors?\n\n## Summary\n\nAI text detectors are not reliable enough to serve as standalone proof that a text was or was not AI-generated. Accuracy varies widely by tool, and it drops significantly for edited, paraphrased, or mixed human-AI text. The most rigorous evidence in these results points to fundamental limits, not just imperfect products. Several sources also report false positives, where human writing is flagged as AI, which carries real consequences. Most sources are vendor or marketing blogs, so the headline accuracy figures (such as \"90%+\") should be treated as unverified claims.\n\n## Key Findings\n\n- **Accuracy is inconsistent across tools.** One source reports general accuracy of 65% to 90%, depending on the tool, text length, and writing style. Another claims \"90%+\" for modern detectors, but this is a vendor claim without independent verification.\n- **Performance drops on edited or hybrid text.** Detectors are most accurate on raw, unedited AI output. Accuracy falls sharply with human editing, paraphrasing, or \"humanized\" AI text.\n- **Mixed authorship is a structural problem.** Real-world text is often drafted by a person and edited by a model, or vice versa. Detectors return a single score for text that may have multiple authors, so the score is hard to interpret.\n- **Paraphrasing can evade detection.** A University of Maryland study (as summarized by ManageEngine) found that lightweight paraphrasing attacks can defeat watermarking schemes, zero-shot classifiers, and neural-network-based detectors. The study concluded that reliable detection is effectively impossible in general.\n- **OpenAI's own detector performed poorly.** OpenAI withdrew its AI text classifier in 2023, a few months after launch, citing low accuracy. Per the reported figures, it correctly flagged only about 26% of AI-written text and falsely flagged about 9% of human-written text.\n- **False positives are documented and unavoidable.** Multiple sources describe false positives, and at least one notes that free tools are frequently cited for them. Falsely accusing a human writer carries serious consequences.\n- **Results differ between tools.** Different detectors can give conflicting verdicts on the same text because of differences in model design and training data.\n- **Detectors work best as screening aids.** The consensus across sources is that detector output should prompt further review, not serve as a verdict.\n- **Detection is an arms race.** Accuracy depends on how well a detector keeps pace with newer LLMs and evasion techniques, so results can age quickly.\n\n## Caveats on Evidence Quality\n\n- Most sources are commercial blogs from detector vendors or competitors, which may have incentives to overstate or understate accuracy.\n- The ManageEngine summary and the OpenAI figures are the most concrete evidence here. The original University of Maryland paper and OpenAI's announcement should be checked directly before citing specific numbers.\n- Accuracy figures vary by test methodology, text length, and genre, and none of these sources provides a standardized benchmark.\n\n## Sources\n\n1. ProjectCOZY, \"AI Text Detectors: How Reliable Are They Really,\" https://projectcozy.me/blog/ai-text-detectors-reliability (vendor/blog; covers mixed authorship and OpenAI's classifier withdrawal)\n2. Lynote AI, \"Are AI Detectors Accurate? Reliability & False Positives,\" https://lynote.ai/blog/are-ai-detectors-accurate (vendor blog; claims 90%+ accuracy, unverified)\n3. ManageEngine, \"Are AI detectors reliable? What the research actually shows,\" https://insights.manageengine.com/artificial-intelligence/are-ai-detectors-reliable (summarizes a University of Maryland study and OpenAI detector figures)\n4. WalterWrites, \"Are AI detectors accurate in 2026? Tests and false positives,\" https://walterwrites.ai/are-ai-detectors-accurate (blog; reports 65\u201390% accuracy range)\n5. Quetext, \"Are AI Detectors Accurate? | What the Data Really Shows,\" https://www.quetext.com/blog/are-ai-detectors-accurate-data (vendor blog; covers probabilistic outputs, edited-text accuracy drop, and screening use)\n",
+  "latency_s": 9.4,
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1220,
+      "output_tokens": 1820
+    }
+  },
+  "searches": 1,
+  "evidence": [
+    {
+      "url": "https://projectcozy.me/blog/ai-text-detectors-reliability",
+      "title": "AI Text Detectors: How Reliable Are They Really \u2014 ProjectCOZY",
+      "text": "# AI Text Detectors: How Reliable Are They Really\n## Why they fail\n### Mixed authorship\nMost real use is mixed: a person drafts and a model edits, or a model drafts and a person rewrites. Detectors give a single score for text that has no single author.\n\n## A telling example\n\nIn 2023, OpenAI withdrew its own AI text classifier a few months after launch, citing its low rate of accuracy. If the developer of the most widely used model couldn't build a reliable detector for its output, third-party t"
+    },
+    {
+      "url": "https://lynote.ai/blog/are-ai-detectors-accurate",
+      "title": "Are AI Detectors Accurate? Reliability & False Positives",
+      "text": "# The Short Answer: How Reliable Is AI Detection?\nWhile no tool is 100% perfect, modern AI detectors have achieved high accuracy rates (90%+) by analyzing linguistic patterns like perplexity and burstiness. However, reliability depends heavily on using advanced tools updated for the latest LLMs.  \nIf you are asking, \"Can I trust this result?\" the answer depends on the sophistication of the detector versus the AI model used to write the text.  \nThe \"Arms Race\" of Accuracy  \nAI detection is a cons"
+    },
+    {
+      "url": "https://insights.manageengine.com/artificial-intelligence/are-ai-detectors-reliable",
+      "title": "Are AI detectors reliable? What the research actually shows",
+      "text": "# University of Maryland study finds it\u2019s impossible to reliably detect AI-generated text\n## AI Summary\n### Key Points\n* Current AI text detection tools are highly unreliable \u2014 OpenAI's own detector correctly identifies only 26% of AI-written text, while falsely flagging 9% of human-written text.\n* Paraphrasing attacks using lightweight neural networks can effectively help bad actors evade AI text detectors, undermining watermarking schemes, zero-shot classifiers, and neural network-based detect"
+    },
+    {
+      "url": "https://walterwrites.ai/are-ai-detectors-accurate",
+      "title": "Are AI detectors accurate in 2026? Tests and false positives",
+      "text": "They have been found to perform at generally between 65% to 90% accuracy, depending on the tool used, the length, and writing style of the text. Most people say Originality.ai and Copyleaks had the highest accuracy scores. Free versions like GPTZero are recommended since they are free, but they are legendary for holding the most true \u201cfalse positives\u201d, as many AI detectors do. AI detectors are not even 100% accurate, especially in the case of paraphrased or humanized AI writing. [...] \n# Are AI "
+    },
+    {
+      "url": "https://www.quetext.com/blog/are-ai-detectors-accurate-data",
+      "title": "Are AI Detectors Accurate? | What the Data Really Shows",
+      "text": "# Are AI Detectors Accurate? / What the Data Really Shows\n## Key Takeaways\n- AI detectors provide probabilistic estimates, not definitive proof of authorship.\n- Accuracy is highest with raw, unedited AI text and drops significantly with edited or hybrid content.\n- False positives and false negatives are documented and unavoidable limitations.\n- Different AI checkers can produce different results due to model design and training data.\n- AI detection tools work best as screening aids, not standalo"
+    }
+  ],
+  "cost": 0.001
+}

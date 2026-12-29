@@ -1,0 +1,170 @@
+[
+  {
+    "sentence": "The search results suggest creatine may modestly improve some cognitive functions, most consistently memory and processing speed.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "The benefits appear largest under conditions that strain the brain, such as sleep deprivation, aging, or diets low in baseline creatine (vegetarian and vegan diets).",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "In healthy young adults under normal conditions, the effects seem small.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Evidence for other cognitive domains is more variable.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "Most sources are secondary summaries, blogs, or supplement retailers rather than primary research, so the findings should be treated as preliminary and not fully verified against the original trials.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Memory is the most consistent benefit.** Multiple sources report improvements in short-term and working memory.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "One cites a meta-analysis of 16 randomized controlled trials finding that creatine monohydrate significantly enhanced cognitive performance across several areas, though the specific effect sizes in the available excerpt are cut off.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Processing speed may improve.** Sources report faster number recall and better performance on memory-scanning tasks compared with placebo groups.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Effects appear context-dependent.** Benefits are most often reported in:",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Sleep-deprived individuals",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Older adults",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- People with low baseline creatine, such as vegetarians and vegans",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Tasks involving cognitive stress or complex reasoning",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Healthy young adults may see little change.** One source states that overall cognitive function \"doesn't move much\" in healthy young adults under normal conditions, though this conclusion is not clearly attributed to a specific study.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Other domains are less clear.** A systematic review cited by one source found variable effects on cognitive domains beyond short-term memory and reasoning under pressure.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "The review's conclusion was described as \"cautiously positive.\"",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- **Proposed mechanism:** Creatine supports cellular energy (ATP) buffering, which may help the brain when demand is high or resources are depleted.",
+    "cited": false,
+    "factual": true,
+    "supported": false,
+    "attributed": false
+  },
+  {
+    "sentence": "One source characterizes it as an \"energy buffer\" rather than a \"smart drug.\"",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- **Some claims are weakly supported.** A reported 10\u201315% improvement on complex cognitive tasks appears on a supplement retailer's site without a traceable citation.",
+    "cited": false,
+    "factual": true,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "It should not be relied on until the original study is identified.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Several sources are commercial (supplement brands and wellness blogs) and may overstate findings.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- The Consensus result is an AI-generated summary of studies, which is useful for orientation but should be checked against the underlying papers.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": true
+  },
+  {
+    "sentence": "- Sample sizes, dosages, study durations, and populations were not provided in the excerpts, so effect sizes cannot be assessed directly.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  },
+  {
+    "sentence": "- Recommended next step: retrieve the meta-analyses and systematic reviews cited (particularly the 16-RCT meta-analysis) to confirm effect sizes and heterogeneity.",
+    "cited": false,
+    "factual": false,
+    "supported": true,
+    "attributed": false
+  }
+]
